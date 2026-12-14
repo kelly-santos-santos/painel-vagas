@@ -73,6 +73,11 @@
     .details-box { display: none; margin-top: 14px; padding-top: 14px; border-top: 1px dashed #d4d4d8; font-size: 13px; color: #27272a; }
     .details-box.open { display: block; }
     .details-item { margin-bottom: 10px; }
+    .skills-box { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; }
+    .skills-title { font-size: 11px; font-weight: 800; text-transform: uppercase; color: #c2410c; margin-bottom: 7px; display: block; letter-spacing: 0.03em; }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 7px; }
+    .skill-pill { background: #ffffff; border: 1.5px solid #ff6f00; color: #18181b; font-size: 12px; font-weight: 700; padding: 4px 11px; border-radius: 999px; display: inline-flex; align-items: center; gap: 5px; }
+    .skill-pill::before { content: "+"; color: #ff6f00; font-weight: 900; }
     .discard-box { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
     .carta-box { background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 12px; padding: 14px; }
     .carta-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
@@ -127,6 +132,107 @@
     const STATUS_LIST = ["PARA AVALIAR", "APROVADA POR MIM", "CANDIDATURA EM PREPARAÇÃO", "CANDIDATADA", "EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PENDENTE", "PROPOSTA", "VENCIDA", "ENCERRADA", "DESCARTADA"];
     const PROTECTED_STATUSES = ["CANDIDATADA", "EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PROPOSTA", "ENCERRADA", "DESCARTADA"];
 
+    const GUPY_SKILLS_BY_ID = {
+      "VAGA-001": ["CRM (Customer Relationship Management)", "E-mail Marketing", "Comunicação"],
+      "VAGA-029": ["CRM (Customer Relationship Management)", "Análise de Dados", "Omnichannel"],
+      "VAGA-034": ["CRM (Customer Relationship Management)", "Jornada do Cliente", "Omnichannel"],
+      "VAGA-058": ["CRM (Customer Relationship Management)", "E-mail Marketing", "Pacote Office"],
+      "VAGA-020": ["CRM (Customer Relationship Management)", "Automação de Marketing", "Jornada do Cliente"],
+      "VAGA-024": ["CRM (Customer Relationship Management)", "Omnichannel", "Análise de Performance"],
+      "VAGA-008": ["Análise de Performance", "Pacote Office", "Condução de Projetos"],
+      "VAGA-030": ["CRM (Customer Relationship Management)", "Jornada do Cliente", "Análise de Performance"],
+      "VAGA-039": ["Análise de Performance", "Pacote Office", "Condução de Projetos"],
+      "VAGA-025": ["Análise de Performance", "Condução de Projetos", "Comunicação"],
+      "VAGA-035": ["CRM (Customer Relationship Management)", "Análise de Performance", "Inteligência Artificial"],
+      "VAGA-059": ["Produtos Financeiros", "Análise de Dados", "Condução de Projetos"],
+      "VAGA-060": ["Comunicação", "Inteligência Artificial", "Marketing Digital"],
+      "VAGA-014": ["Marketing Digital", "Análise de Performance", "Condução de Projetos"],
+      "VAGA-036": ["Análise de Performance", "Pacote Office", "Condução de Projetos"],
+      "VAGA-009": ["CRM (Customer Relationship Management)", "E-Commerce", "Automação de Marketing"],
+      "VAGA-021": ["CRM (Customer Relationship Management)", "Omnichannel", "Testes A/B"],
+      "VAGA-031": ["Comunicação", "Produção de Conteúdo", "Inteligência Artificial"],
+      "VAGA-026": ["Marketing Digital", "CRM (Customer Relationship Management)", "Produtos Financeiros"],
+      "VAGA-022": ["Marketing Digital", "Análise de Performance", "Comunicação"],
+      "VAGA-010": ["CRM (Customer Relationship Management)", "Automação de Marketing", "Inteligência Artificial"],
+      "VAGA-015": ["Comunicação", "Produção de Conteúdo", "Marketing Digital"],
+      "VAGA-037": ["Marketing Digital", "CRM (Customer Relationship Management)", "Marketplace"],
+      "VAGA-043": ["E-Commerce", "Marketplace", "Pacote Office"],
+      "VAGA-048": ["E-Commerce", "Condução de Projetos", "Pacote Office"],
+      "VAGA-053": ["Marketing Digital", "Comunicação", "Condução de Projetos"],
+      "VAGA-032": ["Marketplace", "Marketing Digital", "CRM (Customer Relationship Management)"],
+      "VAGA-061": ["CRM (Customer Relationship Management)", "Jornada do Cliente", "Análise de Dados"],
+      "VAGA-027": ["Comunicação", "Produção de Conteúdo", "Condução de Projetos"],
+      "VAGA-049": ["Análise de Performance", "Análise de Dados", "E-Commerce"],
+      "VAGA-054": ["Marketing Digital", "Análise de Performance", "Automação de Marketing"],
+      "VAGA-003": ["Análise de Performance", "Pacote Office", "E-Commerce"],
+      "VAGA-016": ["Comunicação", "Condução de Projetos", "Pacote Office"],
+      "VAGA-002": ["Condução de Projetos", "Ferramentas de Gestão", "Análise de Performance"],
+      "VAGA-040": ["Comunicação", "Produção de Conteúdo", "Edição de Vídeo"],
+      "VAGA-044": ["Comunicação", "Produção de Conteúdo", "Edição de Vídeo"],
+      "VAGA-011": ["Comunicação", "Produção de Conteúdo", "Inteligência Artificial"],
+      "VAGA-055": ["Análise de Dados", "Condução de Projetos", "E-Commerce"],
+      "VAGA-017": ["Marketing Digital", "Comunicação", "Produção de Conteúdo"],
+      "VAGA-050": ["Marketing Digital", "Pacote Office", "Ferramentas de Gestão"],
+      "VAGA-004": ["Produtos Financeiros", "Condução de Projetos", "Análise de Performance"],
+      "VAGA-018": ["Marketing Digital", "Análise de Performance", "Condução de Projetos"],
+      "VAGA-045": ["Jornada do Cliente", "Produtos Financeiros", "Suporte Técnico"],
+      "VAGA-005": ["Comunicação", "Produção de Conteúdo", "Marketing Digital"],
+      "VAGA-013": ["Jornada do Cliente", "Suporte Técnico", "Comunicação"],
+      "VAGA-041": ["Comunicação", "Resiliência", "CRM (Customer Relationship Management)"],
+      "VAGA-012": ["CRM (Customer Relationship Management)", "Produtos Financeiros", "Análise de Dados"],
+      "VAGA-023": ["Análise de Dados", "Condução de Projetos", "Pacote Office"],
+      "VAGA-042": ["Comunicação", "CRM (Customer Relationship Management)", "Resiliência"],
+      "VAGA-046": ["CRM (Customer Relationship Management)", "Salesforce", "Automação de Marketing"],
+      "VAGA-057": ["Condução de Projetos", "Ferramentas de Gestão", "Pacote Office"],
+      "VAGA-006": ["Comunicação", "Produção de Conteúdo", "Marketing Digital"],
+      "VAGA-019": ["CRM (Customer Relationship Management)", "Automação de Marketing", "Análise de Dados"],
+      "VAGA-051": ["CRM (Customer Relationship Management)", "Salesforce", "Automação de Marketing"],
+      "VAGA-007": ["CRM (Customer Relationship Management)", "E-mail Marketing", "Análise de Dados"],
+      "VAGA-038": ["CRM (Customer Relationship Management)", "Condução de Projetos", "Análise de Performance"],
+      "VAGA-052": ["Marketing Digital", "Comunicação", "Condução de Projetos"],
+      "VAGA-028": ["CRM (Customer Relationship Management)", "Marketing Digital", "Análise de Performance"],
+      "VAGA-056": ["Comunicação", "Produção de Conteúdo", "Marketing Digital"],
+      "VAGA-033": ["CRM (Customer Relationship Management)", "Análise de Performance", "Marketing Digital"],
+      "VAGA-047": ["CRM (Customer Relationship Management)", "Automação de Marketing", "Análise de Performance"],
+      "VAGA-062": ["Suporte Técnico", "Ferramentas de Gestão", "Resiliência"]
+    };
+
+    function inferGupySkills(job) {
+      if (Array.isArray(job.habilidadesGupy) && job.habilidadesGupy.length) return job.habilidadesGupy.slice(0, 3);
+      if (GUPY_SKILLS_BY_ID[job.id]) return GUPY_SKILLS_BY_ID[job.id];
+      const text = ((job.nome || "") + " " + (job.motivoCompatibilidade || "")).toLowerCase();
+      const rules = [
+        { skill: "CRM (Customer Relationship Management)", kw: ["crm", "veeva", "relacionamento", "base"] },
+        { skill: "E-mail Marketing", kw: ["e-mail", "email", "newsletter", "disparo"] },
+        { skill: "Omnichannel", kw: ["omnichannel", "multicanal", "whatsapp", "push"] },
+        { skill: "Jornada do Cliente", kw: ["jornada", "retenção", "fidelidade", "experiência do cliente"] },
+        { skill: "Automação de Marketing", kw: ["automação", "régua", "réguas", "hubspot", "rd station"] },
+        { skill: "Salesforce", kw: ["salesforce"] },
+        { skill: "E-Commerce", kw: ["e-commerce", "ecommerce", "loja online", "varejo digital"] },
+        { skill: "Marketplace", kw: ["marketplace", "seller", "3p"] },
+        { skill: "Produtos Financeiros", kw: ["banco", "financeir", "fintech", "crediário", "seguradora", "pagamento"] },
+        { skill: "Inteligência Artificial", kw: ["inteligência artificial", "ia generativa", "ia "] },
+        { skill: "Análise de Performance", kw: ["kpi", "performance", "indicadores", "métricas", "desempenho"] },
+        { skill: "Análise de Dados", kw: ["dados", "sql", "relatórios", "consolidação"] },
+        { skill: "Pacote Office", kw: ["excel", "powerpoint", "office"] },
+        { skill: "Power BI", kw: ["power bi", "painéis"] },
+        { skill: "Testes A/B", kw: ["teste a/b", "testes a/b"] },
+        { skill: "Marketing Digital", kw: ["marketing digital", "campanhas digitais", "leads", "mídia"] },
+        { skill: "Produção de Conteúdo", kw: ["conteúdo", "intranet", "redação", "pautas"] },
+        { skill: "Edição de Vídeo", kw: ["vídeo", "capcut"] },
+        { skill: "Comunicação", kw: ["comunicação", "comunicados", "endomarketing", "marca"] },
+        { skill: "Condução de Projetos", kw: ["projetos", "cronograma", "fornecedores", "eventos"] }
+      ];
+      const matched = [];
+      rules.forEach(r => {
+        if (matched.length < 3 && r.kw.some(k => text.includes(k))) matched.push(r.skill);
+      });
+      ["Comunicação", "Pacote Office", "Condução de Projetos"].forEach(fb => {
+        if (matched.length < 3 && !matched.includes(fb)) matched.push(fb);
+      });
+      return matched.slice(0, 3);
+    }
+
     function parseBrDate(dateStr) {
       if (!dateStr || typeof dateStr !== "string") return null;
       const m = dateStr.trim().match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
@@ -141,10 +247,11 @@
     }
 
     function applyAutoExpiration(job) {
-      if (isDateExpired(job.dataFechamento) && !PROTECTED_STATUSES.includes(job.status)) {
-        return { ...job, status: "VENCIDA", proximaAcao: "Prazo encerrado em " + job.dataFechamento };
+      const enriched = { ...job, habilidadesGupy: inferGupySkills(job) };
+      if (isDateExpired(enriched.dataFechamento) && !PROTECTED_STATUSES.includes(enriched.status)) {
+        return { ...enriched, status: "VENCIDA", proximaAcao: "Prazo encerrado em " + enriched.dataFechamento };
       }
-      return job;
+      return enriched;
     }
 
     const INITIAL_JOBS = [
@@ -212,7 +319,7 @@
       { id: "VAGA-062", dataBusca: "13/12/2026", dataCandidatura: "Não informado", dataPublicacao: "12/11/2026", dataFechamento: "12/01/2027", nome: "Analista de Suporte de TI Júnior (Com Foco em Redes)", empresa: "FMU", link: "https://fmu.gupy.io/jobs/12878666", fonte: "Gupy (Página oficial)", local: "São Paulo/SP", modelo: "Presencial", salario: "Salário não informado", nota: 40, classificacao: "Descartar", status: "DESCARTADA", motivoCompatibilidade: "Fora da área profissional.", principaisGaps: "Infraestrutura de TI e redes.", motivoDescarte: "Cargo técnico de infraestrutura de TI e redes (TCP/IP, switches, roteadores, cabeamento estruturado), totalmente fora do escopo de Marketing, CRM, Estratégia Comercial e Comunicação.", carta: "", proximaAcao: "Descartada (< 65 pontos)" }
     ];
 
-    const STORAGE_KEY = "kelly_gsites_state_v6";
+    const STORAGE_KEY = "kelly_gsites_state_v7";
     let jobs = loadJobs();
 
     fetch('./vagas.json?_=' + Date.now())
@@ -343,6 +450,7 @@
         const options = STATUS_LIST.map(s => `<option value="${s}" ${s === job.status ? "selected" : ""}>${s}</option>`).join("");
         const detailsId = "det-" + job.id;
         const closingChipClass = job.status === "VENCIDA" ? "chip chip-expired" : "chip";
+        const skillsHtml = (job.habilidadesGupy || []).map(sk => `<span class="skill-pill">${sk}</span>`).join("");
 
         card.innerHTML = `
           <div class="job-top">
@@ -378,6 +486,7 @@
             <div class="details-item"><strong>Classificação (${job.nota}/100):</strong> ${job.classificacao}</div>
             <div class="details-item"><strong>Motivo da compatibilidade:</strong> ${job.motivoCompatibilidade}</div>
             <div class="details-item"><strong>Principais gaps:</strong> ${job.principaisGaps}</div>
+            ${skillsHtml ? `<div class="skills-box"><span class="skills-title">Top 3 Habilidades Gupy para destacar</span><div class="skills-list">${skillsHtml}</div></div>` : ""}
             ${job.motivoDescarte ? `<div class="discard-box"><strong>Motivo do descarte:</strong> ${job.motivoDescarte}</div>` : ""}
             ${job.carta ? `<div class="carta-box"><div class="carta-head"><span>Carta de apresentação preparada</span><button type="button" class="btn-copy" data-copy-id="${job.id}">Copiar carta</button></div><pre class="carta-text">${job.carta}</pre></div>` : ""}
           </div>
