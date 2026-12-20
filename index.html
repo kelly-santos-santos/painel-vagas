@@ -41,6 +41,9 @@
     .filter-pill.active { background: #00a8a8; border-color: #00a8a8; color: #ffffff; }
     .search-box { width: 260px; max-width: 100%; background: #fafafa; border: 1.5px solid #d4d4d8; border-radius: 999px; padding: 7px 14px; font-size: 13px; color: #18181b; outline: none; }
     .search-box:focus { border-color: #ff6f00; background: #ffffff; }
+    .section-divider { margin: 10px 0 2px; padding: 8px 14px; border-radius: 10px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+    .section-divider.expired { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+    .section-divider.discarded { background: #e4e4e7; color: #3f3f46; border: 1px solid #d4d4d8; }
     .jobs-list { display: flex; flex-direction: column; gap: 14px; }
     .job-card { background: #ffffff; border-radius: 16px; padding: 18px 20px; border: 1px solid #e4e4e7; border-left: 6px solid #00a8a8; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05); }
     .job-card.discarded { border-left-color: #a1a1aa; opacity: 0.90; }
@@ -137,9 +140,10 @@
     const GITHUB_REPO = "painel-vagas";
     const GITHUB_FILE = "vagas.json";
     const TOKEN_KEY = "kelly_gh_sync_token";
+    const CUTOFF_SCORE = 65;
 
     const STATUS_LIST = ["PARA AVALIAR", "APROVADA POR MIM", "CANDIDATURA EM PREPARAÇÃO", "CANDIDATADA", "EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PENDENTE", "PROPOSTA", "VENCIDA", "ENCERRADA", "DESCARTADA"];
-    const PROTECTED_STATUSES = ["CANDIDATADA", "EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PROPOSTA", "ENCERRADA", "DESCARTADA"];
+    const PROGRESS_STATUSES = ["CANDIDATADA", "EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PROPOSTA"];
 
     const NEW_JOBS_SEED = [
       {
@@ -315,7 +319,7 @@
       "VAGA-008": ["Análise de Performance", "Pacote Office", "Condução de Projetos"],
       "VAGA-030": ["CRM (Customer Relationship Management)", "Jornada do Cliente", "Análise de Performance"],
       "VAGA-039": ["Análise de Performance", "Pacote Office", "Condução de Projetos"],
-      "VAGA-025": ["Análise de Performance", "Condução de Projetos", "Comunicação"],
+      "VAGA-025": ["CRM (Customer Relationship Management)", "Análise de Performance", "Omnichannel"],
       "VAGA-035": ["CRM (Customer Relationship Management)", "Análise de Performance", "Inteligência Artificial"],
       "VAGA-059": ["Produtos Financeiros", "Análise de Dados", "Condução de Projetos"],
       "VAGA-060": ["Comunicação", "Inteligência Artificial", "Marketing Digital"],
@@ -403,12 +407,38 @@
       return c ? c.getTime() < Date.now() : false;
     }
 
+    function hasProgress(status) {
+      return PROGRESS_STATUSES.includes(status);
+    }
+
     function applyAutoExpiration(job) {
       const enriched = { ...job, habilidadesGupy: inferGupySkills(job) };
-      if (isDateExpired(enriched.dataFechamento) && !PROTECTED_STATUSES.includes(enriched.status)) {
+      if (!hasProgress(enriched.status) && enriched.status !== "DESCARTADA" && enriched.status !== "ENCERRADA" && isDateExpired(enriched.dataFechamento)) {
         return { ...enriched, status: "VENCIDA", proximaAcao: "Prazo encerrado em " + enriched.dataFechamento };
       }
       return enriched;
+    }
+
+    // Faixa 0: Ativas (>= 65 e não vencidas) ou com progresso no processo
+    // Faixa 1: Vencidas / encerradas sem progresso (antes das vagas < 65)
+    // Faixa 2: Descartadas ou abaixo de 65 (por último)
+    function getSortTier(job) {
+      const nota = Number(job.nota || 0);
+      if (job.status === "DESCARTADA" || nota < CUTOFF_SCORE) return 2;
+
+      const isExpiredWithoutProgress =
+        !hasProgress(job.status) &&
+        (job.status === "VENCIDA" || job.status === "ENCERRADA" || isDateExpired(job.dataFechamento));
+
+      return isExpiredWithoutProgress ? 1 : 0;
+    }
+
+    function sortJobs(list) {
+      return [...list].sort((a, b) => {
+        const tierDiff = getSortTier(a) - getSortTier(b);
+        if (tierDiff !== 0) return tierDiff;
+        return Number(b.nota || 0) - Number(a.nota || 0);
+      });
     }
 
     function todayBr() {
@@ -475,14 +505,14 @@
           if (resPublic.ok) data = await resPublic.json();
         }
         const merged = mergeWithNewJobs(data && Array.isArray(data.vagas) ? data.vagas : []);
-        jobs = merged.map(applyAutoExpiration).sort((a, b) => (b.nota || 0) - (a.nota || 0));
+        jobs = sortJobs(merged.map(applyAutoExpiration));
         if (data && data.atualizadoEm) {
           const el = document.getElementById("last-updated");
           if (el) el.textContent = "Atualizado " + data.atualizadoEm;
         }
         renderJobs();
       } catch (e) {
-        jobs = NEW_JOBS_SEED.map(applyAutoExpiration).sort((a, b) => (b.nota || 0) - (a.nota || 0));
+        jobs = sortJobs(NEW_JOBS_SEED.map(applyAutoExpiration));
         renderJobs();
         showToast("Erro ao carregar vagas do GitHub.");
       }
@@ -546,7 +576,7 @@
       window.__tt = setTimeout(() => { t.style.display = "none"; }, 3500);
     }
 
-    function scoreClass(nota) { return nota >= 80 ? "score-high" : (nota >= 65 ? "score-mid" : "score-low"); }
+    function scoreClass(nota) { return nota >= 80 ? "score-high" : (nota >= CUTOFF_SCORE ? "score-mid" : "score-low"); }
 
     function statusClass(status) {
       if (status === "CANDIDATADA" || status === "PROPOSTA") return "st-ok";
@@ -563,13 +593,13 @@
       if (filter === "Em processo") return ["EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "APROVADA POR MIM", "CANDIDATURA EM PREPARAÇÃO", "PROPOSTA"].includes(job.status);
       if (filter === "Avaliar") return job.status === "PARA AVALIAR";
       if (filter === "Pendentes") return job.status === "PENDENTE";
-      if (filter === "Descartadas") return ["DESCARTADA", "ENCERRADA", "VENCIDA"].includes(job.status);
+      if (filter === "Descartadas") return ["DESCARTADA", "ENCERRADA", "VENCIDA"].includes(job.status) || Number(job.nota || 0) < CUTOFF_SCORE;
       return true;
     }
 
     function updateKPIs() {
       const hojeStr = todayBr();
-      document.getElementById("kpi-candidaturas").textContent = jobs.filter(j => ["CANDIDATADA", "EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PROPOSTA"].includes(j.status)).length;
+      document.getElementById("kpi-candidaturas").textContent = jobs.filter(j => PROGRESS_STATUSES.includes(j.status)).length;
       document.getElementById("kpi-hoje").textContent = jobs.filter(j => j.dataCandidatura === hojeStr || j.dataBusca === hojeStr).length;
       document.getElementById("kpi-em-processo").textContent = jobs.filter(j => ["EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "PROPOSTA"].includes(j.status)).length;
       document.getElementById("kpi-para-avaliar").textContent = jobs.filter(j => j.status === "PARA AVALIAR").length;
@@ -595,6 +625,7 @@
     }
 
     function renderJobs() {
+      jobs = sortJobs(jobs);
       updateKPIs();
       const list = document.getElementById("jobs-list");
       const empty = document.getElementById("empty-state");
@@ -610,16 +641,37 @@
       if (!filtered.length) { empty.style.display = "block"; return; }
       empty.style.display = "none";
 
+      let addedExpiredDivider = false;
+      let addedDiscardedDivider = false;
+
       filtered.forEach(job => {
+        const tier = getSortTier(job);
+        if (currentFilter === "Todas" && !term) {
+          if (tier === 1 && !addedExpiredDivider) {
+            const div = document.createElement("div");
+            div.className = "section-divider expired";
+            div.textContent = "Vencidas sem progresso no processo (antes das vagas abaixo de 65)";
+            list.appendChild(div);
+            addedExpiredDivider = true;
+          }
+          if (tier === 2 && !addedDiscardedDivider) {
+            const div = document.createElement("div");
+            div.className = "section-divider discarded";
+            div.textContent = "Descartadas / Abaixo de 65";
+            list.appendChild(div);
+            addedDiscardedDivider = true;
+          }
+        }
+
         const card = document.createElement("article");
         let cardStateClass = "";
-        if (job.status === "VENCIDA") cardStateClass = " expired";
-        else if (job.status === "DESCARTADA" || job.status === "ENCERRADA") cardStateClass = " discarded";
+        if (tier === 1) cardStateClass = " expired";
+        else if (tier === 2) cardStateClass = " discarded";
 
         card.className = "job-card" + cardStateClass;
         const options = STATUS_LIST.map(s => `<option value="${s}" ${s === job.status ? "selected" : ""}>${s}</option>`).join("");
         const detailsId = "det-" + job.id;
-        const closingChipClass = job.status === "VENCIDA" ? "chip chip-expired" : "chip";
+        const closingChipClass = tier === 1 ? "chip chip-expired" : "chip";
         const skillsHtml = (job.habilidadesGupy || []).map(sk => `<span class="skill-pill">${sk}</span>`).join("");
 
         card.innerHTML = `
