@@ -17,10 +17,13 @@
     .hero-left p { font-size: 13px; color: #52525b; margin-top: 4px; }
     .hero-left p strong { color: #009999; font-weight: 700; }
     .sync-source-note { font-size: 11px; color: #71717a; margin-top: 5px; }
-    .sync-warn-banner { display: none; margin-bottom: 18px; padding: 11px 16px; border-radius: 12px; font-size: 12px; font-weight: 600; background: #fef3c7; border: 1px solid #f59e0b; color: #78350f; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .sync-warn-banner { display: none; margin-bottom: 14px; padding: 11px 16px; border-radius: 12px; font-size: 12px; font-weight: 600; background: #fef3c7; border: 1px solid #f59e0b; color: #78350f; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
     .sync-warn-banner.show { display: flex; }
     .btn-flush { background: #b45309; color: #ffffff; border: none; border-radius: 999px; padding: 6px 14px; font-size: 11px; font-weight: 700; cursor: pointer; }
     .btn-flush:hover { background: #92400e; }
+    .btn-push-all { margin: 0 auto 16px; display: block; background: #ff6f00; color: #ffffff; border: none; border-radius: 999px; padding: 10px 20px; font-size: 12px; font-weight: 800; cursor: pointer; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12); }
+    .btn-push-all:hover { background: #e65100; }
+    .btn-push-all:disabled { opacity: 0.7; cursor: default; }
     .hero-right { background: #00a8a8; color: #ffffff; padding: 20px 24px; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 8px; min-width: 220px; }
     .badge-live { display: inline-flex; align-items: center; gap: 7px; background: #ff6f00; color: #ffffff; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
     .dot { width: 8px; height: 8px; border-radius: 50%; background: #ffffff; }
@@ -29,7 +32,7 @@
     .btn-sync:hover { background: rgba(255, 255, 255, 0.28); }
     .btn-sync.connected { background: #18181b; border-color: #18181b; }
     @media (max-width: 680px) { .hero-shell { grid-template-columns: 1fr; } .hero-right { align-items: flex-start; } }
-    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
     .kpi-card { background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06); border: 1px solid #e4e4e7; text-align: center; }
     .kpi-top { padding: 7px 10px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #ffffff; }
     .kpi-card.teal .kpi-top { background: #00a8a8; }
@@ -107,7 +110,7 @@
     <header class="hero-shell">
       <div class="hero-left">
         <div class="title-accent"><span class="circle-badge"></span><h1>Candidaturas — Kelly Cristina</h1></div>
-        <p>Registro diário do agente: vagas analisadas, candidaturas enviadas e próximas etapas. <strong id="last-updated">Carregando atualização...</strong></p>
+        <p>Registro diário do agente: vagas analisadas, candidaturas enviadas e próximas etapas. <strong id="last-updated">Carregando horário de Brasília...</strong></p>
         <div id="sync-source-note" class="sync-source-note">Verificando fonte de dados...</div>
       </div>
       <div class="hero-right">
@@ -130,6 +133,8 @@
       <div class="kpi-card teal"><div class="kpi-top">Vagas analisadas</div><div class="kpi-body"><div id="kpi-analisadas" class="kpi-val">0</div></div></div>
       <div class="kpi-card dark"><div class="kpi-top">Descartadas / Vencidas</div><div class="kpi-body"><div id="kpi-descartadas" class="kpi-val">0</div></div></div>
     </section>
+
+    <button type="button" id="btn-push-all" class="btn-push-all">Enviar todas as 74 vagas do PC para o GitHub</button>
 
     <section class="toolbar">
       <div id="filter-container" class="filters">
@@ -327,6 +332,10 @@
       const get = t => (parts.find(p => p.type === t) || {}).value || "";
       const hh = get("hour") === "24" ? "00" : get("hour");
       return `${get("day")}/${get("month")}/${get("year")}, ${hh}:${get("minute")}`;
+    }
+
+    function nowBrDateTime() {
+      return formatDatePartsBR(new Date()) + " (Brasília)";
     }
 
     function formatUpdatedAtBR(rawStr, isoStr) {
@@ -685,8 +694,11 @@
 
       const el = document.getElementById("last-updated");
       if (el) {
-        const formatted = data ? formatUpdatedAtBR(data.atualizadoEm, data.atualizadoEmIso) : "";
-        el.textContent = formatted ? `Atualizado ${formatted}` : "Base local (22/12/2026)";
+        const agoraBR = nowBrDateTime();
+        const roboBR = data ? formatUpdatedAtBR(data.atualizadoEm, data.atualizadoEmIso) : "";
+        el.textContent = roboBR
+          ? `Aberto agora: ${agoraBR} • Último registro do robô: ${roboBR}`
+          : `Aberto agora: ${agoraBR}`;
       }
 
       const pendingCount = getPendingOverrideIds().length;
@@ -755,6 +767,9 @@
             if (fullJob) remoteJson.vagas.push({ ...fullJob });
           }
         });
+
+        remoteJson.atualizadoEm = nowBrDateTime();
+        remoteJson.atualizadoEmIso = new Date().toISOString();
 
         const msg = idsToPush.length === 1
           ? `Atualiza ${idsToPush[0]} para ${overridesSnapshot[idsToPush[0]].status} via painel`
@@ -1011,6 +1026,54 @@
         });
       });
     }
+
+    document.getElementById("btn-push-all").addEventListener("click", async () => {
+      const btn = document.getElementById("btn-push-all");
+      const token = getToken();
+      if (!token) {
+        showToast("Ative o token no botão do topo primeiro.");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "Enviando todas as vagas...";
+      const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${GITHUB_FILE}`;
+      try {
+        const getRes = await fetch(apiUrl, {
+          headers: { "Authorization": "Bearer " + token, "Accept": "application/vnd.github+json" },
+          cache: "no-store"
+        });
+        if (!getRes.ok) throw new Error("GET " + getRes.status);
+        const fileMeta = await getRes.json();
+        const remoteJson = JSON.parse(base64ToUtf8(fileMeta.content));
+
+        remoteJson.vagas = jobs.map(j => ({ ...j }));
+        remoteJson.atualizadoEm = nowBrDateTime();
+        remoteJson.atualizadoEmIso = new Date().toISOString();
+
+        const putRes = await fetch(apiUrl, {
+          method: "PUT",
+          headers: {
+            "Authorization": "Bearer " + token,
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            message: `Sincroniza todas as ${jobs.length} vagas do PC para o GitHub`,
+            content: utf8ToBase64(JSON.stringify(remoteJson, null, 2)),
+            sha: fileMeta.sha
+          })
+        });
+        if (!putRes.ok) throw new Error("PUT " + putRes.status);
+
+        showToast(`Pronto! Todas as ${jobs.length} vagas foram salvas no GitHub.`);
+        btn.textContent = "Tudo sincronizado ✓ (pode recarregar o celular)";
+        setSourceNote(`Fonte: API GitHub (tempo real) (${jobs.length} no JSON • ${jobs.length} exibidas)`);
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = "Enviar todas as 74 vagas do PC para o GitHub";
+        showToast("Erro ao enviar: " + (err.message || err));
+      }
+    });
 
     document.getElementById("btn-flush-pending").addEventListener("click", () => {
       flushPendingSync();
