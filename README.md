@@ -1,6 +1,6 @@
 # Painel Automático de Candidaturas — Kelly Cristina Santos e Santos
 
-Este pacote contém seu painel com o visual turquesa e laranja (`index.html`) conectado a uma automação gratuita no GitHub Actions que busca vagas automaticamente às **08:00, 10:00, 12:00, 14:00, 16:00, 18:00, 20:00 e 22:00** (horário de São Paulo) e atualiza o site sozinho.
+Este pacote contém seu painel com o visual turquesa e laranja (`index.html`) conectado a uma automação gratuita no GitHub Actions que busca vagas automaticamente às **08:00, 10:00, 12:00, 14:00, 16:00, 18:00, 20:00 e 22:00** (horário de Brasília) e atualiza o site sozinho.
 
 ## Como publicar e ligar ao seu Google Sites
 1. Crie uma conta gratuita no **GitHub** (github.com) e crie um repositório público chamado `painel-vagas`.
