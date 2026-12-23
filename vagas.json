@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:12 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:13 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -680,17 +680,18 @@
       "salario": "Salário não informado",
       "nota": 82,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Empresa líder global em tecnologia e marketplace/e-commerce (segmento prioritário), nível Júnior, modelo híbrido em São Paulo, atuação com réguas de comunicação e engajamento para parceiros vendedores, análise de métricas de campanhas e criação de materiais educativos e treinamentos.",
       "principaisGaps": "Inglês intermediário a avançado exigido para documentação interna e alinhamentos regionais.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Amazon Brasil,\n\nGostaria de apresentar minha candidatura à vaga de Analista de Marketing e CRM Júnior. A proposta de desenvolver comunicações relevantes, materiais de capacitação e réguas de relacionamento orientadas por métricas para impulsionar parceiros vendedores conversa diretamente com a minha trajetória profissional.\n\nNa Bayer, atuo em CRM e Excelência Comercial para a América Latina, estruturando campanhas digitais por e-mail e WhatsApp, criando materiais de treinamento, intranet e vídeos instrutivos com apoio de ferramentas de inteligência artificial e acompanhando indicadores de desempenho para orientar planos de ação. Somado a isso, geri por mais de três anos minha própria operação de varejo e e-commerce, vivenciando na prática a rotina de vendas online e relacionamento com clientes.\n\nConcluo minha graduação em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar organização, visão de e-commerce e foco em resultados ao time da Amazon.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-037)",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Performance",
         "Automação de Marketing"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:13:40.556Z"
     },
     {
       "id": "VAGA-043",
@@ -2036,5 +2037,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:12:35.922Z"
+  "atualizadoEmIso": "2026-12-23T15:13:42.754Z"
 }
