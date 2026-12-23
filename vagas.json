@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 11:59 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:02 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -308,7 +308,7 @@
     {
       "id": "VAGA-059",
       "dataBusca": "13/12/2026",
-      "dataCandidatura": "Não informado",
+      "dataCandidatura": "23/12/2026",
       "dataPublicacao": "10/12/2026",
       "dataFechamento": "31/12/2026",
       "nome": "Analista Marketing Jr (Sustentação e Operações Vivo Pay)",
@@ -320,17 +320,18 @@
       "salario": "Salário não informado",
       "nota": 88,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "CANDIDATADA",
       "motivoCompatibilidade": "Empresa líder em tecnologia e serviços financeiros digitais (Vivo Pay Crediário — dois segmentos prioritários unidos), nível Júnior, publicada em 10/12/2026, escopo totalmente aderente à atuação atual: apoio às áreas comerciais e de atendimento na resolução de dúvidas operacionais, elaboração e atualização de controles, relatórios e indicadores em Excel/PowerPoint e documentação de processos e fluxos operacionais.",
       "principaisGaps": "Vivência prévia em operações de produtos financeiros ou crediário (desejável).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Vivo,\n\nEscrevo para manifestar meu interesse na oportunidade de Analista Marketing Jr para a operação do Vivo Pay Crediário. A missão de sustentar a operação do produto, apoiar as áreas comerciais e de atendimento, documentar fluxos e atualizar indicadores de desempenho reflete exatamente o trabalho que realizo com excelência no meu dia a dia.\n\nNa Bayer, atuo na área de Excelência Comercial e CRM para a América Latina, onde apoio a força de vendas na resolução de demandas operacionais, atualizo painéis e controles de indicadores em Excel e PowerPoint e documento fluxos e processos em nossa intranet. Essa base se soma à minha vivência anterior no setor financeiro como analista de cobrança na CredSystem e ao suporte técnico e atendimento ao cliente na Viasat.\n\nConcluo minha graduação em Publicidade e Propaganda agora em dezembro de 2026 e fico à disposição para conversar sobre como posso contribuir com organização, visão analítica e agilidade para a operação do Vivo Pay.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-059)",
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "habilidadesGupy": [
         "Produtos Financeiros",
         "Análise de Dados",
         "Condução de Projetos"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:02:53.600Z"
     },
     {
       "id": "VAGA-025",
@@ -2030,5 +2031,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:59:16.518Z"
+  "atualizadoEmIso": "2026-12-23T15:02:55.842Z"
 }
