@@ -1264,17 +1264,18 @@
       "salario": "Salário não informado",
       "nota": 76,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Empresa multinacional de tecnologia (segmento prioritário), nível Assistente Jr, modelo híbrido em São Paulo, atuação com gestão de marca seguindo identidade visual global, acompanhamento de KPIs de fidelidade de clientes, colaboração na gestão de budget e suporte administrativo em Pacote Office.",
       "principaisGaps": "Contrato por prazo determinado (vaga temporária) e desejável conhecimento em SAP/Sankhya.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Konica Minolta,\n\nEscrevo para manifestar meu interesse na vaga de Assistente de Marketing Jr em São Paulo. Tenho grande afinidade com o ambiente de multinacional de tecnologia e com o desafio de apoiar a consistência da marca, o acompanhamento de indicadores de fidelidade e a organização administrativa e orçamentária da área.\n\nAtualmente na Bayer, atuo em Excelência Comercial e CRM para a América Latina, cuidando da padronização de materiais e comunicados, acompanhando indicadores de desempenho em painéis e apoiando processos administrativos e controle de entregas com fornecedores. Essa base se soma à minha formação técnica em Administração pela ETEC e à conclusão do bacharelado em Publicidade e Propaganda agora em dezembro de 2026.\n\nFico à disposição para conversar sobre como posso contribuir com organização, agilidade e zelo pela marca ao time da Konica Minolta.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-050)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "Análise de Performance",
         "Jornada do Cliente",
         "Inteligência Artificial"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T16:12:40.980Z"
     },
     {
       "id": "VAGA-094",
@@ -2045,5 +2046,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:12:35.152Z"
+  "atualizadoEmIso": "2026-12-23T16:12:42.574Z"
 }
