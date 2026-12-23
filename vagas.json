@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 13:51 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:52 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2151,7 +2151,7 @@
       "salario": "Salário não informado",
       "nota": 85,
       "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "Inteligência Artificial",
         "CRM (Customer Relationship Management)",
@@ -2161,10 +2161,10 @@
       "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
       "motivoDescarte": "",
       "carta": "",
-      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "origemManual": true,
-      "atualizadoEmIso": "2026-12-23T16:51:38.549Z"
+      "atualizadoEmIso": "2026-12-23T16:52:29.294Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:51:39.452Z"
+  "atualizadoEmIso": "2026-12-23T16:52:30.972Z"
 }
