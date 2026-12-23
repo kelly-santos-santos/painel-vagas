@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 13:34 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:36 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -2106,7 +2106,36 @@
       "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-23T16:34:57.135Z"
+    },
+    {
+      "id": "VAGA-104",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "23/12/2026",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Marketing Jr Analyst",
+      "empresa": "Bayer",
+      "link": "https://www.linkedin.com/jobs/view/4505488451/",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "",
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-23T16:36:15.850Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:34:59.014Z"
+  "atualizadoEmIso": "2026-12-23T16:36:17.730Z"
 }
