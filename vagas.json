@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 13:39 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:51 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2135,7 +2135,36 @@
         "Análise de Performance",
         "Condução de Projetos"
       ]
+    },
+    {
+      "id": "VAGA-105",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "23/12/2026",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de planejamento comercial pleno - Eficiência",
+      "empresa": "Ifood",
+      "link": "https://www.linkedin.com/jobs/view/4497235551/",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Inteligência Artificial",
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "",
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-23T16:51:38.549Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:39:43.267Z"
+  "atualizadoEmIso": "2026-12-23T16:51:39.452Z"
 }
