@@ -1292,7 +1292,7 @@
       "salario": "Salário não informado",
       "nota": 76,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "Marketing Digital",
         "Análise de Performance",
@@ -1302,7 +1302,8 @@
       "principaisGaps": "Empresa confidencial na publicação; validar setor e modelo de trabalho na página antes de enviar.",
       "motivoDescarte": "",
       "carta": "",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-094)"
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
+      "atualizadoEmIso": "2026-12-23T16:12:44.300Z"
     },
     {
       "id": "VAGA-095",
@@ -2046,5 +2047,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:12:42.574Z"
+  "atualizadoEmIso": "2026-12-23T16:12:45.896Z"
 }
