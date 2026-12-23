@@ -764,17 +764,18 @@
       "salario": "Salário não informado",
       "nota": 82,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Setor de saúde de alta relevância, nível Júnior, publicação recente (09/12/2026), atuação com execução de estratégias de marca, consistência visual e de mensagens em diferentes canais, análises comparativas de mercado, relacionamento com fornecedores e parceiros e controle de prazos e processos.",
       "principaisGaps": "Inglês intermediário mencionado nos requisitos e modelo presencial em São Paulo.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) do Grupo Santa Joana,\n\nTenho grande admiração pela referência e pelo cuidado do Grupo Santa Joana na área da saúde e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Júnior. A oportunidade de fortalecer o posicionamento institucional da marca, garantindo consistência de linguagem e excelência na entrega dos projetos, conversa diretamente com a minha trajetória.\n\nAtualmente na Bayer, integro a área de Excelência Comercial e CRM para a América Latina, atuando na padronização de materiais e comunicados em diferentes canais, no relacionamento próximo com fornecedores e parceiros e no controle rigoroso de prazos, processos e indicadores. Essa base é complementada pela minha experiência anterior com criação de identidade visual e gestão comercial.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e será uma honra contribuir com organização, atenção aos detalhes e propósito para a comunicação do Grupo Santa Joana.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-053)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Inteligência Artificial",
         "Comunicação"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:16:31.971Z"
     },
     {
       "id": "VAGA-010",
@@ -2039,5 +2040,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:16:28.906Z"
+  "atualizadoEmIso": "2026-12-23T15:16:33.821Z"
 }
