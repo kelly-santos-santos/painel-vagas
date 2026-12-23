@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:18 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:48 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -863,7 +863,7 @@
     {
       "id": "VAGA-049",
       "dataBusca": "09/12/2026",
-      "dataCandidatura": "Não informado",
+      "dataCandidatura": "23/12/2026",
       "dataPublicacao": "08/12/2026",
       "dataFechamento": "05/02/2027",
       "nome": "Media Analyst JR (Retail Media) | São Paulo",
@@ -875,17 +875,18 @@
       "salario": "Salário não informado",
       "nota": 80,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "CANDIDATADA",
       "motivoCompatibilidade": "Empresa de tecnologia, dados e marketing digital (segmento prioritário), nível Júnior, modelo híbrido em São Paulo, rotina focada em extração e atualização de relatórios diários/semanais/mensais de resultados de campanhas, análise de performance propondo melhorias, uso de Excel e Google Workspace (Sheets/Slides) e colaboração próxima com analistas e lideranças.",
       "principaisGaps": "Foco específico em operação de Retail Media e ferramenta Supermetrics (perfil aberto para desenvolvimento técnico).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Cadastra,\n\nAdmiro a atuação da Cadastra na integração entre dados, tecnologia e performance e gostaria de apresentar minha candidatura à vaga de Media Analyst JR em Retail Media. A oportunidade de transformar relatórios recorrentes de campanhas em análises práticas de melhoria de desempenho conversa diretamente com o que venho construindo na minha trajetória.\n\nNa Bayer, atuo na área de Excelência Comercial e CRM para a América Latina, consolidando dados e atualizando painéis de indicadores comerciais para apoiar planos de ação da liderança e da força de vendas. Também possuo certificações recentes em Métricas Digitais e Marketing Inteligente, além de vivência prática com e-commerce adquirida quando geri minha própria operação comercial.\n\nConcluo minha graduação em Publicidade e Propaganda agora em dezembro de 2026 e será uma satisfação contribuir com pensamento analítico, organização em Excel e foco em resultados para a equipe da Cadastra.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-049)",
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "habilidadesGupy": [
         "Análise de Performance",
         "Análise de Dados",
         "Marketing Digital"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:48:48.138Z"
     },
     {
       "id": "VAGA-054",
@@ -2041,5 +2042,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:18:04.382Z"
+  "atualizadoEmIso": "2026-12-23T15:48:50.559Z"
 }
