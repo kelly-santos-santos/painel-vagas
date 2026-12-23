@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:16 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:18 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -819,17 +819,18 @@
       "salario": "Salário não informado",
       "nota": 81,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Marketplace e e-commerce de grande escala (segmento prioritário), nível Júnior, modelo híbrido em São Paulo, atuação com réguas de comunicação e engajamento para vendedores/parceiros, acompanhamento de métricas de campanhas e alinhamento com áreas comerciais.",
       "principaisGaps": "Inglês intermediário a avançado desejável para alinhamento com times regionais e ritmo intenso de campanhas promocionais de e-commerce.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Shopee Brasil,\n\nGostaria de apresentar minha candidatura à vaga de Analista de Marketing e Relacionamento B2B Júnior. Acompanho o crescimento acelerado da Shopee no varejo digital brasileiro e acredito que minha combinação entre vivência prática de e-commerce e operação estruturada de relacionamento pode agregar bastante ao time.\n\nAtualmente na Bayer, atuo em CRM e Excelência Comercial para a América Latina, conduzindo réguas de comunicação digital, acompanhando indicadores de desempenho em painéis e apoiando equipes comerciais com treinamentos e materiais estratégicos. Somado a isso, geri por mais de três anos minha própria operação de varejo e e-commerce, cuidando de relacionamento com clientes, campanhas promocionais e controle comercial.\n\nConcluo minha graduação em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso contribuir com organização, visão comercial e foco em resultados na Shopee.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-032)",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Performance",
         "Automação de Marketing"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:18:02.339Z"
     },
     {
       "id": "VAGA-061",
@@ -2040,5 +2041,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:16:33.821Z"
+  "atualizadoEmIso": "2026-12-23T15:18:04.382Z"
 }
