@@ -238,17 +238,18 @@
       "salario": "Salário não informado",
       "nota": 89,
       "classificacao": "Compatibilidade alta",
-      "status": "VENCIDA",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Indústria farmacêutica de grande porte (segmento prioritário), nível Júnior, interface direta com Trade Marketing, Inteligência de Mercado e agências, acompanhamento de indicadores de marca, gestão de verbas e pacote Office intermediário (Excel/PowerPoint).",
       "principaisGaps": "Ferramentas específicas de auditoria farmacêutica (IQVIA, Close-Up, Dunnhumby) listadas apenas como diferencial, não eliminatórias.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Hypera Pharma,\n\nAcompanho a liderança da Hypera Pharma no mercado brasileiro de saúde e consumo e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Júnior em Consumer Health. Acredito que minha experiência recente na indústria farmacêutica, aliada ao meu olhar analítico e perfil colaborativo, pode contribuir diretamente para o acompanhamento das iniciativas e resultados das marcas.\n\nAtualmente na Bayer, integro a área de Excelência Comercial e CRM para a América Latina, atuando em interface constante com times de Produto, Trade, força de vendas e fornecedores. Na minha rotina, acompanho indicadores de desempenho em painéis, consolido dados em Excel para apoiar planos de ação e coordeno cronogramas e entregas de campanhas multicanal com rigoroso alinhamento de compliance. Antes disso, construí uma base sólida de operação comercial, gestão de estoque e relacionamento com clientes à frente do meu próprio negócio.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e possuo certificações recentes em Métricas Digitais e Marketing Inteligente. Será uma honra somar minha organização, vivência no setor farmacêutico e foco em resultado ao time da Hypera Pharma.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Prazo encerrado em 18/12/2026",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "Análise de Performance",
         "Marketing Digital",
         "Condução de Projetos"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T14:54:32.058Z"
     },
     {
       "id": "VAGA-030",
@@ -2029,5 +2030,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:54:08.609Z"
+  "atualizadoEmIso": "2026-12-23T14:54:34.170Z"
 }
