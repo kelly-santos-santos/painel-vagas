@@ -708,17 +708,18 @@
       "salario": "Salário não informado",
       "nota": 82,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "E-commerce e marketplace 3P (segmento prioritário), nível Assistente, aceita graduação cursando ou concluída em Publicidade e Propaganda/Marketing (colação em dez/2026), exige pacote Office com foco em Excel, atenção aos detalhes, alinhamento entre Marketing, Vendas e SAC, criação de cupons promocionais e aprovação de sellers marketplace.",
       "principaisGaps": "Modelo 100% presencial na Zona Sul de São Paulo e preferência por experiência prévia na plataforma VTEX.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Track&Field,\n\nAcompanho a força e o posicionamento da Track&Field no universo de bem-estar e gostaria de apresentar minha candidatura à vaga de Assistente de E-Commerce. A proposta de cuidar da qualidade das informações na jornada de compra online, alinhar campanhas com Marketing e Vendas e apoiar a operação de marketplace conversa diretamente com a minha trajetória profissional.\n\nAtualmente na Bayer, atuo em Excelência Comercial e CRM para a América Latina, garantindo a integridade de dados e processos, utilizando Excel no dia a dia e atuando em interface constante com times comerciais, produto e fornecedores. Somado a isso, geri por mais de três anos minha própria operação de e-commerce e varejo, cuidando diretamente de cadastro de produtos, campanhas promocionais, controle de estoque e experiência do cliente.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e fico à disposição para conversar sobre como posso somar organização, atenção aos detalhes e visão comercial ao time de e-commerce da Track&Field.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-043)",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "E-Commerce",
         "Marketplace",
         "Comunicação"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:13:55.749Z"
     },
     {
       "id": "VAGA-048",
@@ -2037,5 +2038,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:13:42.754Z"
+  "atualizadoEmIso": "2026-12-23T15:13:57.444Z"
 }
