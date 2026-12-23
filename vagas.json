@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:08 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:12 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -405,17 +405,18 @@
       "salario": "Salário não informado",
       "nota": 87,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Associação de redes farmacêuticas (segmento prioritário), nível Assistente, aceita graduação em Comunicação ou Marketing, valoriza expressamente conhecimento do setor farmacêutico, atendimento, estratégias de comunicação, pesquisas via Google e WhatsApp e conhecimento em inteligência artificial para otimização de tarefas operacionais.",
       "principaisGaps": "Modelo presencial em São Paulo/SP e diferencial de experiência prévia em atendimento publicitário de agência.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Farmarcas,\n\nTenho grande interesse na oportunidade de Assistente de Marketing na Farmarcas. A combinação entre o segmento farmacêutico, relacionamento próximo com associados, aplicação de pesquisas e uso de inteligência artificial para otimizar tarefas operacionais conversa diretamente com a minha experiência atual.\n\nAtualmente na Bayer, integro o time de Excelência Comercial e CRM para a América Latina, atuando em comunicação multicanal via e-mail e WhatsApp, apoio a equipes comerciais, organização de materiais e uso prático de ferramentas de IA generativa para agilizar rotinas e conteúdos. Somado a isso, possuo sólida experiência em atendimento e relacionamento com clientes adquirida na Viasat, na CredSystem e à frente do meu próprio negócio.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e seria uma satisfação somar minha vivência no setor farmacêutico, organização e entusiasmo ao time da Farmarcas.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-060)",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "Comunicação",
         "Inteligência Artificial",
         "Marketing Digital"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:12:23.222Z"
     },
     {
       "id": "VAGA-014",
@@ -2034,5 +2035,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:08:28.642Z"
+  "atualizadoEmIso": "2026-12-23T15:12:25.446Z"
 }
