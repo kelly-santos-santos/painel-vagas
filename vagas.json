@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:48 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:10 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -1098,7 +1098,7 @@
       "salario": "Salário não informado",
       "nota": 78,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "TESTE / CASE",
       "habilidadesGupy": [
         "Análise de Performance",
         "Análise de Dados",
@@ -1108,7 +1108,8 @@
       "principaisGaps": "Foco em PDV/bens de consumo (fora dos 4 segmentos prioritários) e prazo curto (fecha em 26/12/2026).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Plena Alimentos,\n\nGostaria de apresentar minha candidatura à vaga de Analista de Trade Marketing Júnior para a linha Petsko. A missão de transformar dados de inteligência comercial em análises práticas, planos de ação e acompanhamento de rentabilidade das campanhas reflete exatamente o trabalho que realizo no meu dia a dia.\n\nNa Bayer, atuo como Analista Jr de CRM e Excelência Comercial para a América Latina, acompanhando indicadores comerciais em painéis, consolidando dados em Excel para apoiar decisões de negócio e conduzindo projetos multidisciplinares com foco em eficiência. Antes disso, geri por quase três anos minha própria operação de varejo e e-commerce, vivenciando na prática calendários promocionais, giro de estoque e relacionamento comercial.\n\nRecém-formada em Publicidade e Propaganda pela UNINTER e certificada em Marketing Inteligente pela PUCRS, fico à disposição para conversar sobre como posso contribuir com organização, leitura de dados e agilidade para os resultados da Petsko.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-098)"
+      "proximaAcao": "Aguardando aprovação (OK VAGA-098)",
+      "atualizadoEmIso": "2026-12-23T16:10:42.382Z"
     },
     {
       "id": "VAGA-040",
@@ -2042,5 +2043,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:48:50.559Z"
+  "atualizadoEmIso": "2026-12-23T16:10:44.584Z"
 }
