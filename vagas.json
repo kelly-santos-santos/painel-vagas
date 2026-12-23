@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:13 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:16 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -736,17 +736,18 @@
       "salario": "Salário não informado",
       "nota": 82,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Nível Júnior em modelo híbrido em São Paulo, atuação direta com atualização de bases de controle de portfólio, cronogramas de lançamentos junto às áreas parceiras, cadastramento de informações para e-commerce, relatórios de acompanhamento de mercado e Pacote Office intermediário.",
       "principaisGaps": "Vivência no segmento pet/nutrição animal (não eliminatória) e desejável familiaridade com ferramentas como Monday e inglês intermediário.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da PremieRpet,\n\nAcompanho a referência e a qualidade da PremieRpet no mercado brasileiro e gostaria de apresentar minha candidatura à vaga de Analista de Marketing de Produtos JR em São Paulo. A proposta de manter bases de controle de portfólio atualizadas, acompanhar cronogramas de lançamentos com áreas parceiras e apoiar frentes de e-commerce e inteligência de mercado conversa diretamente com a minha experiência profissional.\n\nAtualmente na Bayer, integro o time de Excelência Comercial e CRM para a América Latina, atuando na atualização de painéis e bases operacionais, no acompanhamento de indicadores comerciais e na coordenação de entregas multidisciplinares entre produto, força de vendas e fornecedores. Somado a isso, geri por mais de três anos minha própria operação de varejo e e-commerce, cuidando diretamente de cadastro de produtos, controle de portfólio e análises comerciais.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar organização, leitura de dados e agilidade ao time de Marketing de Produtos da PremieRpet.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-048)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Dados",
         "E-Commerce"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:16:26.641Z"
     },
     {
       "id": "VAGA-053",
@@ -2038,5 +2039,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:13:57.444Z"
+  "atualizadoEmIso": "2026-12-23T15:16:28.906Z"
 }
