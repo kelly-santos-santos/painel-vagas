@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 11:54 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 11:59 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -1332,7 +1332,7 @@
       "salario": "Salário não informado",
       "nota": 74,
       "classificacao": "Boa compatibilidade",
-      "status": "EM PROCESSO",
+      "status": "TESTE / CASE",
       "motivoCompatibilidade": "Boa aderência em eventos, campanhas multicanal, negociação com fornecedores, alinhamento com Compliance/áreas internas e acompanhamento de KPIs.",
       "principaisGaps": "Posição Pleno com gestão orçamentária dedicada e exigência de Superior completo (conclusão dez/2026).",
       "motivoDescarte": "",
@@ -1340,7 +1340,7 @@
       "proximaAcao": "Candidatura enviada em 20/12/2026 — Aguardar retorno",
       "ultimaAtualizacao": "22/11/2026",
       "prazo": "23/12/2026",
-      "atualizadoEmIso": "2026-12-21T13:14:57.942Z",
+      "atualizadoEmIso": "2026-12-23T14:59:14.225Z",
       "habilidadesGupy": [
         "Análise de Performance",
         "Omnichannel",
@@ -2030,5 +2030,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:54:34.170Z"
+  "atualizadoEmIso": "2026-12-23T14:59:16.518Z"
 }
