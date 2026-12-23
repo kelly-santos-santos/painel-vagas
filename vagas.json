@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026, 11:32 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 11:46 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -72,17 +72,18 @@
       "salario": "Salário não informado",
       "nota": 93,
       "classificacao": "Compatibilidade excelente",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Líder nacional no varejo farmacêutico e saúde (segmento prioritário), nível Júnior, publicada em 10/12/2026, atuação direta com canais de CRM (e-mail marketing, push e WhatsApp), domínio do Pacote Office com ênfase em Excel para análises e manipulação de bases e foco em jornadas promocionais e fidelização.",
       "principaisGaps": "Vivência prévia em programas de fidelidade ou cuponagem em grande escala (listada como desejável, não eliminatória).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da RD Saúde,\n\nAcompanho a liderança e a transformação digital da RD Saúde no ecossistema brasileiro de saúde e bem-estar e gostaria de apresentar minha candidatura à vaga de Analista JR de CRM para Cupons 360. A proposta de operar canais de relacionamento, analisar bases em Excel e potencializar jornadas personalizadas conversa diretamente com o que venho construindo na minha trajetória.\n\nAtualmente na Bayer, integro o time de Excelência Comercial e CRM para a América Latina, atuando diariamente na operação de campanhas digitais por e-mail e WhatsApp, segmentação e higienização de bases e consolidação de indicadores em Excel para apoiar decisões de negócio. Essa rotina é complementada pela minha experiência anterior como empreendedora no varejo e e-commerce, onde conduzi ações promocionais e relacionamento direto com clientes.\n\nEstou concluindo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e será uma honra somar minha experiência no setor farmacêutico, olhar analítico e foco no cliente ao time de CRM da RD Saúde.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-058)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Omnichannel",
         "Análise de Dados"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T14:46:27.596Z"
     },
     {
       "id": "VAGA-029",
@@ -2024,5 +2025,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:32:53.619Z"
+  "atualizadoEmIso": "2026-12-23T14:46:29.270Z"
 }
