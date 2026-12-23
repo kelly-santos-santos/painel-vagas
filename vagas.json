@@ -428,17 +428,18 @@
       "salario": "Salário não informado",
       "nota": 86,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Nível Júnior, atuação analítica com planejamento, gestão e mensuração de resultados de campanhas, controle de faturamento/metas e suporte estratégico direto ao time comercial, além de modelo híbrido em São Paulo.",
       "principaisGaps": "Conhecimento prévio em Google AdManager e mídia programática (listados como diferenciais desejáveis, não eliminatórios).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) do Estadão,\n\nAcompanho a relevância e a transformação digital do Estadão e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Jr. A proposta de unir visão analítica, mensuração de desempenho de campanhas e suporte estratégico ao time comercial conversa diretamente com a minha trajetória profissional.\n\nAtualmente na Bayer, atuo na área de Excelência Comercial e CRM para a América Latina, acompanhando indicadores de desempenho em painéis, consolidando dados para tomada de decisão, apoiando a força de vendas com materiais e treinamentos e garantindo o cumprimento rigoroso de prazos e processos. Essa base analítica se soma à minha experiência anterior como empreendedora, onde conduzi negociações comerciais, controle financeiro e planejamento de ações promocionais.\n\nConcluo o bacharelado em Publicidade e Propaganda em dezembro de 2026 e possuo certificações recentes em Métricas Digitais e Marketing Inteligente. Será uma satisfação contribuir com organização, leitura de dados e agilidade para os projetos e resultados comerciais do Estadão.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-014)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "Comunicação",
         "Análise de Performance",
         "Condução de Projetos"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T14:46:47.594Z"
     },
     {
       "id": "VAGA-036",
@@ -2025,5 +2026,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:46:29.270Z"
+  "atualizadoEmIso": "2026-12-23T14:46:49.191Z"
 }
