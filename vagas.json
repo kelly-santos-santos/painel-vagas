@@ -646,17 +646,18 @@
       "salario": "Salário não informado",
       "nota": 82,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Indústria farmacêutica nacional de grande porte (segmento prioritário), nível Júnior, aceita graduação completa ou cursando, exige interface com equipes internas, parceiros e fornecedores, organização de pautas/cronogramas e acompanhamento de métricas e resultados.",
       "principaisGaps": "Foco principal em operação diária de Instagram, TikTok e edição rápida de conteúdo para redes sociais.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Cimed,\n\nEscrevo para manifestar meu interesse na vaga de Analista de Comunicação Jr. Admiradora da energia, da proximidade com o público e da força da Cimed no mercado farmacêutico brasileiro, acredito que minha vivência no setor e minha organização na entrega de conteúdos e projetos podem somar bastante ao time.\n\nNa Bayer, atuo em Excelência Comercial e Comunicação para a América Latina, produzindo materiais, newsletters, conteúdos para intranet e vídeos instrutivos com apoio de ferramentas digitais e inteligência artificial, além de gerenciar cronogramas, fazer interface com fornecedores e acompanhar métricas de engajamento para propor melhorias. Antes disso, também geri a comunicação digital e o relacionamento com clientes do meu próprio negócio.\n\nConcluo minha graduação em Publicidade e Propaganda agora em dezembro de 2026 e fico à disposição para conversar sobre como posso contribuir com criatividade, ritmo e consistência para as marcas da Cimed.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-015)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "Análise de Performance",
         "Inteligência Artificial",
         "Comunicação"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T14:46:55.545Z"
     },
     {
       "id": "VAGA-037",
@@ -2026,5 +2027,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:46:49.191Z"
+  "atualizadoEmIso": "2026-12-23T14:46:57.585Z"
 }
