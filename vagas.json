@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:02 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:03 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -375,7 +375,7 @@
       "salario": "Salário não informado",
       "nota": 87,
       "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
+      "status": "EM PROCESSO",
       "habilidadesGupy": [
         "Marketing Digital",
         "Análise de Performance",
@@ -386,7 +386,7 @@
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Vivo,\n\nTenho grande interesse na oportunidade de Analista de Marketing Júnior para a Vice-Presidência de Inovação e Novos Negócios. Admiro a capacidade da Vivo de expandir seu ecossistema digital e acredito que minha experiência unindo análise de dados, operação omnichannel e uso prático de inteligência artificial pode contribuir diretamente para a área.\n\nNa Bayer, atuo como Analista Jr em CRM e Excelência Comercial para a América Latina, acompanhando indicadores comerciais em painéis, apoiando decisões baseadas em esforço versus benefício e operando campanhas digitais em grande escala. Antes disso, construí visão prática de negócio à frente do meu próprio e-commerce e trabalhei com Salesforce na Viasat.\n\nRecém-formada em Publicidade e Propaganda pela UNINTER e certificada em Marketing Inteligente pela PUCRS, fico à disposição para conversar sobre como posso somar agilidade e visão analítica ao time da Vivo.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
       "proximaAcao": "Candidatura enviada em 20/12/2026 — Aguardar retorno",
-      "atualizadoEmIso": "2026-12-20T21:32:46.335Z"
+      "atualizadoEmIso": "2026-12-23T15:03:02.525Z"
     },
     {
       "id": "VAGA-060",
@@ -2031,5 +2031,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:02:55.842Z"
+  "atualizadoEmIso": "2026-12-23T15:03:04.192Z"
 }
