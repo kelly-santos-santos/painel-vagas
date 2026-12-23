@@ -1,0 +1,47 @@
+name: Busca 24/7 de Vagas (Brasília)
+
+on:
+  schedule:
+    # Executa 24h por dia, 7 dias por semana (a cada 3 horas: 00h, 03h, 06h, 09h, 12h, 15h, 18h, 21h Brasília)
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-vagas:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Sao_Paulo
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências
+        run: pip install --quiet requests
+
+      - name: Executar busca, validação de links e alertas push
+        run: python atualizar_vagas.py
+
+      - name: Salvar atualizações no vagas.json (sem conflito)
+        run: |
+          git config user.name "Agente de Vagas 24/7"
+          git config user.email "actions@github.com"
+          git add vagas.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza vagas 24/7 ($(date +'%d/%m/%Y %H:%M BRT'))"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "Nenhuma alteração para gravar."
+          fi
