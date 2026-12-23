@@ -1361,13 +1361,13 @@
       "salario": "Salário não informado",
       "nota": 74,
       "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Multinacional estruturada em São Paulo, nível Júnior alinhado ao momento de conclusão da graduação em Publicidade e Propaganda em dezembro de 2026.",
       "principaisGaps": "Descrição resumida na indexação pública (recomenda-se conferir os detalhes específicos de subárea diretamente na página oficial antes de avançar).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) do Grupo Yamaha Brasil,\n\nGostaria de apresentar minha candidatura à posição de Analista de Marketing Jr em São Paulo. Admiro a força da marca Yamaha no mercado brasileiro e acredito que minha experiência em ambiente multinacional, aliada à minha base comercial e analítica, pode contribuir para as entregas da área.\n\nAtualmente na Bayer, atuo em Excelência Comercial e CRM para a América Latina, acompanhando indicadores de desempenho, coordenando projetos e comunicados com times comerciais e garantindo o cumprimento de prazos e processos. Concluo minha graduação em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar resultados à equipe.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 23/12/2026",
-      "atualizadoEmIso": "2026-12-23T14:53:57.876Z",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
+      "atualizadoEmIso": "2026-12-23T14:54:06.137Z",
       "habilidadesGupy": [
         "Comunicação",
         "Análise de Performance",
@@ -2029,5 +2029,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:54:01.261Z"
+  "atualizadoEmIso": "2026-12-23T14:54:08.609Z"
 }
