@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 13:32 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:34 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -2077,7 +2077,36 @@
       "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-23T16:32:36.376Z"
+    },
+    {
+      "id": "VAGA-103",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "23/12/2026",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de E-commerce",
+      "empresa": "BYD Carreiras",
+      "link": "https://www.linkedin.com/jobs/view/4495560460/",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "E-Commerce",
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "",
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-23T16:34:57.135Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:32:38.276Z"
+  "atualizadoEmIso": "2026-12-23T16:34:59.014Z"
 }
