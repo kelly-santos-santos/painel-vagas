@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 11:46 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 11:47 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -836,17 +836,18 @@
       "salario": "Salário não informado",
       "nota": 81,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Nível Júnior, escopo alinhado à atuação em CRM: experiência com ferramentas de CRM e acompanhamento da jornada do cliente, mapeamento e melhoria de processos, interface com operações comerciais e análise de dados, relatórios e indicadores de performance.",
       "principaisGaps": "Empresa confidencial na publicação (sem identificação do setor antes da triagem) e modelo 100% presencial em São Paulo.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as),\n\nGostaria de apresentar minha candidatura à vaga de Analista CRM Jr em São Paulo. A proposta de unir acompanhamento da jornada do cliente, mapeamento e melhoria de processos e análise de indicadores de performance em interface com operações comerciais reflete diretamente o que venho construindo na minha trajetória.\n\nNa Bayer, atuo na área de Excelência Comercial e CRM para a América Latina, acompanhando operações diárias em CRM, consolidando relatórios e indicadores de desempenho, apoiando equipes comerciais e liderando melhorias de fluxo que aumentaram a rastreabilidade dos processos. Essa base é complementada pela minha vivência anterior com Salesforce na Viasat e pela gestão comercial do meu próprio negócio.\n\nConcluo minha graduação em Publicidade e Propaganda agora em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar organização, olhar analítico e foco em resultados à equipe.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-061)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Performance",
         "Análise de Dados"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T14:47:06.419Z"
     },
     {
       "id": "VAGA-049",
@@ -2027,5 +2028,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T14:46:57.585Z"
+  "atualizadoEmIso": "2026-12-23T14:47:08.452Z"
 }
