@@ -1236,17 +1236,18 @@
       "salario": "Salário não informado",
       "nota": 76,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "motivoCompatibilidade": "Nível Júnior, execução de estratégias de marketing e comunicação adaptada a diferentes públicos, cumprimento de cronogramas e produção de textos e conteúdos institucionais.",
       "principaisGaps": "Terceiro setor (fora dos segmentos prioritários), modelo presencial na Vila Clementino e foco maior em redes sociais e captação de recursos.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da Fundação Dorina Nowill para Cegos,\n\nTenho profundo respeito pelo impacto social e pela história da Fundação Dorina Nowill e gostaria de me candidatar à vaga de Analista de Marketing Jr. A oportunidade de colocar minhas habilidades de comunicação, planejamento e organização a serviço de uma causa tão relevante motiva muito a minha candidatura.\n\nNa minha trajetória na Bayer e em experiências anteriores com empreendedorismo e atendimento, desenvolvi facilidade para adaptar mensagens a diferentes públicos, estruturar campanhas, produzir textos e materiais institucionais e gerenciar prazos com responsabilidade. Concluo o curso de Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso somar ao time de marketing da Fundação.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-017)",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
       "habilidadesGupy": [
         "Comunicação",
         "Condução de Projetos",
         "Análise de Performance"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T16:12:33.439Z"
     },
     {
       "id": "VAGA-050",
@@ -2044,5 +2045,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:12:23.343Z"
+  "atualizadoEmIso": "2026-12-23T16:12:35.152Z"
 }
