@@ -1651,7 +1651,7 @@
     {
       "id": "VAGA-101",
       "dataBusca": "21/12/2026",
-      "dataCandidatura": "Não informado",
+      "dataCandidatura": "23/12/2026",
       "dataPublicacao": "17/11/2026",
       "dataFechamento": "16/12/2026",
       "nome": "Analista de Trade Marketing Jr",
@@ -1663,7 +1663,7 @@
       "salario": "Salário não informado",
       "nota": 60,
       "classificacao": "Descartar",
-      "status": "DESCARTADA",
+      "status": "CANDIDATADA",
       "habilidadesGupy": [
         "Análise de Performance",
         "Condução de Projetos",
@@ -1673,7 +1673,8 @@
       "principaisGaps": "Prazo oficial de inscrições encerrado em 16/12/2026 (vaga vencida).",
       "motivoDescarte": "Apesar da excelente aderência ao setor farmacêutico, o prazo oficial de inscrições encerrou em 16/12/2026 (vaga vencida).",
       "carta": "",
-      "proximaAcao": "Descartada (< 65 pontos)"
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
+      "atualizadoEmIso": "2026-12-23T15:03:49.317Z"
     },
     {
       "id": "VAGA-006",
@@ -2031,5 +2032,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:03:04.192Z"
+  "atualizadoEmIso": "2026-12-23T15:03:51.647Z"
 }
