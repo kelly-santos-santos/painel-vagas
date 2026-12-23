@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 13:10 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:12 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -957,7 +957,7 @@
       "salario": "Salário não informado",
       "nota": 79,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "Marketing Digital",
         "Comunicação",
@@ -967,7 +967,8 @@
       "principaisGaps": "Modelo 100% presencial na Vila Olímpia e setor pet (fora dos 4 segmentos prioritários).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da PremieRpet,\n\nAcompanho a força e o posicionamento da PremieRpet no mercado brasileiro e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Digital JR em São Paulo. A proposta de zelar pelas diretrizes de comunicação da marca, acompanhar a produção de peças junto ao time de design e dar suporte organizado às rotinas administrativas da área conversa diretamente com a minha trajetória.\n\nAtualmente na Bayer, atuo como Analista Jr de CRM e Excelência Comercial para a América Latina, estruturando materiais de comunicação, intranet, newsletters e campanhas omnichannel em parceria com diferentes áreas internas e fornecedores. Entre 2025 e 2026, participei da operação de 443 campanhas digitais e da internalização de eventos regionais, sempre garantindo consistência visual, cumprimento de prazos e foco em resultados.\n\nConcluí o bacharelado em Publicidade e Propaganda em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS. Será uma grande satisfação somar organização, criatividade e olhar analítico ao time de Marketing Digital da PremieRpet.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-097)"
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
+      "atualizadoEmIso": "2026-12-23T16:12:21.303Z"
     },
     {
       "id": "VAGA-003",
@@ -2043,5 +2044,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:10:44.584Z"
+  "atualizadoEmIso": "2026-12-23T16:12:23.343Z"
 }
