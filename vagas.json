@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 13:20 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 13:32 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -2048,7 +2048,36 @@
         "Análise de Performance",
         "Condução de Projetos"
       ]
+    },
+    {
+      "id": "VAGA-102",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "23/12/2026",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista Marketing Digital E-commerce",
+      "empresa": "Myralis",
+      "link": "https://www.linkedin.com/jobs/view/4463527456/",
+      "fonte": "Site oficial da empresa",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Marketing Digital",
+        "E-Commerce",
+        "CRM (Customer Relationship Management)"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "",
+      "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-23T16:32:36.376Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-23T16:20:33.563Z"
+  "atualizadoEmIso": "2026-12-23T16:32:38.276Z"
 }
