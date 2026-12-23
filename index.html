@@ -49,6 +49,25 @@
     .btn-push-all:disabled { opacity: 0.7; cursor: default; }
     .btn-toggle-skills { background: #ffffff; color: #3f3f46; border: 1.5px solid #d4d4d8; border-radius: 999px; padding: 8px 14px; font-size: 12px; font-weight: 700; cursor: pointer; }
     .btn-toggle-skills:hover { border-color: #00a8a8; color: #008b8b; }
+    .btn-add-job { background: #00a8a8; color: #ffffff; border: none; border-radius: 999px; padding: 9px 18px; font-size: 12px; font-weight: 800; cursor: pointer; box-shadow: 0 3px 10px rgba(0, 168, 168, 0.25); }
+    .btn-add-job:hover { background: #008b8b; }
+    .add-modal { width: 100%; max-width: 580px; background: #ffffff; border-radius: 18px; border: 1.5px solid #fed7aa; box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25); overflow: hidden; max-height: 88vh; display: flex; flex-direction: column; }
+    .add-modal-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; background: #00a8a8; color: #ffffff; }
+    .add-modal-head h2 { font-size: 15px; font-weight: 800; letter-spacing: 0.02em; }
+    .add-modal-close { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.45); color: #ffffff; border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .add-modal-body { padding: 16px 18px; overflow-y: auto; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 560px) { .form-grid { grid-template-columns: 1fr; } }
+    .form-field { display: flex; flex-direction: column; gap: 4px; }
+    .form-field.full { grid-column: 1 / -1; }
+    .form-field label { font-size: 11px; font-weight: 800; text-transform: uppercase; color: #52525b; letter-spacing: 0.03em; }
+    .form-field input, .form-field select, .form-field textarea { width: 100%; border: 1.5px solid #d4d4d8; border-radius: 10px; padding: 8px 11px; font-size: 13px; font-family: inherit; color: #18181b; background: #fafafa; outline: none; }
+    .form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: #ff6f00; background: #ffffff; }
+    .form-hint { font-size: 11px; color: #71717a; margin-top: 2px; }
+    .add-modal-footer { display: flex; justify-content: flex-end; gap: 10px; padding: 12px 18px; border-top: 1px solid #f4f4f5; background: #fafafa; }
+    .btn-cancel { background: #e4e4e7; color: #3f3f46; border: none; border-radius: 999px; padding: 8px 16px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .btn-save-job { background: #ff6f00; color: #ffffff; border: none; border-radius: 999px; padding: 8px 20px; font-size: 12px; font-weight: 800; cursor: pointer; }
+    .btn-save-job:hover { background: #e65100; }
 
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; margin-bottom: 16px; }
     .kpi-card { background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06); border: 1px solid #e4e4e7; text-align: center; }
@@ -202,6 +221,7 @@
     </section>
 
     <div class="quick-bar">
+      <button type="button" id="btn-add-job" class="btn-add-job">+ Adicionar vaga</button>
       <button type="button" id="btn-push-all" class="btn-push-all">Enviar todas as vagas do PC para o GitHub</button>
       <button type="button" id="btn-toggle-skills" class="btn-toggle-skills">Top 3 Gupy: Visível ✓</button>
     </div>
@@ -240,6 +260,92 @@
     </div>
   </div>
 
+  <div id="add-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Adicionar vaga manualmente">
+    <div class="add-modal">
+      <div class="add-modal-head">
+        <h2>+ Adicionar vaga manualmente</h2>
+        <button type="button" id="add-modal-close" class="add-modal-close">Fechar</button>
+      </div>
+      <form id="add-job-form" class="add-modal-body">
+        <div class="form-grid">
+          <div class="form-field full">
+            <label for="add-nome">Cargo *</label>
+            <input id="add-nome" type="text" required placeholder="Ex.: Analista de CRM Júnior" />
+          </div>
+          <div class="form-field">
+            <label for="add-empresa">Empresa *</label>
+            <input id="add-empresa" type="text" required placeholder="Ex.: Novartis, Itaú, Nubank..." />
+          </div>
+          <div class="form-field">
+            <label for="add-status">Status atual</label>
+            <select id="add-status">
+              <option value="CANDIDATADA" selected>CANDIDATADA</option>
+              <option value="EM PROCESSO">EM PROCESSO</option>
+              <option value="ENTREVISTA">ENTREVISTA</option>
+              <option value="TESTE / CASE">TESTE / CASE</option>
+              <option value="PARA AVALIAR">PARA AVALIAR</option>
+              <option value="APROVADA POR MIM">APROVADA POR MIM</option>
+              <option value="CANDIDATURA EM PREPARAÇÃO">CANDIDATURA EM PREPARAÇÃO</option>
+              <option value="PENDENTE">PENDENTE</option>
+              <option value="PROPOSTA">PROPOSTA</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <label for="add-link">Link da vaga (LinkedIn, Gupy, site oficial...)</label>
+            <input id="add-link" type="url" placeholder="https://www.linkedin.com/jobs/view/..." />
+          </div>
+          <div class="form-field">
+            <label for="add-fonte">Plataforma / Fonte</label>
+            <select id="add-fonte">
+              <option value="LinkedIn Jobs" selected>LinkedIn Jobs</option>
+              <option value="Gupy (Página oficial)">Gupy (Página oficial)</option>
+              <option value="Indeed">Indeed</option>
+              <option value="Glassdoor Brasil">Glassdoor Brasil</option>
+              <option value="Vagas.com">Vagas.com</option>
+              <option value="InfoJobs">InfoJobs</option>
+              <option value="Site oficial da empresa">Site oficial da empresa</option>
+              <option value="Indicação / Outro">Indicação / Outro</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="add-modelo">Modelo</label>
+            <select id="add-modelo">
+              <option value="Híbrido" selected>Híbrido</option>
+              <option value="Remoto">Remoto</option>
+              <option value="Presencial">Presencial</option>
+              <option value="Não informado">Não informado</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="add-local">Local</label>
+            <input id="add-local" type="text" value="São Paulo/SP" placeholder="Ex.: São Paulo/SP ou Remoto" />
+          </div>
+          <div class="form-field">
+            <label for="add-data-cand">Data da candidatura</label>
+            <input id="add-data-cand" type="text" placeholder="DD/MM/AAAA" />
+          </div>
+          <div class="form-field">
+            <label for="add-fechamento">Data de fechamento (opcional)</label>
+            <input id="add-fechamento" type="text" placeholder="DD/MM/AAAA" />
+          </div>
+          <div class="form-field">
+            <label for="add-nota">Aderência estimada (0 a 100)</label>
+            <input id="add-nota" type="number" min="0" max="100" value="85" />
+          </div>
+          <div class="form-field full">
+            <label for="add-obs">Observações / Próxima ação (opcional)</label>
+            <textarea id="add-obs" rows="2" placeholder="Ex.: Candidatura simplificada no LinkedIn, aguardando retorno do RH"></textarea>
+            <span class="form-hint">Ao salvar, o painel gera o próximo ID automático e sincroniza no GitHub para aparecer no PC e no POCO F5.</span>
+          </div>
+        </div>
+        <div class="add-modal-footer" style="margin: 14px -18px -16px;">
+          <button type="button" id="add-modal-cancel" class="btn-cancel">Cancelar</button>
+          <button type="submit" class="btn-save-job">Salvar e sincronizar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <div id="toast" class="toast"></div>
 
   <script>
@@ -254,6 +360,7 @@
     const ALERT_PREF_KEY = "kelly_push_alerts_enabled_v1";
     const ALERT_SENT_DAY_KEY = "kelly_push_alerts_last_day_v1";
     const SKILLS_VIS_KEY = "kelly_show_gupy_skills_v1";
+    const MANUAL_JOBS_KEY = "kelly_manual_jobs_v1";
     const CUTOFF_SCORE = 65;
     const BRAZIL_TZ = "America/Sao_Paulo";
 
@@ -2518,12 +2625,51 @@
       try { localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(list)); } catch (e) {}
     }
 
+    function escapeHtml(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function loadManualJobs() {
+      try {
+        const raw = localStorage.getItem(MANUAL_JOBS_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) { return []; }
+    }
+
+    function saveManualJob(jobObj) {
+      const list = loadManualJobs();
+      const idx = list.findIndex(x => x && x.id === jobObj.id);
+      if (idx >= 0) list[idx] = { ...jobObj };
+      else list.push({ ...jobObj });
+      try { localStorage.setItem(MANUAL_JOBS_KEY, JSON.stringify(list)); } catch (e) {}
+    }
+
+    function nextManualJobId() {
+      let maxNum = 101;
+      jobs.forEach(j => {
+        const m = String(j.id || "").match(/^VAGA-(\d+)$/i);
+        if (m) maxNum = Math.max(maxNum, parseInt(m[1], 10));
+      });
+      return "VAGA-" + String(maxNum + 1).padStart(3, "0");
+    }
+
     function mergeAllSources(remoteList) {
       const mapById = new Map();
       const localMap = loadLocalSavedMap();
+      const manualList = loadManualJobs();
       const overrides = loadOverrides();
 
       BASE_JOBS.forEach(j => { mapById.set(j.id, { ...j }); });
+
+      manualList.forEach(m => {
+        if (m && m.id && !mapById.has(m.id)) mapById.set(m.id, { ...m });
+      });
 
       (remoteList || []).forEach(v => {
         if (!v || !v.id) return;
@@ -3016,12 +3162,12 @@
               <div class="score-box ${scoreClass(job.nota)}">${job.nota}</div>
               <div>
                 <div class="job-title-row">
-                  <a class="job-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">${job.nome}</a>
-                  <span class="job-id">${job.id}</span>
+                  <a class="job-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(job.nome)}</a>
+                  <span class="job-id">${escapeHtml(job.id)}</span>
                   ${urgentBadge}
                   ${linkBadge}
                 </div>
-                <div class="company">${job.empresa}</div>
+                <div class="company">${escapeHtml(job.empresa)}</div>
               </div>
             </div>
             <div class="job-right">
@@ -3033,25 +3179,25 @@
             <span class="chip"><strong>Busca:</strong> ${normalizeDateBr(job.dataBusca) || "Não informado"}</span>
             <span class="chip"><strong>Publicada:</strong> ${normalizeDateBr(job.dataPublicacao) || "Não informado"}</span>
             <span class="${closingChipClass}"><strong>Fechamento:</strong> ${normalizeDateBr(job.dataFechamento) || "Não informado"}</span>
-            <span class="chip">${job.modelo || "Não informado"}</span>
-            <span class="chip">${job.local || "Não informado"}</span>
-            <span class="chip">${job.fonte || "Portal"}</span>
-            <span class="chip">${job.salario || "Salário não informado"}</span>
+            <span class="chip">${escapeHtml(job.modelo || "Não informado")}</span>
+            <span class="chip">${escapeHtml(job.local || "Não informado")}</span>
+            <span class="chip">${escapeHtml(job.fonte || "Portal")}</span>
+            <span class="chip">${escapeHtml(job.salario || "Salário não informado")}</span>
           </div>
           <div class="job-footer">
-            <span><strong>Próxima ação:</strong> ${job.proximaAcao || ""}</span>
+            <span><strong>Próxima ação:</strong> ${escapeHtml(job.proximaAcao || "")}</span>
             <div class="footer-actions">
               <a class="btn-alt-search" href="${fallbackUrl}" target="_blank" rel="noopener noreferrer" title="Se o link oficial estiver fora do ar, busque direto no Google">🔍 Link alternativo</a>
               <button type="button" class="btn-details" data-toggle="${detailsId}">Ver análise, gaps e carta</button>
             </div>
           </div>
           <div id="${detailsId}" class="details-box">
-            <div class="details-item"><strong>Classificação (${job.nota}/100):</strong> ${job.classificacao || ""}</div>
-            <div class="details-item"><strong>Motivo da compatibilidade:</strong> ${job.motivoCompatibilidade || ""}</div>
-            <div class="details-item"><strong>Principais gaps:</strong> ${job.principaisGaps || ""}</div>
+            <div class="details-item"><strong>Classificação (${job.nota}/100):</strong> ${escapeHtml(job.classificacao || "")}</div>
+            <div class="details-item"><strong>Motivo da compatibilidade:</strong> ${escapeHtml(job.motivoCompatibilidade || "")}</div>
+            <div class="details-item"><strong>Principais gaps:</strong> ${escapeHtml(job.principaisGaps || "")}</div>
             ${skillsHtml ? `<div class="skills-box ${showGupySkills ? "" : "hidden"}"><span class="skills-title">Top 3 Habilidades Gupy (estratégicas para ATS)</span><div class="skills-list">${skillsHtml}</div></div>` : ""}
-            ${job.motivoDescarte ? `<div class="discard-box"><strong>Motivo do descarte:</strong> ${job.motivoDescarte}</div>` : ""}
-            ${job.carta ? `<div class="carta-box"><div class="carta-head"><span>Carta de apresentação humanizada (sem travessões)</span><button type="button" class="btn-copy" data-copy-id="${job.id}">Copiar carta</button></div><pre class="carta-text">${job.carta}</pre></div>` : ""}
+            ${job.motivoDescarte ? `<div class="discard-box"><strong>Motivo do descarte:</strong> ${escapeHtml(job.motivoDescarte)}</div>` : ""}
+            ${job.carta ? `<div class="carta-box"><div class="carta-head"><span>Carta de apresentação humanizada (sem travessões)</span><button type="button" class="btn-copy" data-copy-id="${escapeHtml(job.id)}">Copiar carta</button></div><pre class="carta-text">${escapeHtml(job.carta)}</pre></div>` : ""}
           </div>
         `;
         list.appendChild(card);
@@ -3294,6 +3440,112 @@
       searchClearEl.classList.remove("show");
       renderJobs();
       searchInputEl.focus();
+    });
+
+    /* === Adicionar Vaga Manualmente (+ Sincronizar no GitHub) === */
+    function openAddJobModal() {
+      const form = document.getElementById("add-job-form");
+      if (form) form.reset();
+      document.getElementById("add-status").value = "CANDIDATADA";
+      document.getElementById("add-fonte").value = "LinkedIn Jobs";
+      document.getElementById("add-modelo").value = "Híbrido";
+      document.getElementById("add-local").value = "São Paulo/SP";
+      document.getElementById("add-data-cand").value = todayBr();
+      document.getElementById("add-nota").value = "85";
+      document.getElementById("add-modal-backdrop").classList.add("open");
+      setTimeout(() => document.getElementById("add-nome").focus(), 50);
+    }
+
+    function closeAddJobModal() {
+      document.getElementById("add-modal-backdrop").classList.remove("open");
+    }
+
+    document.getElementById("btn-add-job").addEventListener("click", openAddJobModal);
+    document.getElementById("add-modal-close").addEventListener("click", closeAddJobModal);
+    document.getElementById("add-modal-cancel").addEventListener("click", closeAddJobModal);
+    document.getElementById("add-modal-backdrop").addEventListener("click", e => {
+      if (e.target.id === "add-modal-backdrop") closeAddJobModal();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeAddJobModal();
+    });
+
+    document.getElementById("add-job-form").addEventListener("submit", e => {
+      e.preventDefault();
+      const nome = document.getElementById("add-nome").value.trim();
+      const empresa = document.getElementById("add-empresa").value.trim();
+      const linkRaw = document.getElementById("add-link").value.trim();
+      const status = document.getElementById("add-status").value;
+      const fonte = document.getElementById("add-fonte").value;
+      const modelo = document.getElementById("add-modelo").value;
+      const local = document.getElementById("add-local").value.trim() || "Não informado";
+      const dataCandInput = normalizeDateBr(document.getElementById("add-data-cand").value.trim());
+      const fechamentoInput = normalizeDateBr(document.getElementById("add-fechamento").value.trim()) || "Não informado";
+      const notaNum = Math.max(0, Math.min(100, parseInt(document.getElementById("add-nota").value, 10) || 85));
+      const obs = document.getElementById("add-obs").value.trim();
+
+      if (!nome || !empresa) {
+        showToast("Preencha pelo menos o Cargo e a Empresa.");
+        return;
+      }
+
+      if (linkRaw) {
+        const cleanLink = linkRaw.split("?")[0].replace(/\/+$/, "").toLowerCase();
+        const dup = jobs.find(j => j.link && j.link.split("?")[0].replace(/\/+$/, "").toLowerCase() === cleanLink);
+        if (dup && !confirm(`Esse link já está cadastrado na ${dup.id} (${dup.nome}). Deseja adicionar mesmo assim?`)) {
+          return;
+        }
+      }
+
+      const id = nextManualJobId();
+      const hoje = todayBr();
+      const isApplied = PROGRESS_STATUSES.includes(status);
+      const dataCand = dataCandInput || (isApplied ? hoje : "Não informado");
+      const classificacao = notaNum >= 90 ? "Compatibilidade excelente" : (notaNum >= 80 ? "Compatibilidade alta" : (notaNum >= CUTOFF_SCORE ? "Boa compatibilidade" : "Descartar"));
+      const proximaAcao = obs || (isApplied ? `Candidatura enviada em ${dataCand} — Aguardar retorno` : `Vaga adicionada manualmente em ${hoje}`);
+
+      const newJob = {
+        id: id,
+        dataBusca: hoje,
+        dataCandidatura: dataCand,
+        dataPublicacao: hoje,
+        dataFechamento: fechamentoInput,
+        nome: nome,
+        empresa: empresa,
+        link: linkRaw || buildFallbackSearchUrl({ nome, empresa }),
+        fonte: fonte,
+        local: local,
+        modelo: modelo,
+        salario: "Salário não informado",
+        nota: notaNum,
+        classificacao: classificacao,
+        status: status,
+        habilidadesGupy: inferGupySkills({ nome, empresa, motivoCompatibilidade: obs }),
+        motivoCompatibilidade: obs || "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+        principaisGaps: "Acompanhamento manual (sem análise automática pendente).",
+        motivoDescarte: "",
+        carta: "",
+        proximaAcao: proximaAcao,
+        origemManual: true,
+        atualizadoEmIso: new Date().toISOString()
+      };
+
+      saveManualJob(newJob);
+      jobs.unshift(newJob);
+      recordStatusChange(id);
+      setJobOverride(newJob);
+      saveLocalBackup(jobs);
+      closeAddJobModal();
+      jumpToJob(id);
+      updateSyncBanner();
+      checkAndRenderExpiringAlerts(false);
+
+      if (getToken()) {
+        scheduleSyncToGitHub(200);
+        showToast(`${id} (${empresa}) adicionada e enviando para o GitHub...`);
+      } else {
+        showToast(`${id} (${empresa}) salva neste aparelho. Ative o sync no topo para enviar ao GitHub.`);
+      }
     });
 
     updateSyncButton();
