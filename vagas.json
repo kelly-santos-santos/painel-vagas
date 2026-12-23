@@ -488,17 +488,18 @@
       "salario": "Salário não informado",
       "nota": 85,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Localização estratégica ao lado de Osasco (Alphaville, Barueri/SP) em modelo híbrido, nível Júnior, operação de campanhas multicanal (e-mail, WhatsApp, SMS, push), segmentação de clientes, acompanhamento de relatórios de performance, testes A/B e colaboração entre marketing, dados e tecnologia.",
       "principaisGaps": "Pede conhecimentos técnicos mais aprofundados em SQL, HTML/CSS e AMPscript no Salesforce Marketing Cloud (boa parte listada como desejável/diferencial).",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) da C&A,\n\nEscrevo para manifestar meu interesse na oportunidade de Analista de CRM Júnior de Operações em Alphaville. Tenho grande afinidade com o ritmo do varejo omnichannel e com o desafio de tornar cada comunicação mais relevante, personalizada e orientada por indicadores de retenção e conversão.\n\nAtualmente na Bayer, atuo na operação de CRM para a América Latina, executando campanhas digitais multicanal por e-mail e WhatsApp, segmentando públicos, validando entregas e consolidando métricas em painéis de desempenho para apoiar decisões de negócio. Essa rotina é complementada pela minha vivência anterior com Salesforce e pela experiência prática com varejo e e-commerce à frente do meu próprio negócio.\n\nConcluo minha graduação em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar agilidade operacional e foco em dados ao time de CRM da C&A.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-021)",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Performance",
         "Omnichannel"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:12:33.960Z"
     },
     {
       "id": "VAGA-009",
@@ -2035,5 +2036,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:12:25.446Z"
+  "atualizadoEmIso": "2026-12-23T15:12:35.922Z"
 }
