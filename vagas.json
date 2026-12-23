@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "23/12/2026 às 12:07 (Brasília)",
+  "atualizadoEm": "23/12/2026 às 12:08 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-001",
@@ -294,17 +294,18 @@
       "salario": "Salário não informado",
       "nota": 88,
       "classificacao": "Compatibilidade alta",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "motivoCompatibilidade": "Instituição financeira digital líder (segmento prioritário), nível Júnior, modelo híbrido em Pinheiros (fácil acesso a partir de Osasco), escopo focado em réguas de comunicação multicanal, testes de mensagens, acompanhamento de KPIs de engajamento e uso intensivo de dados e inteligência artificial no fluxo operacional.",
       "principaisGaps": "Ambiente orientado a métricas com preferência por familiaridade com consultas em dados (SQL básico) e inglês intermediário.",
       "motivoDescarte": "",
       "carta": "Prezados(as) recrutadores(as) do Nubank,\n\nEscrevo para manifestar meu interesse na oportunidade de Analista de CRM Júnior. Admiro a clareza na comunicação e a cultura orientada a dados e experiência do cliente do Nubank, e acredito que minha vivência na operação de réguas multicanal e melhoria de processos pode contribuir diretamente para o time.\n\nNa Bayer, atuo na operação de CRM e Excelência Comercial para a América Latina, planejando e executando comunicações segmentadas por e-mail e WhatsApp, consolidando KPIs em painéis de desempenho e utilizando ferramentas de inteligência artificial no dia a dia para automatizar rotinas e escalar entregas. Essa base se soma à minha experiência anterior com Salesforce e suporte técnico na Viasat, além da vivência no setor financeiro na CredSystem.\n\nConcluo minha graduação em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar organização, olhar analítico e foco no cliente às jornadas do Nubank.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-035)",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Performance",
         "Inteligência Artificial"
-      ]
+      ],
+      "atualizadoEmIso": "2026-12-23T15:08:26.331Z"
     },
     {
       "id": "VAGA-059",
@@ -2033,5 +2034,5 @@
       ]
     }
   ],
-  "atualizadoEmIso": "2026-12-23T15:07:14.745Z"
+  "atualizadoEmIso": "2026-12-23T15:08:28.642Z"
 }
