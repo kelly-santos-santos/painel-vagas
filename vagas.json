@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "26/12/2026 às 14:54 (Brasília)",
+  "atualizadoEm": "26/12/2026 às 14:57 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2880,7 +2880,36 @@
       "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-26T17:03:04.864Z"
+    },
+    {
+      "id": "VAGA-132",
+      "dataBusca": "26/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "26/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Trade Marketing Categoria",
+      "empresa": "Cimed",
+      "link": "https://cimed.gupy.io/jobs/13058925?jobBoardSource=gupy_opportunities",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Inteligência Artificial",
+        "Condução de Projetos",
+        "CRM (Customer Relationship Management)"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-26T17:57:16.127Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-26T17:54:15.812Z"
+  "atualizadoEmIso": "2026-12-26T17:57:17.932Z"
 }
