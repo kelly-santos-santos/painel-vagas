@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "26/12/2026 às 14:03 (Brasília)",
+  "atualizadoEm": "26/12/2026 às 14:28 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2456,7 +2456,7 @@
       "salario": "Salário não informado",
       "nota": 78,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Omnichannel",
@@ -2466,7 +2466,8 @@
       "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
       "motivoDescarte": "",
       "carta": "Olá, time de recrutamento da Jobbol,\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Júnior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Jobbol.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-116)"
+      "proximaAcao": "Descartada manualmente em 26/12/2026",
+      "atualizadoEmIso": "2026-12-26T17:28:04.108Z"
     },
     {
       "id": "VAGA-117",
@@ -2879,5 +2880,5 @@
       "atualizadoEmIso": "2026-12-26T17:03:04.864Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-26T17:03:06.707Z"
+  "atualizadoEmIso": "2026-12-26T17:28:06.359Z"
 }
