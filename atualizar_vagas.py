@@ -224,25 +224,151 @@ def compute_top3_gupy_skills(title: str, company: str, desc: str) -> List[str]:
     return picked[:3]
 
 
-def build_human_letter(empresa: str, cargo: str, foco: str) -> str:
-    """Redige carta humanizada e otimizada para ATS (sem travessões)."""
-    return (
-        f"Olá, time de recrutamento da {empresa},\n\n"
-        f"Vi a oportunidade para {cargo} e me identifiquei bastante com o desafio de {foco}. "
-        f"Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, "
-        f"e acredito que essa combinação conversa bem com o momento da área.\n\n"
-        f"Na Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), "
-        f"participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. "
-        f"No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, "
-        f"criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. "
-        f"Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, "
-        f"o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\n"
-        f"Concluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS "
-        f"(com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, "
-        f"olhar analítico e execução consistente ao time da {empresa}.\n\n"
-        f"Um abraço,\nKelly Cristina Santos e Santos"
+def detect_job_track(cargo: str, empresa: str, desc: str) -> str:
+    txt = f"{cargo} {empresa} {desc}".lower()
+    is_pharma = any(k in txt for k in [
+        "bayer", "eurofarma", "hypera", "aché", "ache", "ems", "cimed", "sanofi",
+        "novartis", "roche", "pfizer", "takeda", "abbott", "libbs", "biolab",
+        "rd saúde", "rd saude", "raiadrogasil", "farmarcas", "farmac", "saúde",
+        "saude", "santa joana", "medsênior", "medsenior", "consumer health", "dermocosm"
+    ])
+    is_fin = any(k in txt for k in [
+        "itaú", "itau", "nubank", "pagbank", "suhai", "creditas", "tokio marine",
+        "seguradora", "banco", "fintech", "crediário", "vivo pay", "financeir"
+    ])
+    if any(k in txt for k in ["excelência comercial", "excelencia comercial", "força de vendas"]):
+        return "excelencia_comercial"
+    if any(k in txt for k in ["trade", "categoria", "pdv", "sell-out", "assai", "assaí"]):
+        return "trade_marketing"
+    if any(k in txt for k in ["e-commerce", "ecommerce", "marketplace", "seller", "retail media", "vtex"]):
+        return "ecommerce_marketplace"
+    if any(k in txt for k in ["comunicação interna", "comunicacao interna", "endomarketing", "comunicação corporativa", "comunicacao corporativa", "conteúdo e ia", "social media", "comunicação e marca"]):
+        return "comunicacao_ia"
+    if any(k in txt for k in ["crm", "relacionamento", "retenção", "retencao", "cupons", "jornada", "experiência do cliente", "cx"]):
+        if is_pharma:
+            return "crm_pharma"
+        if is_fin:
+            return "crm_financeiro"
+        return "crm_geral"
+    if any(k in txt for k in ["produto", "produtos", "portfólio", "portfolio", "consumer health", "influência", "afiliados"]):
+        return "marketing_produto"
+    return "marketing_estrategico"
+
+
+def extract_req_bridge(cargo: str, desc: str) -> str:
+    txt = f"{cargo} {desc}".lower()
+    bridges = []
+    if any(k in txt for k in ["lgpd", "higiene", "higieniza", "compliance"]):
+        bridges.append("governança de dados e compliance")
+    if "teste a/b" in txt or "testes a/b" in txt:
+        bridges.append("testes A/B e otimização de disparos")
+    if any(k in txt for k in ["whatsapp", "e-mail", "omnichannel", "multicanal"]):
+        bridges.append("réguas multicanal (e-mail e WhatsApp)")
+    if any(k in txt for k in ["excel", "procv", "relatório", "kpi", "indicador", "roi"]):
+        bridges.append("leitura de KPIs e consolidação em Excel")
+    if any(k in txt for k in ["ia ", "inteligência artificial", "ia generativa"]):
+        bridges.append("uso prático de IA generativa para produtividade")
+    if any(k in txt for k in ["evento", "fornecedor", "cronograma", "budget", "verba"]):
+        bridges.append("gestão de cronogramas, fornecedores e entregas")
+    if any(k in txt for k in ["intranet", "newsletter", "treinamento"]):
+        bridges.append("comunicação interna, intranet e capacitação")
+    return ", ".join(bridges[:2]) if bridges else "organização de processos, leitura de indicadores e execução consistente"
+
+
+def build_human_letter(empresa: str, cargo: str, foco: str = "") -> str:
+    """Redige carta estratégica e humanizada em 1a pessoa (<= 1500 chars, sem travessões), adaptada à trilha e aos requisitos da vaga."""
+    track = detect_job_track(cargo, empresa, foco)
+    bridge = extract_req_bridge(cargo, foco)
+    txt_all = f"{cargo} {foco}".lower()
+    tech_growth = (
+        " Em paralelo, estou me aprofundando em Salesforce Marketing Cloud, Power BI e Python para ganhar ainda mais autonomia técnica na leitura de bases."
+        if any(k in txt_all for k in ["salesforce marketing cloud", "sfmc", "sql", "power bi"])
+        else ""
     )
 
+    if track == "crm_pharma":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e acompanho de perto o trabalho de vocês no setor de saúde. "
+            f"Quando li a vaga de {cargo}, me identifiquei na hora com o foco em {bridge}.\n\n"
+            f"Hoje atuo na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e fui efetivada como terceira em 2026. "
+            f"No meu dia a dia, opero rotinas no Veeva Vault CRM, apoio campanhas omnichannel por e-mail e WhatsApp com segmentação de bases, atualizo painéis de indicadores comerciais e acompanho o ciclo de amostras grátis sob regras rígidas de compliance. "
+            f"Também estruturei materiais de treinamento com IA generativa e o Diário de Bordo CRM para dar mais rastreabilidade às demandas da área. "
+            f"Antes da Bayer, trabalhei com Salesforce na Viasat e geri meu próprio negócio de varejo e e-commerce por mais de três anos.{tech_growth}\n\n"
+            f"Recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), com técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados pela PUCRS, quero levar essa vivência real de indústria farmacêutica e CRM para somar nos resultados da {empresa}. Vamos conversar?"
+        )
+    elif track == "excelencia_comercial":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e a vaga de {cargo} chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em {bridge}.\n\n"
+            f"Na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. "
+            f"Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. "
+            f"Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. "
+            f"Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.{tech_growth}\n\n"
+            f"Concluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. "
+            f"Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na {empresa}."
+        )
+    elif track == "crm_financeiro":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e me identifiquei bastante com a vaga de {cargo}. "
+            f"Trabalhar com {bridge} em um ambiente orientado à confiança e à experiência do cliente tem tudo a ver com a minha trajetória.\n\n"
+            f"Atualmente atuo em CRM Strategy e Excelência Comercial na Bayer (LatAm), apoiando campanhas omnichannel por e-mail e WhatsApp, segmentação de bases, atualização de painéis de KPIs e documentação de processos em intranet. "
+            f"O que torna minha aderência ainda mais forte para o setor financeiro é a soma dessa rotina com minha vivência anterior: atuei quase dois anos na CredSystem (análise de cobrança e relacionamento financeiro), trabalhei com Salesforce e suporte ao cliente na Viasat e conduzi por mais de três anos minha própria operação comercial e de e-commerce.{tech_growth}\n\n"
+            f"Sou graduada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com formação recente em dados pela PUCRS. "
+            f"Quero somar organização, cuidado com governança e foco em retenção ao time da {empresa}. Será um prazer conversar!"
+        )
+    elif track == "crm_geral":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e vi na vaga de {cargo} exatamente o tipo de desafio em que entrego mais valor: {bridge}.\n\n"
+            f"Na Bayer, onde integro o time de CRM Strategy e Excelência Comercial para a América Latina desde 2024, apoio a execução de campanhas digitais por e-mail e WhatsApp, segmentação de bases, atualização de relatórios de performance e melhoria contínua de processos no Veeva Vault CRM. "
+            f"Também uso IA generativa no dia a dia para acelerar materiais e análises e criei o Diário de Bordo CRM para centralizar o acompanhamento de demandas. "
+            f"Antes disso, trabalhei diretamente com Salesforce na Viasat e toquei por mais de três anos minha própria loja física e e-commerce, vivenciando na prática como cada ponto de contato impacta retenção e conversão.{tech_growth}\n\n"
+            f"Concluí Publicidade e Propaganda pela UNINTER em dezembro de 2026, tenho técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados pela PUCRS. "
+            f"Fico à disposição para conversarmos sobre como posso fortalecer a operação de CRM da {empresa}."
+        )
+    elif track == "trade_marketing":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e a oportunidade de {cargo} me chamou muita atenção pelo equilíbrio entre leitura analítica e execução comercial, principalmente em {bridge}.\n\n"
+            f"Hoje atuo na Bayer (Commercial Excellence LatAm / CRM Strategy), trabalhando em interface direta com times comerciais e força de vendas: atualizo painéis de indicadores em Excel, acompanho campanhas multicanal, coordeno cronogramas e ajudo a transformar dados operacionais em planos de ação mais claros. "
+            f"Antes da Bayer, passei mais de três anos à frente do meu próprio negócio de varejo e e-commerce, cuidando de giro de portfólio, calendário promocional, negociação com fornecedores e experiência do cliente na ponta.{tech_growth}\n\n"
+            f"Sou recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração pela ETEC, certificada em Design Thinking e com cursos recentes de Marketing Inteligente pela PUCRS. "
+            f"Quero levar essa combinação de visão de varejo, organização e leitura de dados para impulsionar os resultados da {empresa}."
+        )
+    elif track == "ecommerce_marketplace":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e me identifiquei muito com a vaga de {cargo}, especialmente pela rotina ligada a {bridge}.\n\n"
+            f"Minha trajetória junta dois mundos que se complementam bem para o varejo digital. Por mais de três anos, geri minha própria operação de loja física e e-commerce, cuidando de cadastro de produtos, campanhas promocionais, estoque, atendimento e conversão. "
+            f"Nos últimos dois anos, levei essa visão comercial para o ambiente de multinacional na Bayer (Commercial Excellence LatAm / CRM Strategy), onde apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores em Excel e mantenho fluxos organizados entre áreas comerciais, produto e fornecedores.{tech_growth}\n\n"
+            f"Concluí Publicidade e Propaganda em dezembro de 2026 (UNINTER), tenho técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados e marketing pela PUCRS. "
+            f"Fico à disposição para conversarmos sobre como posso somar agilidade e atenção aos detalhes na operação digital da {empresa}."
+        )
+    elif track == "comunicacao_ia":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e a vaga de {cargo} tem tudo a ver com o que mais gosto de construir: comunicação clara, próxima das pessoas e conectada a {bridge}.\n\n"
+            f"Na Bayer (Commercial Excellence LatAm), além da minha rotina em CRM, produzo comunicados, materiais de capacitação e vídeos de treinamento usando ferramentas de IA generativa (como Synthesia, Canva e assistentes de IA) para dar escala e consistência às entregas. "
+            f"Também criei o Diário de Bordo CRM, apoio a estruturação da nossa intranet em SharePoint e co-organizei o Communication Day para a América Latina, ajudando a internalizar o evento com ganho de eficiência. "
+            f"Somado a isso, tenho experiência prática em relacionamento com clientes e gestão comercial.{tech_growth}\n\n"
+            f"Sou recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC) e certificada em Design Thinking. "
+            f"Vai ser um prazer conversar sobre como posso levar criatividade, organização e uso inteligente de IA para a comunicação da {empresa}."
+        )
+    elif track == "marketing_produto":
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e me identifiquei muito com a oportunidade de {cargo}, especialmente pela combinação entre visão de portfólio e {bridge}.\n\n"
+            f"Atualmente na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), atuo em interface constante com áreas comerciais, produto e fornecedores, atualizando painéis de indicadores em Excel, apoiando campanhas omnichannel e garantindo rigor no cumprimento de prazos e compliance. "
+            f"Essa vivência corporativa se soma aos mais de três anos em que geri meu próprio negócio de varejo e e-commerce, acompanhando lançamentos, portfólio, estoque e comportamento do consumidor de perto.{tech_growth}\n\n"
+            f"Concluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026, tenho formação técnica em Administração (ETEC), certificação em Design Thinking e cursos de Marketing Inteligente e dados pela PUCRS. "
+            f"Quero somar organização, leitura analítica e olhar voltado ao consumidor ao time da {empresa}. Vamos conversar?"
+        )
+    else:
+        texto = (
+            f"Olá, time da {empresa}! Sou Kelly Cristina e vi na vaga de {cargo} uma ótima oportunidade para aplicar minha experiência em {bridge}.\n\n"
+            f"Na Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. "
+            f"Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.{tech_growth}\n\n"
+            f"Recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da {empresa}."
+        )
+
+    texto = texto.replace("—", ",")
+    if len(texto) > 1480:
+        texto = texto[:1477].rstrip() + "..."
+    return texto
 
 
 AGGREGATOR_DOMAINS_AS_COMPANY = {
@@ -669,8 +795,7 @@ def main() -> None:
         vaga_id = f"VAGA-{seq:03d}"
         seq += 1
         top3 = compute_top3_gupy_skills(c["nome"], c["empresa"], c["descricao"])
-        foco = f"unir CRM, dados e comunicação para impulsionar os resultados de {c['nome']}"
-        carta = build_human_letter(c["empresa"], c["nome"], foco)
+        carta = build_human_letter(c["empresa"], c["nome"], c.get("descricao", "") + " " + motivo_comp)
 
         nova = {
             "id": vaga_id,
@@ -722,8 +847,7 @@ def main() -> None:
             v["motivoDescarte"] = md if v.get("status") not in PROGRESS_STATUSES else ""
             v["habilidadesGupy"] = compute_top3_gupy_skills(v.get("nome", ""), v.get("empresa", ""), desc_para_nota)
             if not v.get("carta"):
-                foco = f"unir CRM, marketing estratégico, dados e comunicação na rotina de {v.get('nome', 'Marketing')}"
-                v["carta"] = build_human_letter(v.get("empresa", "empresa"), v.get("nome", "a posição"), foco)
+                v["carta"] = build_human_letter(v.get("empresa", "empresa"), v.get("nome", "a posição"), desc_para_nota + " " + mc)
             v["pendenteCalculoRobo"] = False
             v["calculadoPeloRoboEm"] = agora.strftime("%d/%m/%Y às %H:%M") + " (BRT)"
             calculadas_manuais += 1
