@@ -2659,6 +2659,20 @@
       return "VAGA-" + String(maxNum + 1).padStart(3, "0");
     }
 
+    function isAggregatorListEntry(job) {
+      if (!job) return false;
+      if (hasProgress(job.status)) return false;
+      const nome = String(job.nome || "").trim().toLowerCase();
+      const empresa = String(job.empresa || "").trim().toLowerCase();
+      const link = String(job.link || "").trim().toLowerCase();
+      if (/^\d+\s+vaga(?:s|\(s\))?\s+de\b/.test(nome)) return true;
+      if (/^vagas\s+de\b/.test(nome) || nome.includes("vaga(s) de ")) return true;
+      const badCompanies = ["glassdoor", "glassdoor.com.br", "glassdoor brasil", "indeed", "indeed.com.br", "linkedin", "linkedin.com", "vagas.com", "infojobs", "catho"];
+      if (badCompanies.includes(empresa)) return true;
+      if (link.includes("glassdoor.com") && !link.includes("/job-listing/") && !link.includes("joblistingid=")) return true;
+      return false;
+    }
+
     function mergeAllSources(remoteList) {
       const mapById = new Map();
       const localMap = loadLocalSavedMap();
@@ -2724,7 +2738,7 @@
         }
       });
 
-      return Array.from(mapById.values());
+      return Array.from(mapById.values()).filter(j => !isAggregatorListEntry(j));
     }
 
     function getToken() {
