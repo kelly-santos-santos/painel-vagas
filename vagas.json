@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "26/12/2026 às 15:48 (Brasília)",
+  "atualizadoEm": "26/12/2026 às 16:34 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2900,7 +2900,7 @@
       "salario": "Salário não informado",
       "nota": 85,
       "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
+      "status": "TESTE / CASE",
       "habilidadesGupy": [
         "Inteligência Artificial",
         "Condução de Projetos",
@@ -2912,8 +2912,8 @@
       "carta": "",
       "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
       "origemManual": true,
-      "atualizadoEmIso": "2026-12-26T17:57:16.127Z"
+      "atualizadoEmIso": "2026-12-26T19:34:42.254Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-26T18:48:38.892Z"
+  "atualizadoEmIso": "2026-12-26T19:34:44.551Z"
 }
