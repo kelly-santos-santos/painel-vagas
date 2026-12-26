@@ -70,18 +70,24 @@ PRIORITY_OTHER_SECTORS = [
 
 SEARCH_TERMS_GUPY = [
     "Analista de CRM Junior",
+    "Analista de CRM Pleno",
     "Analista de CRM",
     "Analista de Marketing Junior",
-    "Excelencia Comercial Junior",
+    "Analista de Marketing Pleno",
+    "Analista de Marketing Estrategico",
+    "Analista de Marketing de Produto",
+    "Excelencia Comercial",
     "Analista Omnichannel",
     "Assistente de Marketing",
-    "Comunicacao Interna Junior",
+    "Comunicacao Interna",
 ]
 
 SEARCH_TERMS_LINKEDIN = [
     "Analista de CRM Junior",
+    "Analista de CRM Pleno",
     "Analista de Marketing Junior",
-    "Excelencia Comercial Junior",
+    "Analista de Marketing Pleno",
+    "Excelencia Comercial",
     "Analista CRM Farmaceutica",
 ]
 
@@ -98,17 +104,19 @@ PHARMA_GUPY_QUERIES = [
 
 SKILL_CLUSTER = {
     "CRM (Customer Relationship Management)": "crm",
-    "Salesforce": "crm",
     "Jornada do Cliente": "crm",
-    "Automação de Marketing": "crm",
+    "Automação de Marketing": "automacao",
     "Omnichannel": "canais",
     "Marketing Digital": "canais",
+    "Marketing Estratégico": "estrategia",
+    "Inteligência de Mercado": "estrategia",
+    "Trade Marketing": "trade",
+    "Gestão de Produto": "produto",
     "Análise de Performance": "dados",
     "Análise de Dados": "dados",
-    "Testes A/B": "dados",
-    "Comunicação": "conteudo",
-    "Produção de Conteúdo": "conteudo",
-    "Condução de Projetos": "gestao",
+    "Testes A/B": "otimizacao",
+    "Comunicação Corporativa": "comunicacao",
+    "Gestão de Projetos": "projetos",
     "E-Commerce": "commerce",
     "Marketplace": "commerce",
     "Produtos Financeiros": "financeiro",
@@ -180,21 +188,23 @@ def validate_url(url: str) -> Tuple[bool, str]:
 def compute_top3_gupy_skills(title: str, company: str, desc: str) -> List[str]:
     text = f"{title} {company} {desc}".lower()
     rules = [
-        ("CRM (Customer Relationship Management)", 14, ["crm", "veeva", "relacionamento", "retenção", "base"]),
+        ("CRM (Customer Relationship Management)", 14, ["crm", "veeva", "salesforce", "relacionamento", "retenção", "base"]),
+        ("Marketing Estratégico", 13, ["estratégic", "estrategic", "estratégia", "estrategia", "posicionamento", "branding", "marca"]),
         ("Análise de Performance", 13, ["kpi", "performance", "indicadores", "métricas", "desempenho", "roi"]),
         ("Omnichannel", 13, ["omnichannel", "multicanal", "whatsapp", "push", "jornada"]),
-        ("Análise de Dados", 12, ["dados", "sql", "relatórios", "consolidação", "iqvia"]),
+        ("Trade Marketing", 12, ["trade", "categoria", "sell-out", "pdv", "varejo"]),
+        ("Gestão de Produto", 12, ["produto", "produtos", "portfólio", "portfolio", "lançamento"]),
+        ("Análise de Dados", 12, ["dados", "sql", "relatórios", "consolidação", "iqvia", "power bi"]),
         ("Jornada do Cliente", 11, ["jornada", "experiência do cliente", "cx", "fidelidade"]),
         ("Automação de Marketing", 11, ["automação", "régua", "réguas", "hubspot", "rd station", "sfmc"]),
-        ("Marketing Digital", 11, ["marketing digital", "campanhas digitais", "leads", "mídia", "brand"]),
+        ("Marketing Digital", 11, ["marketing digital", "campanhas digitais", "leads", "mídia"]),
         ("E-Commerce", 10, ["e-commerce", "ecommerce", "loja online", "varejo digital", "vtex"]),
         ("Marketplace", 10, ["marketplace", "seller", "3p", "retail media"]),
         ("Inteligência Artificial", 10, ["inteligência artificial", "ia generativa", "ia ", "prompt"]),
         ("Produtos Financeiros", 9, ["banco", "financeir", "fintech", "crediário", "seguradora"]),
-        ("Testes A/B", 8, ["teste a/b", "testes a/b"]),
-        ("Comunicação", 9, ["comunicação", "comunicados", "endomarketing", "marca"]),
-        ("Produção de Conteúdo", 8, ["conteúdo", "intranet", "newsletter", "redação"]),
-        ("Condução de Projetos", 9, ["projetos", "cronograma", "fornecedores", "eventos", "trade"]),
+        ("Testes A/B", 9, ["teste a/b", "testes a/b"]),
+        ("Comunicação Corporativa", 9, ["comunicação", "comunicados", "endomarketing", "intranet"]),
+        ("Gestão de Projetos", 9, ["projetos", "cronograma", "fornecedores", "eventos"]),
     ]
     scored = []
     for skill, base, kws in rules:
@@ -280,8 +290,8 @@ def score_vacancy(title: str, company: str, desc: str, location: str, workplace:
     if any(x in t_low for x in ["pcd", "exclusiva pcd", "pessoa com deficiência", "pessoas com deficiência"]):
         return 55, "Descartar", "Vaga afirmativa exclusiva.", "Vaga exclusiva para PcD.", "Vaga exclusiva para Pessoa com Deficiência (PcD)."
 
-    if any(x in t_low for x in ["gerente", "coordenador", "head ", "diretor", "sênior", "senior", " sr", "especialista", "estágio", "estagio", "estagiário", "aprendiz"]) or re.search(r"\b(ii|iii|pleno)\b", t_low):
-        return 54, "Descartar", "Área correlata, mas senioridade incompatível.", "Senioridade fora do nível Assistente/Analista Júnior.", "Senioridade fora do nível Assistente/Analista Júnior do perfil-base."
+    if any(x in t_low for x in ["gerente", "coordenador", "head ", "diretor", "sênior", "senior", " sr", "especialista", "estágio", "estagio", "estagiário", "aprendiz"]) or re.search(r"\biii\b", t_low):
+        return 54, "Descartar", "Área correlata, mas senioridade incompatível.", "Senioridade fora do nível Assistente/Analista Júnior ou Pleno.", "Senioridade acima do perfil-base (Sênior/Liderança ou Estágio)."
 
     if any(x in t_low for x in ["sdr", "bdr", "vendedor", "representante comercial", "promotor", "repositor", "merchandising", "suporte de ti", "desenvolvedor", "engenheiro"]):
         return 56, "Descartar", "Escopo fora do núcleo de Marketing/CRM.", "Atuação fora do perfil-base (vendas de campo, prospecção ou TI).", "Escopo voltado a vendas de campo, prospecção outbound ou TI técnica, distante de Marketing, CRM e Estratégia Comercial."
@@ -321,13 +331,27 @@ def score_vacancy(title: str, company: str, desc: str, location: str, workplace:
     else:
         return 52, "Descartar", "Cargo fora das áreas-alvo.", "Fora de Marketing/CRM/Comunicação.", "Cargo fora do núcleo de Marketing, CRM, Estratégia Comercial e Comunicação."
 
-    # 2. Senioridade Júnior / Assistente
-    if any(k in t_low for k in ["júnior", "junior", " jr", "jr.", " i ", " i)", "assistente"]):
+    # 2. Senioridade Júnior / Assistente / Pleno (aceita Pleno/II quando há conexão com o currículo)
+    is_pleno = bool(re.search(r"\b(pleno|pl|ii)\b", t_low))
+    if any(k in t_low for k in ["júnior", "junior", " jr", "jr.", " i ", " i)", "assistente"]) and not is_pleno:
         score += 10
         reasons.append("nível Júnior/Assistente compatível")
-    elif "pleno" in t_low:
-        score -= 8
-        gaps.append("Posição de nível Pleno")
+    elif is_pleno:
+        resume_anchors = [
+            "crm", "veeva", "salesforce", "omnichannel", "whatsapp", "e-mail", "email",
+            "excelência comercial", "excelencia comercial", "kpi", "indicadores",
+            "segmentação", "segmentacao", "régua", "regua", "intranet", "endomarketing",
+            "comunicação interna", "comunicacao interna", "e-commerce", "ecommerce",
+            "marketing estratégico", "marketing estrategico", "produto", "trade marketing",
+            "inteligência artificial", "ia generativa", "power bi", "excel"
+        ]
+        anchor_hits = [k for k in resume_anchors if k in full]
+        if len(anchor_hits) >= 1:
+            score += 6
+            reasons.append("nível Pleno com conexão direta à experiência do currículo")
+            gaps.append("Posição de nível Pleno (validar profundidade técnica exigida)")
+        else:
+            return 58, "Descartar", "Vaga Pleno sem conexão direta com o currículo.", "Não apresenta aderência clara às competências do currículo.", "Posição Pleno sem conexão direta com as entregas e ferramentas do currículo."
 
     # 3. Setor prioritário
     if any(p in c_low or p in d_low for p in PHARMA_COMPANIES) or "farmac" in full:
@@ -490,8 +514,8 @@ def fetch_glassdoor_and_pharma_rss() -> List[Dict]:
     collected = []
     seen_urls = set()
     rss_queries = [
-        'site:glassdoor.com.br/job-listing "Analista de CRM" OR "Analista de Marketing" Júnior "São Paulo"',
-        'site:jobs.lever.co OR site:boards.greenhouse.io ("CRM" OR "Marketing") ("Júnior" OR "Junior") "São Paulo"',
+        'site:glassdoor.com.br/job-listing ("Analista de CRM" OR "Analista de Marketing") ("Júnior" OR "Pleno") "São Paulo"',
+        'site:jobs.lever.co OR site:boards.greenhouse.io ("CRM" OR "Marketing") ("Júnior" OR "Junior" OR "Pleno") "São Paulo"',
         'site:gupy.io/jobs (Eurofarma OR Hypera OR Sanofi OR Aché OR Novartis OR Roche OR Takeda OR Pfizer OR EMS OR Cimed) ("CRM" OR "Marketing" OR "Excelência Comercial")',
     ]
 
@@ -552,6 +576,24 @@ def send_ntfy_push(title: str, message: str, click_url: str = "https://kelly-san
         print(f"[Push ntfy] Enviado: {title}")
     except Exception as exc:
         print(f"[Push ntfy] Erro ao enviar: {exc}")
+
+
+
+def fetch_page_text_for_scoring(url: str) -> str:
+    """Baixa o texto limpo da página da vaga para cálculo automático pelo robô."""
+    if not url or not re.match(r"^https?://", url):
+        return ""
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=12, allow_redirects=True)
+        if resp.status_code != 200:
+            return ""
+        raw = resp.text or ""
+        raw = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
+        clean = re.sub(r"<[^>]+>", " ", raw)
+        clean = re.sub(r"\s+", " ", clean).strip()
+        return clean[:4000]
+    except requests.RequestException:
+        return ""
 
 
 def next_vaga_id(existing: List[Dict]) -> int:
@@ -659,6 +701,34 @@ def main() -> None:
         novas_adicionadas += 1
         if score >= 75:
             novas_relevantes.append(nova)
+
+    # 3.5. Calcula automaticamente a aderência, habilidades estratégicas e carta de vagas manuais pendentes
+    calculadas_manuais = 0
+    for v in vagas:
+        if v.get("pendenteCalculoRobo") or v.get("nota") is None or v.get("nota") == "":
+            page_desc = fetch_page_text_for_scoring(v.get("link", ""))
+            desc_para_nota = page_desc or v.get("motivoCompatibilidade", "") or v.get("nome", "")
+            sc, cl, mc, gp, md = score_vacancy(
+                v.get("nome", ""),
+                v.get("empresa", ""),
+                desc_para_nota,
+                v.get("local", "São Paulo/SP"),
+                v.get("modelo", "Não informado"),
+            )
+            v["nota"] = sc
+            v["classificacao"] = cl
+            v["motivoCompatibilidade"] = mc
+            v["principaisGaps"] = gp
+            v["motivoDescarte"] = md if v.get("status") not in PROGRESS_STATUSES else ""
+            v["habilidadesGupy"] = compute_top3_gupy_skills(v.get("nome", ""), v.get("empresa", ""), desc_para_nota)
+            if not v.get("carta"):
+                foco = f"unir CRM, marketing estratégico, dados e comunicação na rotina de {v.get('nome', 'Marketing')}"
+                v["carta"] = build_human_letter(v.get("empresa", "empresa"), v.get("nome", "a posição"), foco)
+            v["pendenteCalculoRobo"] = False
+            v["calculadoPeloRoboEm"] = agora.strftime("%d/%m/%Y às %H:%M") + " (BRT)"
+            calculadas_manuais += 1
+    if calculadas_manuais:
+        print(f"Cálculo automático concluído para {calculadas_manuais} vaga(s) adicionada(s) manualmente.")
 
     # 4. Atualiza vencimentos automáticos (respeitando candidaturas em progresso) e identifica alertas <= 48h
     expiring_soon = []

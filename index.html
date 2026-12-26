@@ -110,6 +110,7 @@
     .score-high { background: #00a8a8; }
     .score-mid { background: #ff6f00; }
     .score-low { background: #71717a; }
+    .score-pending { background: #0284c7; font-size: 13px; letter-spacing: 0.02em; }
     .job-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .job-link { font-size: 16px; font-weight: 700; color: #18181b; text-decoration: underline; text-decoration-color: #ff6f00; text-underline-offset: 3px; }
     .job-link:hover { color: #008b8b; }
@@ -223,7 +224,6 @@
     <div class="quick-bar">
       <button type="button" id="btn-add-job" class="btn-add-job">+ Adicionar vaga</button>
       <button type="button" id="btn-push-all" class="btn-push-all">Enviar todas as vagas do PC para o GitHub</button>
-      <button type="button" id="btn-toggle-skills" class="btn-toggle-skills">Top 3 Gupy: Visível ✓</button>
     </div>
 
     <section class="toolbar">
@@ -329,13 +329,13 @@
             <input id="add-fechamento" type="text" placeholder="DD/MM/AAAA" />
           </div>
           <div class="form-field">
-            <label for="add-nota">Aderência estimada (0 a 100)</label>
-            <input id="add-nota" type="number" min="0" max="100" value="85" />
+            <label for="add-nota">Aderência (opcional — robô calcula)</label>
+            <input id="add-nota" type="number" min="0" max="100" placeholder="Deixe vazio para o robô calcular" />
           </div>
           <div class="form-field full">
             <label for="add-obs">Observações / Próxima ação (opcional)</label>
             <textarea id="add-obs" rows="2" placeholder="Ex.: Candidatura simplificada no LinkedIn, aguardando retorno do RH"></textarea>
-            <span class="form-hint">Ao salvar, o painel gera o próximo ID automático e sincroniza no GitHub para aparecer no PC e no POCO F5.</span>
+            <span class="form-hint">Deixe a aderência vazia para o robô ler o link e calcular automaticamente. O painel já gera a carta "Apresente-se" da Gupy e o Top 3 estratégico na hora.</span>
           </div>
         </div>
         <div class="add-modal-footer" style="margin: 14px -18px -16px;">
@@ -2293,25 +2293,29 @@
 
     const SKILL_CLUSTER = {
       "CRM (Customer Relationship Management)": "crm",
-      "Salesforce": "crm",
       "Jornada do Cliente": "crm",
-      "Automação de Marketing": "crm",
+      "Automação de Marketing": "automacao",
       "Omnichannel": "canais",
-      "E-mail Marketing": "canais",
       "Marketing Digital": "canais",
+      "Marketing Estratégico": "estrategia",
+      "Inteligência de Mercado": "estrategia",
+      "Trade Marketing": "trade",
+      "Gestão de Produto": "produto",
       "Análise de Performance": "dados",
       "Análise de Dados": "dados",
-      "Testes A/B": "dados",
-      "Comunicação": "conteudo",
-      "Produção de Conteúdo": "conteudo",
-      "Edição de Vídeo": "conteudo",
-      "Condução de Projetos": "gestao",
-      "Ferramentas de Gestão": "gestao",
+      "Testes A/B": "otimizacao",
+      "Comunicação Corporativa": "comunicacao",
+      "Gestão de Projetos": "projetos",
       "E-Commerce": "commerce",
       "Marketplace": "commerce",
       "Produtos Financeiros": "financeiro",
       "Inteligência Artificial": "ia"
     };
+
+    const GENERIC_SKILLS_BLOCKLIST = new Set([
+      "pacote office", "excel", "powerpoint", "comunicação", "organização",
+      "atendimento", "edição de vídeo", "ferramentas de gestão", "produção de conteúdo"
+    ]);
 
     let syncTimer = null;
     let isSyncingQueue = false;
@@ -2319,39 +2323,35 @@
     let jobs = [];
     let currentFilter = "Todas";
     let searchTerm = "";
-    let showGupySkills = true;
-
-    try {
-      const savedVis = localStorage.getItem(SKILLS_VIS_KEY);
-      if (savedVis === "0") showGupySkills = false;
-    } catch (e) {}
 
     function inferGupySkills(job) {
       if (Array.isArray(job.habilidadesGupy) && job.habilidadesGupy.length >= 3) {
-        const clean = job.habilidadesGupy.filter(s => s !== "Pacote Office");
+        const clean = job.habilidadesGupy.filter(s => !GENERIC_SKILLS_BLOCKLIST.has(String(s || "").trim().toLowerCase()));
         if (clean.length >= 3) return clean.slice(0, 3);
       }
       const text = ((job.nome || "") + " " + (job.empresa || "") + " " + (job.motivoCompatibilidade || "")).toLowerCase();
       const rules = [
-        { skill: "CRM (Customer Relationship Management)", base: 14, kw: ["crm", "veeva", "relacionamento", "retenção", "base"] },
+        { skill: "CRM (Customer Relationship Management)", base: 14, kw: ["crm", "veeva", "salesforce", "relacionamento", "retenção", "base"] },
+        { skill: "Marketing Estratégico", base: 13, kw: ["estratégic", "estrategic", "estratégia", "estrategia", "posicionamento", "branding", "marca"] },
         { skill: "Análise de Performance", base: 13, kw: ["kpi", "performance", "indicadores", "métricas", "desempenho", "roi"] },
         { skill: "Omnichannel", base: 13, kw: ["omnichannel", "multicanal", "whatsapp", "push", "jornada"] },
-        { skill: "Análise de Dados", base: 12, kw: ["dados", "sql", "relatórios", "consolidação", "iqvia"] },
+        { skill: "Trade Marketing", base: 12, kw: ["trade", "categoria", "sell-out", "pdv", "varejo"] },
+        { skill: "Gestão de Produto", base: 12, kw: ["produto", "produtos", "portfólio", "portfolio", "lançamento"] },
+        { skill: "Análise de Dados", base: 12, kw: ["dados", "sql", "relatórios", "consolidação", "iqvia", "power bi"] },
         { skill: "Jornada do Cliente", base: 11, kw: ["jornada", "experiência do cliente", "cx", "fidelidade"] },
         { skill: "Automação de Marketing", base: 11, kw: ["automação", "régua", "réguas", "hubspot", "rd station", "sfmc"] },
-        { skill: "Marketing Digital", base: 11, kw: ["marketing digital", "campanhas digitais", "leads", "mídia", "brand"] },
+        { skill: "Marketing Digital", base: 11, kw: ["marketing digital", "campanhas digitais", "leads", "mídia"] },
         { skill: "E-Commerce", base: 10, kw: ["e-commerce", "ecommerce", "loja online", "varejo digital", "vtex"] },
         { skill: "Marketplace", base: 10, kw: ["marketplace", "seller", "3p", "retail media"] },
         { skill: "Inteligência Artificial", base: 10, kw: ["inteligência artificial", "ia generativa", "ia ", "prompt"] },
         { skill: "Produtos Financeiros", base: 9, kw: ["banco", "financeir", "fintech", "crediário", "seguradora"] },
-        { skill: "Testes A/B", base: 8, kw: ["teste a/b", "testes a/b"] },
-        { skill: "Comunicação", base: 9, kw: ["comunicação", "comunicados", "endomarketing", "marca"] },
-        { skill: "Produção de Conteúdo", base: 8, kw: ["conteúdo", "intranet", "newsletter", "redação"] },
-        { skill: "Condução de Projetos", base: 9, kw: ["projetos", "cronograma", "fornecedores", "eventos", "trade"] }
+        { skill: "Testes A/B", base: 9, kw: ["teste a/b", "testes a/b"] },
+        { skill: "Comunicação Corporativa", base: 9, kw: ["comunicação", "comunicados", "endomarketing", "intranet"] },
+        { skill: "Gestão de Projetos", base: 9, kw: ["projetos", "cronograma", "fornecedores", "eventos"] }
       ];
       const scored = rules.map(r => {
         let s = r.base;
-        r.kw.forEach(k => { if (text.includes(k)) s += 6; });
+        r.kw.forEach(k => { if (text.includes(k)) s += 7; });
         return { skill: r.skill, score: s };
       }).sort((a, b) => b.score - a.score);
 
@@ -2366,6 +2366,29 @@
         if (picked.length === 3) break;
       }
       return picked.slice(0, 3);
+    }
+
+    function buildGupyApresenteSe(job) {
+      const empresa = (job.empresa || "empresa").trim();
+      const cargo = (job.nome || "a posição").trim();
+      const obs = (job.motivoCompatibilidade || "").trim();
+      const foco = obs && !obs.toLowerCase().includes("cadastrada manualmente")
+        ? obs.replace(/\.$/, "")
+        : `unir CRM, visão estratégica de marketing, leitura de dados e execução organizada na rotina de ${cargo}`;
+
+      let texto =
+        `Olá, time da ${empresa}! Sou Kelly Cristina Santos e Santos, formada em Publicidade e Propaganda pela UNINTER (dez/2026), com técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados e marketing pela PUCRS. Me identifiquei muito com a vaga de ${cargo} pelo desafio de ${foco}.
+
+` +
+        `Atualmente atuo na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e hoje sigo como Assistente Administrativo Júnior. Na minha rotina, apoio campanhas omnichannel por e-mail e WhatsApp, faço gestão operacional no Veeva Vault CRM, atualizo painéis de indicadores comerciais e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei no setor financeiro na CredSystem e geri por mais de três anos minha própria operação de varejo e e-commerce.
+
+` +
+        `Busco somar visão analítica, organização de processos e foco no cliente para contribuir com os resultados da ${empresa}. Fico à disposição para conversarmos!`;
+
+      if (texto.length > 1480) {
+        texto = texto.slice(0, 1477).trim() + "...";
+      }
+      return texto.replace(/—/g, ",");
     }
 
     function formatDatePartsBR(dateObj) {
@@ -2561,14 +2584,23 @@
 
     function applyAutoExpiration(job) {
       const enriched = { ...job, habilidadesGupy: inferGupySkills(job) };
+      const isPendingCalc = enriched.pendenteCalculoRobo || enriched.nota === null || enriched.nota === undefined || enriched.nota === "";
+      if ((!enriched.carta || !String(enriched.carta).trim()) && (isPendingCalc || Number(enriched.nota || 0) >= CUTOFF_SCORE || hasProgress(enriched.status))) {
+        enriched.carta = buildGupyApresenteSe(enriched);
+      }
       if (!hasProgress(enriched.status) && enriched.status !== "DESCARTADA" && enriched.status !== "ENCERRADA" && isDateExpired(enriched.dataFechamento)) {
         return { ...enriched, status: "VENCIDA", proximaAcao: "Prazo encerrado em " + normalizeDateBr(enriched.dataFechamento) };
       }
       return enriched;
     }
 
+    function isPendingScore(job) {
+      return Boolean(job && (job.pendenteCalculoRobo || job.nota === null || job.nota === undefined || job.nota === ""));
+    }
+
     function getSortTier(job) {
       if (isStatusChangedFromInitial(job.status)) return 0;
+      if (isPendingScore(job)) return 1;
       const nota = Number(job.nota || 0);
       if (job.status === "DESCARTADA" || nota < CUTOFF_SCORE) return 3;
       const isExpiredWithoutProgress =
@@ -2759,10 +2791,7 @@
       updateSyncBanner();
     }
 
-    function updateSkillsToggleButton() {
-      const btn = document.getElementById("btn-toggle-skills");
-      if (btn) btn.textContent = showGupySkills ? "Top 3 Gupy: Visível ✓" : "Top 3 Gupy: Oculto";
-    }
+
 
     /* === Alertas de vencimento (Banner + Push nativo do navegador) === */
     function getExpiringActiveJobs() {
@@ -3045,7 +3074,7 @@
       window.__tt = setTimeout(() => { t.style.display = "none"; }, 3800);
     }
 
-    function scoreClass(nota) { return nota >= 80 ? "score-high" : (nota >= CUTOFF_SCORE ? "score-mid" : "score-low"); }
+    function scoreClass(nota) { if (nota === null || nota === undefined || nota === "") return "score-pending"; return Number(nota) >= 80 ? "score-high" : (Number(nota) >= CUTOFF_SCORE ? "score-mid" : "score-low"); }
 
     function statusClass(status) {
       if (status === "CANDIDATADA" || status === "PROPOSTA") return "st-ok";
@@ -3062,7 +3091,7 @@
       if (filter === "Em processo") return ["EM PROCESSO", "ENTREVISTA", "TESTE / CASE", "APROVADA POR MIM", "CANDIDATURA EM PREPARAÇÃO", "PROPOSTA"].includes(job.status);
       if (filter === "Avaliar") return job.status === "PARA AVALIAR";
       if (filter === "Pendentes") return job.status === "PENDENTE";
-      if (filter === "Descartadas") return ["DESCARTADA", "ENCERRADA", "VENCIDA"].includes(job.status) || Number(job.nota || 0) < CUTOFF_SCORE;
+      if (filter === "Descartadas") return ["DESCARTADA", "ENCERRADA", "VENCIDA"].includes(job.status) || (!isPendingScore(job) && Number(job.nota || 0) < CUTOFF_SCORE);
       return true;
     }
 
@@ -3173,7 +3202,7 @@
         card.innerHTML = `
           <div class="job-top">
             <div class="job-left">
-              <div class="score-box ${scoreClass(job.nota)}">${job.nota}</div>
+              <div class="score-box ${scoreClass(job.nota)}" title="${isPendingScore(job) ? "Aguardando cálculo automático do robô" : "Compatibilidade"}">${isPendingScore(job) ? "Robô" : job.nota}</div>
               <div>
                 <div class="job-title-row">
                   <a class="job-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(job.nome)}</a>
@@ -3206,12 +3235,12 @@
             </div>
           </div>
           <div id="${detailsId}" class="details-box">
-            <div class="details-item"><strong>Classificação (${job.nota}/100):</strong> ${escapeHtml(job.classificacao || "")}</div>
+            <div class="details-item"><strong>Classificação (${isPendingScore(job) ? "Aguardando robô" : job.nota + "/100"}):</strong> ${escapeHtml(job.classificacao || "")}</div>
             <div class="details-item"><strong>Motivo da compatibilidade:</strong> ${escapeHtml(job.motivoCompatibilidade || "")}</div>
             <div class="details-item"><strong>Principais gaps:</strong> ${escapeHtml(job.principaisGaps || "")}</div>
-            ${skillsHtml ? `<div class="skills-box ${showGupySkills ? "" : "hidden"}"><span class="skills-title">Top 3 Habilidades Gupy (estratégicas para ATS)</span><div class="skills-list">${skillsHtml}</div></div>` : ""}
+            ${skillsHtml ? `<div class="skills-box"><span class="skills-title">Top 3 Habilidades Estratégicas Gupy (obrigatório ATS)</span><div class="skills-list">${skillsHtml}</div></div>` : ""}
             ${job.motivoDescarte ? `<div class="discard-box"><strong>Motivo do descarte:</strong> ${escapeHtml(job.motivoDescarte)}</div>` : ""}
-            ${job.carta ? `<div class="carta-box"><div class="carta-head"><span>Carta de apresentação humanizada (sem travessões)</span><button type="button" class="btn-copy" data-copy-id="${escapeHtml(job.id)}">Copiar carta</button></div><pre class="carta-text">${escapeHtml(job.carta)}</pre></div>` : ""}
+            ${job.carta ? `<div class="carta-box"><div class="carta-head"><span>Carta "Apresente-se" Gupy (${(job.carta || "").length}/1500 caracteres)</span><button type="button" class="btn-copy" data-copy-id="${escapeHtml(job.id)}">Copiar carta</button></div><pre class="carta-text">${escapeHtml(job.carta)}</pre></div>` : ""}
           </div>
         `;
         list.appendChild(card);
@@ -3356,12 +3385,7 @@
       checkAndRenderExpiringAlerts(true);
     });
 
-    document.getElementById("btn-toggle-skills").addEventListener("click", () => {
-      showGupySkills = !showGupySkills;
-      try { localStorage.setItem(SKILLS_VIS_KEY, showGupySkills ? "1" : "0"); } catch (e) {}
-      updateSkillsToggleButton();
-      renderJobs();
-    });
+
 
     document.getElementById("btn-push-all").addEventListener("click", async () => {
       const btn = document.getElementById("btn-push-all");
@@ -3465,7 +3489,7 @@
       document.getElementById("add-modelo").value = "Híbrido";
       document.getElementById("add-local").value = "São Paulo/SP";
       document.getElementById("add-data-cand").value = todayBr();
-      document.getElementById("add-nota").value = "85";
+      document.getElementById("add-nota").value = "";
       document.getElementById("add-modal-backdrop").classList.add("open");
       setTimeout(() => document.getElementById("add-nome").focus(), 50);
     }
@@ -3495,7 +3519,10 @@
       const local = document.getElementById("add-local").value.trim() || "Não informado";
       const dataCandInput = normalizeDateBr(document.getElementById("add-data-cand").value.trim());
       const fechamentoInput = normalizeDateBr(document.getElementById("add-fechamento").value.trim()) || "Não informado";
-      const notaNum = Math.max(0, Math.min(100, parseInt(document.getElementById("add-nota").value, 10) || 85));
+      const notaRaw = document.getElementById("add-nota").value.trim();
+      const hasManualNota = notaRaw !== "" && !isNaN(parseInt(notaRaw, 10));
+      const notaNum = hasManualNota ? Math.max(0, Math.min(100, parseInt(notaRaw, 10))) : null;
+      const pendenteCalculoRobo = !hasManualNota;
       const obs = document.getElementById("add-obs").value.trim();
 
       if (!nome || !empresa) {
@@ -3515,7 +3542,9 @@
       const hoje = todayBr();
       const isApplied = PROGRESS_STATUSES.includes(status);
       const dataCand = dataCandInput || (isApplied ? hoje : "Não informado");
-      const classificacao = notaNum >= 90 ? "Compatibilidade excelente" : (notaNum >= 80 ? "Compatibilidade alta" : (notaNum >= CUTOFF_SCORE ? "Boa compatibilidade" : "Descartar"));
+      const classificacao = pendenteCalculoRobo
+        ? "Aguardando cálculo automático do robô"
+        : (notaNum >= 90 ? "Compatibilidade excelente" : (notaNum >= 80 ? "Compatibilidade alta" : (notaNum >= CUTOFF_SCORE ? "Boa compatibilidade" : "Descartar")));
       const proximaAcao = obs || (isApplied ? `Candidatura enviada em ${dataCand} — Aguardar retorno` : `Vaga adicionada manualmente em ${hoje}`);
 
       const newJob = {
@@ -3532,17 +3561,19 @@
         modelo: modelo,
         salario: "Salário não informado",
         nota: notaNum,
+        pendenteCalculoRobo: pendenteCalculoRobo,
         classificacao: classificacao,
         status: status,
         habilidadesGupy: inferGupySkills({ nome, empresa, motivoCompatibilidade: obs }),
-        motivoCompatibilidade: obs || "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
-        principaisGaps: "Acompanhamento manual (sem análise automática pendente).",
+        motivoCompatibilidade: obs || (pendenteCalculoRobo ? "Vaga cadastrada manualmente; aguardando o robô ler o link e calcular a compatibilidade." : "Vaga cadastrada manualmente por Kelly para acompanhamento."),
+        principaisGaps: pendenteCalculoRobo ? "Aguardando leitura automática do link pelo robô." : "Validar requisitos específicos na página oficial.",
         motivoDescarte: "",
         carta: "",
         proximaAcao: proximaAcao,
         origemManual: true,
         atualizadoEmIso: new Date().toISOString()
       };
+      newJob.carta = buildGupyApresenteSe(newJob);
 
       saveManualJob(newJob);
       jobs.unshift(newJob);
@@ -3564,7 +3595,6 @@
 
     updateSyncButton();
     updateAlertButton();
-    updateSkillsToggleButton();
     loadFromGitHub();
   </script>
 </body>
