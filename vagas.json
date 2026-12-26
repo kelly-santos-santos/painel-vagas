@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "26/12/2026 às 16:34 (Brasília)",
+  "atualizadoEm": "26/12/2026 às 17:05 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2913,7 +2913,36 @@
       "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-26T19:34:42.254Z"
+    },
+    {
+      "id": "VAGA-133",
+      "dataBusca": "26/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "26/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing Pleno | Negócios Integrados em Publicidade",
+      "empresa": "Globo",
+      "link": "https://globo.gupy.io/jobs/13048458?jobBoardSource=linkedin",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-26T20:05:29.348Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-26T19:34:44.551Z"
+  "atualizadoEmIso": "2026-12-26T20:05:31.367Z"
 }
