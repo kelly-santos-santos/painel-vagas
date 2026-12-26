@@ -234,6 +234,37 @@ def build_human_letter(empresa: str, cargo: str, foco: str) -> str:
     )
 
 
+
+AGGREGATOR_DOMAINS_AS_COMPANY = {
+    "glassdoor", "glassdoor.com.br", "glassdoor brasil", "indeed", "indeed.com.br",
+    "linkedin", "linkedin.com", "vagas.com", "vagas.com.br", "infojobs", "catho",
+    "gupy", "gupy.io", "verificar na página", "google"
+}
+
+
+def is_aggregator_or_list_entry(title: str, company: str, url: str) -> bool:
+    """Identifica páginas de lista/busca (ex: '10 vagas de...', '73 vaga(s) de...') que não são vagas individuais."""
+    t_low = (title or "").strip().lower()
+    c_low = (company or "").strip().lower()
+    u_low = (url or "").strip().lower()
+
+    # Títulos de lista/agregador ("10 vagas de...", "73 vaga(s) de...", "vagas de analista...")
+    if re.match(r"^\d+\s+vaga(?:s|\(s\))?\s+de\b", t_low):
+        return True
+    if re.match(r"^vagas\s+de\b", t_low) or "vaga(s) de " in t_low:
+        return True
+
+    # Empresa preenchida como nome do portal agregador
+    if c_low in AGGREGATOR_DOMAINS_AS_COMPANY:
+        return True
+
+    # URLs de busca/lista do Glassdoor (em vez de vaga individual /job-listing/)
+    if "glassdoor.com" in u_low and "/job-listing/" not in u_low and "joblistingid=" not in u_low:
+        return True
+
+    return False
+
+
 def score_vacancy(title: str, company: str, desc: str, location: str, workplace: str) -> Tuple[int, str, str, str, str]:
     """
     Aplica os 7 critérios do perfil Kelly Cristina (0-100, corte >= 65).
@@ -249,11 +280,24 @@ def score_vacancy(title: str, company: str, desc: str, location: str, workplace:
     if any(x in t_low for x in ["pcd", "exclusiva pcd", "pessoa com deficiência", "pessoas com deficiência"]):
         return 55, "Descartar", "Vaga afirmativa exclusiva.", "Vaga exclusiva para PcD.", "Vaga exclusiva para Pessoa com Deficiência (PcD)."
 
-    if any(x in t_low for x in ["gerente", "coordenador", "head ", "diretor", "sênior", "senior", " sr", "especialista", "estágio", "estagio", "estagiário", "aprendiz"]):
+    if any(x in t_low for x in ["gerente", "coordenador", "head ", "diretor", "sênior", "senior", " sr", "especialista", "estágio", "estagio", "estagiário", "aprendiz"]) or re.search(r"\b(ii|iii|pleno)\b", t_low):
         return 54, "Descartar", "Área correlata, mas senioridade incompatível.", "Senioridade fora do nível Assistente/Analista Júnior.", "Senioridade fora do nível Assistente/Analista Júnior do perfil-base."
 
     if any(x in t_low for x in ["sdr", "bdr", "vendedor", "representante comercial", "promotor", "repositor", "merchandising", "suporte de ti", "desenvolvedor", "engenheiro"]):
-        return 56, "Descartar", "Escopo fora do núcleo de Marketing/CRM.", "Atuação voltada a vendas externas, campo ou TI.", "Escopo voltado a vendas de campo, prospecção outbound ou TI técnica, distante de Marketing, CRM e Estratégia Comercial."
+        return 56, "Descartar", "Escopo fora do núcleo de Marketing/CRM.", "Atuação fora do perfil-base (vendas de campo, prospecção ou TI).", "Escopo voltado a vendas de campo, prospecção outbound ou TI técnica, distante de Marketing, CRM e Estratégia Comercial."
+
+    # Marketing esportivo só entra se tiver função de marketing estratégico, CRM ou produto
+    if any(x in t_low for x in ["marketing esportivo", "esportivo"]):
+        esportivo_core = [
+            "crm", "marketing estratégico", "marketing estrategico", "estratégico", "estrategico",
+            "estratégia", "estrategia", "produto", "produtos", "portfólio", "portfolio",
+            "omnichannel", "relacionamento", "retenção", "retencao"
+        ]
+        if not any(k in full for k in esportivo_core):
+            return 58, "Descartar", "Marketing esportivo sem foco em estratégia, CRM ou produto.", "Não menciona funções de Marketing Estratégico, CRM ou Produto.", "Vaga de marketing esportivo sem atuação em Marketing Estratégico, CRM ou Marketing de Produto."
+
+    if "eventos" in t_low and not any(k in t_low for k in ["crm", "omnichannel", "excelência comercial", "excelencia comercial", "comunicação interna", "endomarketing"]):
+        return 58, "Descartar", "Foco predominante em eventos.", "Escopo centrado em produção de eventos, distante do foco em CRM/Estratégia.", "Escopo centrado em eventos, distante do núcleo em CRM, Marketing Analítico e Estratégia Comercial."
 
     is_remote = any(w in l_low for w in ["remoto", "remote", "home office", "teletrabalho"])
     is_sp_region = any(w in l_low for w in ["são paulo", "sao paulo", "osasco", "barueri", "alphaville", "guarulhos", "sp", "cotia", "santo andré", "são bernardo", "são caetano"])
@@ -268,6 +312,9 @@ def score_vacancy(title: str, company: str, desc: str, location: str, workplace:
     if any(k in t_low for k in ["crm", "omnichannel", "excelência comercial", "excelencia comercial"]):
         score += 22
         reasons.append("alinhamento direto com CRM, Omnichannel ou Excelência Comercial")
+    elif any(k in t_low for k in ["marketing estratégico", "marketing estrategico", "marketing de produto", "produto", "produtos"]):
+        score += 20
+        reasons.append("alinhamento direto com Marketing Estratégico ou de Produto")
     elif any(k in t_low for k in ["marketing", "comunicação", "comunicacao", "branding", "trade marketing", "e-commerce", "ecommerce"]):
         score += 17
         reasons.append("aderência direta em Marketing, Comunicação ou E-commerce")
@@ -437,15 +484,15 @@ def fetch_linkedin_jobs() -> List[Dict]:
 
 def fetch_glassdoor_and_pharma_rss() -> List[Dict]:
     """
-    Busca pública de vagas recentes no Glassdoor Brasil e portais de carreiras farmacêuticas
-    via feed RSS do Google News/Search (evita bloqueio Cloudflare 403 do Glassdoor).
+    Busca APENAS vagas individuais (nunca páginas de busca/lista como '10 vagas de...')
+    no Glassdoor Brasil (/job-listing/) e portais ATS individuais (Lever, Greenhouse, Gupy).
     """
     collected = []
     seen_urls = set()
     rss_queries = [
-        'site:glassdoor.com.br/vaga "Analista de CRM" OR "Analista de Marketing" "São Paulo"',
-        'site:jobs.lever.co OR site:boards.greenhouse.io "CRM" OR "Marketing" "São Paulo"',
-        '(Eurofarma OR Hypera OR Sanofi OR Bayer OR Aché OR Novartis OR Roche OR Takeda OR Pfizer) ("Analista de CRM" OR "Analista de Marketing" OR "Excelência Comercial") Júnior',
+        'site:glassdoor.com.br/job-listing "Analista de CRM" OR "Analista de Marketing" Júnior "São Paulo"',
+        'site:jobs.lever.co OR site:boards.greenhouse.io ("CRM" OR "Marketing") ("Júnior" OR "Junior") "São Paulo"',
+        'site:gupy.io/jobs (Eurofarma OR Hypera OR Sanofi OR Aché OR Novartis OR Roche OR Takeda OR Pfizer OR EMS OR Cimed) ("CRM" OR "Marketing" OR "Excelência Comercial")',
     ]
 
     for rq in rss_queries:
@@ -460,14 +507,18 @@ def fetch_glassdoor_and_pharma_rss() -> List[Dict]:
                 link = (item.findtext("link") or "").strip()
                 if not title or not link or link in seen_urls:
                     continue
-                # Só aceita itens que realmente pareçam anúncios de vaga
-                if not any(w in title.lower() for w in ["vaga", "analista", "assistente", "crm", "marketing"]):
+                nome = title.split(" - ")[0].strip()[:110]
+                empresa = title.split(" - ")[-1].strip()[:60] if " - " in title else ""
+                # Bloqueia qualquer página de lista/agregador ou sem empresa real
+                if not empresa or is_aggregator_or_list_entry(nome, empresa, link):
+                    continue
+                if not any(w in nome.lower() for w in ["analista", "assistente", "crm", "marketing", "excelência comercial", "excelencia comercial"]):
                     continue
                 seen_urls.add(link)
                 fonte = "Glassdoor Brasil" if "glassdoor" in (title + link).lower() else "Portal de Carreiras (Pharma/Tech)"
                 collected.append({
-                    "nome": title.split(" - ")[0][:110],
-                    "empresa": title.split(" - ")[-1][:60] if " - " in title else "Verificar na página",
+                    "nome": nome,
+                    "empresa": empresa,
                     "link": link,
                     "fonte": fonte,
                     "local": "São Paulo/SP",
@@ -524,7 +575,16 @@ def main() -> None:
     else:
         data = {"atualizadoEm": "", "atualizadoEmIso": "", "vagas": []}
 
-    vagas: List[Dict] = data.get("vagas") or []
+    vagas_raw: List[Dict] = data.get("vagas") or []
+    # Remove páginas de lista/agregador que entraram antes (ex: "10 vagas de...", "glassdoor.com.br"), preservando candidaturas
+    vagas: List[Dict] = [
+        v for v in vagas_raw
+        if v.get("status") in PROGRESS_STATUSES
+        or not is_aggregator_or_list_entry(v.get("nome", ""), v.get("empresa", ""), v.get("link", ""))
+    ]
+    removed_agg = len(vagas_raw) - len(vagas)
+    if removed_agg:
+        print(f"Limpeza automática: {removed_agg} link(s) agregador(es) de lista removido(s) do JSON.")
     existing_links = {str(v.get("link", "")).split("?")[0].rstrip("/").lower() for v in vagas if v.get("link")}
     existing_keys = {
         f"{str(v.get('nome', '')).lower().strip()}|{str(v.get('empresa', '')).lower().strip()}"
@@ -544,6 +604,8 @@ def main() -> None:
     novas_adicionadas = 0
 
     for c in candidates:
+        if is_aggregator_or_list_entry(c.get("nome", ""), c.get("empresa", ""), c.get("link", "")):
+            continue
         base_link = c["link"].split("?")[0].rstrip("/").lower()
         key = f"{c['nome'].lower().strip()}|{c['empresa'].lower().strip()}"
         if base_link in existing_links or key in existing_keys:
