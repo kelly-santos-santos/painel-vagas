@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "27/12/2026 às 15:13 (Brasília)",
+  "atualizadoEm": "27/12/2026 às 16:30 (BRT)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2742,22 +2742,23 @@
       "local": "São Paulo/SP",
       "modelo": "Híbrido",
       "salario": "Salário não informado",
-      "nota": null,
-      "pendenteCalculoRobo": true,
-      "classificacao": "Aguardando cálculo automático do robô",
+      "nota": 94,
+      "pendenteCalculoRobo": false,
+      "classificacao": "Compatibilidade excelente",
       "status": "ENCERRADA",
       "habilidadesGupy": [
+        "Análise de Dados",
         "Gestão de Produto",
-        "CRM (Customer Relationship Management)",
-        "Marketing Estratégico"
+        "Gestão de Projetos"
       ],
-      "motivoCompatibilidade": "Vaga cadastrada manualmente; aguardando o robô ler o link e calcular a compatibilidade.",
-      "principaisGaps": "Aguardando leitura automática do link pelo robô.",
+      "motivoCompatibilidade": "Aderência em alinhamento direto com Marketing Estratégico ou de Produto; nível Pleno com conexão direta à experiência do currículo; indústria farmacêutica/saúde (segmento prioritário); match com competências do currículo (indicadores, excel, ia ); modelo remoto ou híbrido.",
+      "principaisGaps": "Posição de nível Pleno (validar profundidade técnica exigida).",
       "motivoDescarte": "",
       "carta": "Olá, time da Hypera Pharma! Sou Kelly Cristina e me identifiquei muito com a oportunidade de Analista de Marketing Pleno (Saúde Feminina - Produtos de Prescrição), especialmente pela combinação entre visão de portfólio e organização de processos, leitura de indicadores e execução consistente.\n\nAtualmente na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), atuo em interface constante com áreas comerciais, produto e fornecedores, atualizando painéis de indicadores em Excel, apoiando campanhas omnichannel e garantindo rigor no cumprimento de prazos e compliance. Essa vivência corporativa se soma aos mais de três anos em que geri meu próprio negócio de varejo e e-commerce, acompanhando lançamentos, portfólio, estoque e comportamento do consumidor de perto.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026, tenho formação técnica em Administração (ETEC), certificação em Design Thinking e cursos de Marketing Inteligente e dados pela PUCRS. Quero somar organização, leitura analítica e olhar voltado ao consumidor ao time da Hypera Pharma. Vamos conversar?",
       "proximaAcao": "Processo encerrado em 27/12/2026",
       "origemManual": true,
-      "atualizadoEmIso": "2026-12-27T17:18:54.405Z"
+      "atualizadoEmIso": "2026-12-27T17:18:54.405Z",
+      "calculadoPeloRoboEm": "27/12/2026 às 16:30 (BRT)"
     },
     {
       "id": "VAGA-138",
@@ -2772,23 +2773,24 @@
       "local": "São Paulo/SP",
       "modelo": "Híbrido",
       "salario": "Salário não informado",
-      "nota": null,
-      "pendenteCalculoRobo": true,
-      "classificacao": "Aguardando cálculo automático do robô",
+      "nota": 52,
+      "pendenteCalculoRobo": false,
+      "classificacao": "Descartar",
       "status": "CANDIDATADA",
       "habilidadesGupy": [
+        "Gestão de Produto",
         "CRM (Customer Relationship Management)",
-        "Marketing Estratégico",
-        "Análise de Performance"
+        "Omnichannel"
       ],
-      "motivoCompatibilidade": "Vaga cadastrada manualmente; aguardando o robô ler o link e calcular a compatibilidade.",
-      "principaisGaps": "Aguardando leitura automática do link pelo robô.",
+      "motivoCompatibilidade": "Cargo fora das áreas-alvo.",
+      "principaisGaps": "Fora de Marketing/CRM/Comunicação.",
       "motivoDescarte": "",
       "carta": "Olá, time da Globo! Sou Kelly Cristina e vi na vaga de Analista de Customer Experience PL | Globo Ads uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Globo.",
       "proximaAcao": "Candidatura enviada em 27/12/2026 — Aguardar retorno",
       "origemManual": true,
-      "atualizadoEmIso": "2026-12-27T17:55:30.354Z"
+      "atualizadoEmIso": "2026-12-27T17:55:30.354Z",
+      "calculadoPeloRoboEm": "27/12/2026 às 16:30 (BRT)"
     }
   ],
-  "atualizadoEmIso": "2026-12-27T18:13:37.262Z"
+  "atualizadoEmIso": "2026-12-27T16:30:24.486624-03:00"
 }
