@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "27/12/2026 às 14:16 (Brasília)",
+  "atualizadoEm": "27/12/2026 às 14:18 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2742,7 +2742,7 @@
       "nota": null,
       "pendenteCalculoRobo": true,
       "classificacao": "Aguardando cálculo automático do robô",
-      "status": "PARA AVALIAR",
+      "status": "ENCERRADA",
       "habilidadesGupy": [
         "Gestão de Produto",
         "CRM (Customer Relationship Management)",
@@ -2752,9 +2752,9 @@
       "principaisGaps": "Aguardando leitura automática do link pelo robô.",
       "motivoDescarte": "",
       "carta": "Olá, time da Hypera Pharma! Sou Kelly Cristina e me identifiquei muito com a oportunidade de Analista de Marketing Pleno (Saúde Feminina - Produtos de Prescrição), especialmente pela combinação entre visão de portfólio e organização de processos, leitura de indicadores e execução consistente.\n\nAtualmente na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), atuo em interface constante com áreas comerciais, produto e fornecedores, atualizando painéis de indicadores em Excel, apoiando campanhas omnichannel e garantindo rigor no cumprimento de prazos e compliance. Essa vivência corporativa se soma aos mais de três anos em que geri meu próprio negócio de varejo e e-commerce, acompanhando lançamentos, portfólio, estoque e comportamento do consumidor de perto.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026, tenho formação técnica em Administração (ETEC), certificação em Design Thinking e cursos de Marketing Inteligente e dados pela PUCRS. Quero somar organização, leitura analítica e olhar voltado ao consumidor ao time da Hypera Pharma. Vamos conversar?",
-      "proximaAcao": "Vaga adicionada manualmente em 27/12/2026",
+      "proximaAcao": "Processo encerrado em 27/12/2026",
       "origemManual": true,
-      "atualizadoEmIso": "2026-12-27T17:14:15.110Z"
+      "atualizadoEmIso": "2026-12-27T17:18:54.405Z"
     },
     {
       "id": "VAGA-138",
@@ -2787,5 +2787,5 @@
       "atualizadoEmIso": "2026-12-27T17:16:06.568Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-27T17:16:08.442Z"
+  "atualizadoEmIso": "2026-12-27T17:18:56.622Z"
 }
