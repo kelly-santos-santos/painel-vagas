@@ -2716,7 +2716,7 @@
       "salario": "Salário não informado",
       "nota": 76,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Dados",
@@ -2726,7 +2726,8 @@
       "principaisGaps": "Posição de nível Pleno (validar profundidade técnica exigida).",
       "motivoDescarte": "",
       "carta": "Olá, time da Serasa Experian! Sou Kelly Cristina e a vaga de Analista de Dados Pleno - CRM PME chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na Serasa Experian.",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-136)"
+      "proximaAcao": "Descartada manualmente em 27/12/2026",
+      "atualizadoEmIso": "2026-12-27T18:13:35.400Z"
     },
     {
       "id": "VAGA-137",
@@ -2789,5 +2790,5 @@
       "atualizadoEmIso": "2026-12-27T17:55:30.354Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-27T18:13:25.057Z"
+  "atualizadoEmIso": "2026-12-27T18:13:37.262Z"
 }
