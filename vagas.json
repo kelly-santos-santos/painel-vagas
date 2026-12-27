@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "27/12/2026 às 14:55 (Brasília)",
+  "atualizadoEm": "27/12/2026 às 15:00 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2687,7 +2687,7 @@
       "salario": "Salário não informado",
       "nota": 70,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Omnichannel",
@@ -2697,7 +2697,8 @@
       "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
       "motivoDescarte": "",
       "carta": "Olá, time da OMODA &amp; JAECOO Brasil! Sou Kelly Cristina e a vaga de CRM Coordinator chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na OMODA &amp; JAECOO Brasil.",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-135)"
+      "proximaAcao": "Descartada manualmente em 27/12/2026",
+      "atualizadoEmIso": "2026-12-27T18:00:30.740Z"
     },
     {
       "id": "VAGA-136",
@@ -2787,5 +2788,5 @@
       "atualizadoEmIso": "2026-12-27T17:55:30.354Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-27T17:55:32.764Z"
+  "atualizadoEmIso": "2026-12-27T18:00:32.988Z"
 }
