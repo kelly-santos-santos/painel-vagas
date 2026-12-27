@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "27/12/2026 às 14:14 (Brasília)",
+  "atualizadoEm": "27/12/2026 às 14:16 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-101",
@@ -2755,7 +2755,37 @@
       "proximaAcao": "Vaga adicionada manualmente em 27/12/2026",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-27T17:14:15.110Z"
+    },
+    {
+      "id": "VAGA-138",
+      "dataBusca": "27/12/2026",
+      "dataCandidatura": "27/12/2026",
+      "dataPublicacao": "27/12/2026",
+      "dataFechamento": "01/01/2027",
+      "nome": "Analista de Customer Experience PL | Globo Ads",
+      "empresa": "Globo",
+      "link": "https://globo.gupy.io/jobs/12990765",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": null,
+      "pendenteCalculoRobo": true,
+      "classificacao": "Aguardando cálculo automático do robô",
+      "status": "PARA AVALIAR",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Vaga cadastrada manualmente; aguardando o robô ler o link e calcular a compatibilidade.",
+      "principaisGaps": "Aguardando leitura automática do link pelo robô.",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Globo! Sou Kelly Cristina e vi na vaga de Analista de Customer Experience PL | Globo Ads uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Globo.",
+      "proximaAcao": "Vaga adicionada manualmente em 27/12/2026",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-27T17:16:06.568Z"
     }
   ],
-  "atualizadoEmIso": "2026-12-27T17:14:17.287Z"
+  "atualizadoEmIso": "2026-12-27T17:16:08.442Z"
 }
