@@ -1,6 +1,35 @@
 {
-  "atualizadoEm": "29/12/2026 às 03:36 (BRT)",
+  "atualizadoEm": "29/12/2026 às 12:08 (Brasília)",
   "vagas": [
+    {
+      "id": "VAGA-132",
+      "dataBusca": "26/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "26/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Trade Marketing Categoria",
+      "empresa": "Cimed",
+      "link": "https://cimed.gupy.io/jobs/13058925?jobBoardSource=gupy_opportunities",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "TESTE / CASE",
+      "habilidadesGupy": [
+        "Inteligência Artificial",
+        "Condução de Projetos",
+        "CRM (Customer Relationship Management)"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Cimed! Sou Kelly Cristina e a oportunidade de Analista de Trade Marketing Categoria me chamou muita atenção pelo equilíbrio entre leitura analítica e execução comercial, principalmente em uso prático de IA generativa para produtividade.\n\nHoje atuo na Bayer (Commercial Excellence LatAm / CRM Strategy), trabalhando em interface direta com times comerciais e força de vendas: atualizo painéis de indicadores em Excel, acompanho campanhas multicanal, coordeno cronogramas e ajudo a transformar dados operacionais em planos de ação mais claros. Antes da Bayer, passei mais de três anos à frente do meu próprio negócio de varejo e e-commerce, cuidando de giro de portfólio, calendário promocional, negociação com fornecedores e experiência do cliente na ponta.\n\nSou recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração pela ETEC, certificada em Design Thinking e com cursos recentes de Marketing Inteligente pela PUCRS. Quero levar essa combinação de visão de varejo, organização e leitura de dados para impulsionar os resultados da Cimed.",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-26T19:34:42.254Z"
+    },
     {
       "id": "VAGA-101",
       "dataBusca": "21/12/2026",
@@ -18,14 +47,14 @@
       "classificacao": "Descartar",
       "status": "TESTE / CASE",
       "habilidadesGupy": [
-        "Análise de Performance",
-        "Condução de Projetos",
-        "Comunicação"
+        "Trade Marketing",
+        "Inteligência Artificial",
+        "CRM (Customer Relationship Management)"
       ],
       "motivoCompatibilidade": "Indústria farmacêutica prioritária, porém prazo encerrado em 16/12/2026.",
       "principaisGaps": "Prazo oficial de inscrições encerrado em 16/12/2026 (vaga vencida).",
       "motivoDescarte": "Apesar da excelente aderência ao setor farmacêutico, o prazo oficial de inscrições encerrou em 16/12/2026 (vaga vencida).",
-      "carta": "",
+      "carta": "Olá, time da Eurofarma! Sou Kelly Cristina e a oportunidade de Analista de Trade Marketing Jr me chamou muita atenção pelo equilíbrio entre leitura analítica e execução comercial, principalmente em uso prático de IA generativa para produtividade.\n\nHoje atuo na Bayer (Commercial Excellence LatAm / CRM Strategy), trabalhando em interface direta com times comerciais e força de vendas: atualizo painéis de indicadores em Excel, acompanho campanhas multicanal, coordeno cronogramas e ajudo a transformar dados operacionais em planos de ação mais claros. Antes da Bayer, passei mais de três anos à frente do meu próprio negócio de varejo e e-commerce, cuidando de giro de portfólio, calendário promocional, negociação com fornecedores e experiência do cliente na ponta.\n\nSou recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração pela ETEC, certificada em Design Thinking e com cursos recentes de Marketing Inteligente pela PUCRS. Quero levar essa combinação de visão de varejo, organização e leitura de dados para impulsionar os resultados da Eurofarma.",
       "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "atualizadoEmIso": "2026-12-23T16:13:43.947Z"
     },
@@ -144,34 +173,6 @@
       "atualizadoEmIso": "2026-12-23T15:03:02.525Z"
     },
     {
-      "id": "VAGA-008",
-      "dataBusca": "23/11/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "18/11/2026",
-      "dataFechamento": "18/12/2026",
-      "nome": "Analista de Marketing Júnior - Consumer Health",
-      "empresa": "Hypera Pharma",
-      "link": "https://hyperapharma.gupy.io/job/eyJqb2JJZCI6MTI4Nzk2MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy (Página oficial)",
-      "local": "São Paulo/SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 89,
-      "classificacao": "Compatibilidade alta",
-      "status": "EM PROCESSO",
-      "habilidadesGupy": [
-        "Análise de Performance",
-        "Marketing Digital",
-        "Condução de Projetos"
-      ],
-      "motivoCompatibilidade": "Indústria farmacêutica de grande porte (segmento prioritário), nível Júnior, interface direta com Trade Marketing, Inteligência de Mercado e agências, acompanhamento de indicadores de marca, gestão de verbas e pacote Office intermediário (Excel/PowerPoint).",
-      "principaisGaps": "Ferramentas específicas de auditoria farmacêutica (IQVIA, Close-Up, Dunnhumby) listadas apenas como diferencial, não eliminatórias.",
-      "motivoDescarte": "",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-008)",
-      "carta": "Prezados(as) recrutadores(as) da Hypera Pharma,\n\nAcompanho a liderança da Hypera Pharma no mercado brasileiro de saúde e consumo e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Júnior em Consumer Health. Acredito que minha experiência recente na indústria farmacêutica, aliada ao meu olhar analítico e perfil colaborativo, pode contribuir diretamente para o acompanhamento das iniciativas e resultados das marcas.\n\nAtualmente na Bayer, integro a área de Excelência Comercial e CRM para a América Latina, atuando em interface constante com times de Produto, Trade, força de vendas e fornecedores. Na minha rotina, acompanho indicadores de desempenho em painéis, consolido dados em Excel para apoiar planos de ação e coordeno cronogramas e entregas de campanhas multicanal com rigoroso alinhamento de compliance. Antes disso, construí uma base sólida de operação comercial, gestão de estoque e relacionamento com clientes à frente do meu próprio negócio.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e possuo certificações recentes em Métricas Digitais e Marketing Inteligente. Será uma honra somar minha organização, vivência no setor farmacêutico e foco em resultado ao time da Hypera Pharma.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
-      "atualizadoEmIso": "2026-12-23T14:54:32.058Z"
-    },
-    {
       "id": "VAGA-024",
       "dataBusca": "29/11/2026",
       "dataCandidatura": "20/12/2026",
@@ -200,6 +201,235 @@
       "atualizadoEmIso": "2026-12-21T13:18:10.200Z"
     },
     {
+      "id": "VAGA-134",
+      "dataBusca": "27/12/2026",
+      "dataCandidatura": "27/12/2026",
+      "dataPublicacao": "22/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de CRM Growth e Planejamento Estratégico",
+      "empresa": "BTG Pactual",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-crm-growth-e-planejamento-estrat%C3%A9gico-at-btg-pactual-4496514963",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 77,
+      "classificacao": "Boa compatibilidade",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; setor prioritário (financeiro, tecnologia ou e-commerce).",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time da BTG Pactual! Sou Kelly Cristina e a vaga de Analista de CRM Growth e Planejamento Estratégico chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na BTG Pactual.",
+      "proximaAcao": "Candidatura enviada em 27/12/2026 — Aguardar retorno",
+      "atualizadoEmIso": "2026-12-27T18:13:22.727Z"
+    },
+    {
+      "id": "VAGA-138",
+      "dataBusca": "27/12/2026",
+      "dataCandidatura": "27/12/2026",
+      "dataPublicacao": "27/12/2026",
+      "dataFechamento": "01/01/2027",
+      "nome": "Analista de Customer Experience PL | Globo Ads",
+      "empresa": "Globo",
+      "link": "https://globo.gupy.io/jobs/12990765",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 52,
+      "pendenteCalculoRobo": false,
+      "classificacao": "Descartar",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Gestão de Produto",
+        "CRM (Customer Relationship Management)",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Cargo fora das áreas-alvo.",
+      "principaisGaps": "Fora de Marketing/CRM/Comunicação.",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Globo! Sou Kelly Cristina e vi na vaga de Analista de Customer Experience PL | Globo Ads uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Globo.",
+      "proximaAcao": "Candidatura enviada em 27/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-27T17:55:30.354Z",
+      "calculadoPeloRoboEm": "27/12/2026 às 16:30 (BRT)"
+    },
+    {
+      "id": "VAGA-133",
+      "dataBusca": "26/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "26/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing Pleno | Negócios Integrados em Publicidade",
+      "empresa": "Globo",
+      "link": "https://globo.gupy.io/jobs/13048458?jobBoardSource=linkedin",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Globo! Sou Kelly Cristina e vi na vaga de Analista de Marketing Pleno | Negócios Integrados em Publicidade uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Globo.",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-26T20:05:29.348Z"
+    },
+    {
+      "id": "VAGA-126",
+      "dataBusca": "25/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "24/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista Pleno de CRM e Loyalty",
+      "empresa": "Natura",
+      "link": "https://br.linkedin.com/jobs/view/analista-pleno-de-crm-e-loyalty-at-natura-4504955092",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 69,
+      "classificacao": "Boa compatibilidade",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; setor prioritário (financeiro, tecnologia ou e-commerce).",
+      "principaisGaps": "Posição de nível Pleno.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Natura,\n\nVi a oportunidade para Analista Pleno de CRM e Loyalty e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Pleno de CRM e Loyalty. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Natura.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "atualizadoEmIso": "2026-12-26T18:48:06.080Z"
+    },
+    {
+      "id": "VAGA-125",
+      "dataBusca": "25/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "25/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista Trade Marketing Júnior - Água Branca (SP)",
+      "empresa": "Dexco",
+      "link": "https://br.linkedin.com/jobs/view/analista-trade-marketing-j%C3%BAnior-%C3%A1gua-branca-sp-at-dexco-4506356193",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 75,
+      "classificacao": "Boa compatibilidade",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Condução de Projetos",
+        "CRM (Customer Relationship Management)",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Dexco,\n\nVi a oportunidade para Analista Trade Marketing Júnior - Água Branca (SP) e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Trade Marketing Júnior - Água Branca (SP). Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Dexco.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "atualizadoEmIso": "2026-12-26T17:54:13.600Z"
+    },
+    {
+      "id": "VAGA-131",
+      "dataBusca": "26/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "26/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Merchandising Jr. - Fisia",
+      "empresa": "Nike",
+      "link": "https://fisiatalentos.gupy.io/candidates/applications/788259138",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Inteligência Artificial",
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Nike! Sou Kelly Cristina e vi na vaga de Analista de Merchandising Jr. - Fisia uma ótima oportunidade para aplicar minha experiência em uso prático de IA generativa para produtividade.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Nike.",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-26T17:03:04.864Z"
+    },
+    {
+      "id": "VAGA-117",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "19/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista Marketing Jr",
+      "empresa": "Vivo (Telefônica Brasil)",
+      "link": "https://br.linkedin.com/jobs/view/analista-marketing-jr-at-vivo-telef%C3%B4nica-brasil-4503324137",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 82,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; setor prioritário (financeiro, tecnologia ou e-commerce).",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Vivo (Telefônica Brasil),\n\nVi a oportunidade para Analista Marketing Jr e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Marketing Jr. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Vivo (Telefônica Brasil).\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "atualizadoEmIso": "2026-12-26T16:47:46.253Z"
+    },
+    {
+      "id": "VAGA-118",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "26/12/2026",
+      "dataPublicacao": "17/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista Trade Marketing Jr",
+      "empresa": "Eurofarma",
+      "link": "https://br.linkedin.com/jobs/view/analista-trade-marketing-jr-at-eurofarma-4503774849",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 86,
+      "classificacao": "Compatibilidade alta",
+      "status": "CANDIDATADA",
+      "habilidadesGupy": [
+        "Condução de Projetos",
+        "CRM (Customer Relationship Management)",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; indústria farmacêutica/saúde (segmento prioritário).",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Eurofarma,\n\nVi a oportunidade para Analista Trade Marketing Jr e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Trade Marketing Jr. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Eurofarma.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
+      "atualizadoEmIso": "2026-12-26T16:34:49.530Z"
+    },
+    {
       "id": "VAGA-104",
       "dataBusca": "23/12/2026",
       "dataCandidatura": "23/12/2026",
@@ -223,7 +453,7 @@
       "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
       "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
       "motivoDescarte": "",
-      "carta": "",
+      "carta": "Olá, time da Bayer! Sou Kelly Cristina e vi na vaga de Marketing Jr Analyst uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Bayer.",
       "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-23T16:36:15.850Z"
@@ -252,7 +482,7 @@
       "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
       "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
       "motivoDescarte": "",
-      "carta": "",
+      "carta": "Olá, time da BYD Carreiras! Sou Kelly Cristina e me identifiquei muito com a vaga de Analista de E-commerce, especialmente pela rotina ligada a organização de processos, leitura de indicadores e execução consistente.\n\nMinha trajetória junta dois mundos que se complementam bem para o varejo digital. Por mais de três anos, geri minha própria operação de loja física e e-commerce, cuidando de cadastro de produtos, campanhas promocionais, estoque, atendimento e conversão. Nos últimos dois anos, levei essa visão comercial para o ambiente de multinacional na Bayer (Commercial Excellence LatAm / CRM Strategy), onde apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores em Excel e mantenho fluxos organizados entre áreas comerciais, produto e fornecedores.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER), tenho técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados e marketing pela PUCRS. Fico à disposição para conversarmos sobre como posso somar agilidade e atenção aos detalhes na operação digital da BYD Carreiras.",
       "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-23T16:34:57.135Z"
@@ -281,7 +511,7 @@
       "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
       "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
       "motivoDescarte": "",
-      "carta": "",
+      "carta": "Olá, time da Myralis! Sou Kelly Cristina e me identifiquei muito com a vaga de Analista Marketing Digital E-commerce, especialmente pela rotina ligada a organização de processos, leitura de indicadores e execução consistente.\n\nMinha trajetória junta dois mundos que se complementam bem para o varejo digital. Por mais de três anos, geri minha própria operação de loja física e e-commerce, cuidando de cadastro de produtos, campanhas promocionais, estoque, atendimento e conversão. Nos últimos dois anos, levei essa visão comercial para o ambiente de multinacional na Bayer (Commercial Excellence LatAm / CRM Strategy), onde apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores em Excel e mantenho fluxos organizados entre áreas comerciais, produto e fornecedores.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER), tenho técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados e marketing pela PUCRS. Fico à disposição para conversarmos sobre como posso somar agilidade e atenção aos detalhes na operação digital da Myralis.",
       "proximaAcao": "Candidatura enviada em 23/12/2026 — Aguardar retorno",
       "origemManual": true,
       "atualizadoEmIso": "2026-12-23T16:32:36.376Z"
@@ -359,9 +589,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "CANDIDATADA",
       "habilidadesGupy": [
+        "Gestão de Produto",
         "Análise de Performance",
-        "Comunicação",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)"
       ],
       "motivoCompatibilidade": "Publicação recente (08/12/2026) em São Paulo, atuação com gestão de portfólio, acompanhamento de lançamentos, interface com áreas comerciais e análise de desempenho de produtos.",
       "principaisGaps": "Título sem especificação explícita de nível Júnior (pode exigir vivência intermediária na categoria) e setor fora dos quatro segmentos prioritários.",
@@ -387,15 +617,15 @@
       "classificacao": "Boa compatibilidade",
       "status": "CANDIDATADA",
       "habilidadesGupy": [
-        "Marketing Digital",
-        "Comunicação",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ],
       "motivoCompatibilidade": "Nível Assistente em São Paulo, alinhado à graduação concluída em Publicidade e Propaganda e rotina de apoio operacional de marketing.",
       "principaisGaps": "Cargo de Assistente com escopo mais operacional em relação às vagas de CRM/Estratégia.",
       "motivoDescarte": "",
       "proximaAcao": "Candidatura enviada em 20/12/2026 — Aguardar retorno",
-      "carta": "Olá, time de recrutamento da Fluxo,\n\nVi a oportunidade para Assistente de Marketing e me identifiquei bastante com o desafio de apoiar a rotina de marketing com organização de campanhas, materiais de comunicação e controle de prazos. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Fluxo.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "carta": "Olá, time da Fluxo! Sou Kelly Cristina e vi na vaga de Assistente de Marketing uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Fluxo.",
       "atualizadoEmIso": "2026-12-20T22:20:03.723Z"
     },
     {
@@ -502,8 +732,8 @@
       "status": "VENCIDA",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Comunicação"
+        "Automação de Marketing",
+        "Comunicação Corporativa"
       ],
       "motivoCompatibilidade": "Aderência quase total em CRM (Veeva/Salesforce), higienização e segmentação de bases, réguas de relacionamento, newsletters/comunicados e análise de KPIs de e-mail, além de nível Júnior e localização em Água Branca/SP.",
       "principaisGaps": "Vivência prévia no setor de materiais de construção e revestimentos (não eliminatório).",
@@ -512,6 +742,37 @@
       "carta": "Prezados(as) recrutadores(as) da Dexco,\n\nAcompanho a força de marcas como Deca, Portinari e Duratex e me identifiquei muito com a oportunidade de Analista de CRM e Comunicação Júnior para a unidade de Deca e Revestimentos. Acredito que minha trajetória une exatamente os dois pilares que a posição pede: comunicação clara com diferentes públicos e operação estruturada de CRM orientada a dados.\n\nNa Bayer, atuo na operação de CRM para a América Latina, planejando e executando réguas de relacionamento digitais por e-mail e WhatsApp com segmentação de bases e análise de KPIs para orientar planos de ação. Também criei uma intranet de CRM, newsletters e materiais de comunicação para a força de vendas e times internos, além de liderar melhorias de processo que aumentaram a rastreabilidade das operações. Antes disso, na Viasat, trabalhei diretamente com Salesforce para qualificação e histórico unificado de clientes.\n\nEstou concluindo o bacharelado em Publicidade e Propaganda em dezembro de 2026 e gostaria muito de contribuir para o Conexão360 e para os resultados de relacionamento e comunicação da Dexco.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
       "ultimaAtualizacao": "22/11/2026",
       "prazo": "07/12/2026"
+    },
+    {
+      "id": "VAGA-137",
+      "dataBusca": "27/12/2026",
+      "dataCandidatura": "27/12/2026",
+      "dataPublicacao": "27/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing Pleno (Saúde Feminina - Produtos de Prescrição)",
+      "empresa": "Hypera Pharma",
+      "link": "https://hyperapharma.gupy.io/jobs/12997709",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 94,
+      "pendenteCalculoRobo": false,
+      "classificacao": "Compatibilidade excelente",
+      "status": "ENCERRADA",
+      "habilidadesGupy": [
+        "Análise de Dados",
+        "Gestão de Produto",
+        "Gestão de Projetos"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com Marketing Estratégico ou de Produto; nível Pleno com conexão direta à experiência do currículo; indústria farmacêutica/saúde (segmento prioritário); match com competências do currículo (indicadores, excel, ia ); modelo remoto ou híbrido.",
+      "principaisGaps": "Posição de nível Pleno (validar profundidade técnica exigida).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Hypera Pharma! Sou Kelly Cristina e me identifiquei muito com a oportunidade de Analista de Marketing Pleno (Saúde Feminina - Produtos de Prescrição), especialmente pela combinação entre visão de portfólio e organização de processos, leitura de indicadores e execução consistente.\n\nAtualmente na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), atuo em interface constante com áreas comerciais, produto e fornecedores, atualizando painéis de indicadores em Excel, apoiando campanhas omnichannel e garantindo rigor no cumprimento de prazos e compliance. Essa vivência corporativa se soma aos mais de três anos em que geri meu próprio negócio de varejo e e-commerce, acompanhando lançamentos, portfólio, estoque e comportamento do consumidor de perto.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026, tenho formação técnica em Administração (ETEC), certificação em Design Thinking e cursos de Marketing Inteligente e dados pela PUCRS. Quero somar organização, leitura analítica e olhar voltado ao consumidor ao time da Hypera Pharma. Vamos conversar?",
+      "proximaAcao": "Processo encerrado em 27/12/2026",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-27T17:18:54.405Z",
+      "calculadoPeloRoboEm": "27/12/2026 às 16:30 (BRT)"
     },
     {
       "id": "VAGA-029",
@@ -594,6 +855,34 @@
       "motivoDescarte": "",
       "proximaAcao": "Prazo encerrado em 05/12/2026",
       "carta": "Prezados(as) recrutadores(as) da ALLOS,\n\nAcompanho a força e o alcance dos empreendimentos da ALLOS no dia a dia dos consumidores e gostaria de apresentar minha candidatura à vaga de Analista de CRM Júnior. A oportunidade de atuar na segmentação e qualidade das bases, estruturação de jornadas automatizadas e acompanhamento de campanhas multicanal conversa diretamente com o que venho construindo na minha carreira.\n\nNa Bayer, atuo diariamente na operação de CRM para a América Latina, conduzindo higienização e segmentação de bases, configurando réguas de relacionamento digitais por e-mail e WhatsApp e analisando indicadores de desempenho para orientar planos de ação. Também liderei melhorias de fluxo que aumentaram a rastreabilidade das operações e tenho vivência prévia com Salesforce na qualificação e unificação de histórico de clientes.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e será uma satisfação contribuir com organização, visão analítica e colaboração para os resultados de relacionamento e fidelização da ALLOS.\n\nAtenciosamente,\nKelly Cristina Santos e Santos"
+    },
+    {
+      "id": "VAGA-008",
+      "dataBusca": "23/11/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "18/11/2026",
+      "dataFechamento": "18/12/2026",
+      "nome": "Analista de Marketing Júnior - Consumer Health",
+      "empresa": "Hypera Pharma",
+      "link": "https://hyperapharma.gupy.io/job/eyJqb2JJZCI6MTI4Nzk2MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy (Página oficial)",
+      "local": "São Paulo/SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 89,
+      "classificacao": "Compatibilidade alta",
+      "status": "ENCERRADA",
+      "habilidadesGupy": [
+        "Análise de Performance",
+        "Marketing Digital",
+        "Condução de Projetos"
+      ],
+      "motivoCompatibilidade": "Indústria farmacêutica de grande porte (segmento prioritário), nível Júnior, interface direta com Trade Marketing, Inteligência de Mercado e agências, acompanhamento de indicadores de marca, gestão de verbas e pacote Office intermediário (Excel/PowerPoint).",
+      "principaisGaps": "Ferramentas específicas de auditoria farmacêutica (IQVIA, Close-Up, Dunnhumby) listadas apenas como diferencial, não eliminatórias.",
+      "motivoDescarte": "",
+      "proximaAcao": "Processo encerrado em 23/12/2026",
+      "carta": "Prezados(as) recrutadores(as) da Hypera Pharma,\n\nAcompanho a liderança da Hypera Pharma no mercado brasileiro de saúde e consumo e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Júnior em Consumer Health. Acredito que minha experiência recente na indústria farmacêutica, aliada ao meu olhar analítico e perfil colaborativo, pode contribuir diretamente para o acompanhamento das iniciativas e resultados das marcas.\n\nAtualmente na Bayer, integro a área de Excelência Comercial e CRM para a América Latina, atuando em interface constante com times de Produto, Trade, força de vendas e fornecedores. Na minha rotina, acompanho indicadores de desempenho em painéis, consolido dados em Excel para apoiar planos de ação e coordeno cronogramas e entregas de campanhas multicanal com rigoroso alinhamento de compliance. Antes disso, construí uma base sólida de operação comercial, gestão de estoque e relacionamento com clientes à frente do meu próprio negócio.\n\nConcluo o bacharelado em Publicidade e Propaganda agora em dezembro de 2026 e possuo certificações recentes em Métricas Digitais e Marketing Inteligente. Será uma honra somar minha organização, vivência no setor farmacêutico e foco em resultado ao time da Hypera Pharma.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
+      "atualizadoEmIso": "2026-12-23T14:54:32.058Z"
     },
     {
       "id": "VAGA-030",
@@ -694,9 +983,9 @@
       "classificacao": "Compatibilidade alta",
       "status": "ENCERRADA",
       "habilidadesGupy": [
-        "Comunicação",
+        "Marketing Estratégico",
         "Inteligência Artificial",
-        "Marketing Digital"
+        "Omnichannel"
       ],
       "motivoCompatibilidade": "Associação de redes farmacêuticas (segmento prioritário), nível Assistente, aceita graduação em Comunicação ou Marketing, valoriza expressamente conhecimento do setor farmacêutico, atendimento, estratégias de comunicação, pesquisas via Google e WhatsApp e conhecimento em inteligência artificial para otimização de tarefas operacionais.",
       "principaisGaps": "Modelo presencial em São Paulo/SP e diferencial de experiência prévia em atendimento publicitário de agência.",
@@ -804,9 +1093,9 @@
       "classificacao": "Compatibilidade alta",
       "status": "VENCIDA",
       "habilidadesGupy": [
-        "Omnichannel",
         "Inteligência Artificial",
-        "Comunicação"
+        "Comunicação Corporativa",
+        "Omnichannel"
       ],
       "motivoCompatibilidade": "Empresa líder em tecnologia B2B (segmento prioritário), nível Júnior, modelo híbrido na Zona Norte de São Paulo (fácil acesso a partir de Osasco), escopo focado em comunicação multicanal, intranet/newsletters, produção de materiais de capacitação e aplicação prática de ferramentas de IA generativa para produtividade.",
       "principaisGaps": "Vivência prévia no setor de software ERP/SaaS B2B mencionada como desejável.",
@@ -940,9 +1229,9 @@
       "classificacao": "Compatibilidade alta",
       "status": "ENCERRADA",
       "habilidadesGupy": [
-        "E-Commerce",
         "Marketplace",
-        "Comunicação"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico"
       ],
       "motivoCompatibilidade": "E-commerce e marketplace 3P (segmento prioritário), nível Assistente, aceita graduação cursando ou concluída em Publicidade e Propaganda/Marketing (colação em dez/2026), exige pacote Office com foco em Excel, atenção aos detalhes, alinhamento entre Marketing, Vendas e SAC, criação de cupons promocionais e aprovação de sellers marketplace.",
       "principaisGaps": "Modelo 100% presencial na Zona Sul de São Paulo e preferência por experiência prévia na plataforma VTEX.",
@@ -1025,7 +1314,7 @@
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Análise de Performance",
-        "Comunicação"
+        "Gestão de Produto"
       ],
       "motivoCompatibilidade": "Sólida base em análise de indicadores, Excel intermediário, campanhas e alinhamento com Produto/Comercial. Aceita graduação cursando ou completa e fica na Barra Funda.",
       "principaisGaps": "Sem menção a Nielsen/Scanntech e sem vivência anterior no setor alimentício.",
@@ -1052,9 +1341,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "VENCIDA",
       "habilidadesGupy": [
-        "Produtos Financeiros",
-        "Comunicação",
-        "Condução de Projetos"
+        "Marketing Estratégico",
+        "Comunicação Corporativa",
+        "Gestão de Projetos"
       ],
       "motivoCompatibilidade": "Nível Júnior, modelo híbrido em São Paulo, atuação com suporte a eventos e parcerias, alinhamento de mensagens da marca com áreas internas, controle de orçamentos/pagamento de notas e conhecimento em Excel e PowerPoint.",
       "principaisGaps": "Exige Superior completo (conclusão em dez/2026) e inclui apoio em assessoria de imprensa (PR) e influenciadores.",
@@ -1080,8 +1369,8 @@
       "status": "VENCIDA",
       "habilidadesGupy": [
         "Análise de Performance",
-        "Comunicação",
-        "Condução de Projetos"
+        "Comunicação Corporativa",
+        "Gestão de Projetos"
       ],
       "motivoCompatibilidade": "Nível Júnior, atuação direta com canais internos de comunicação, organização de campanhas internas conforme planejamento anual, briefings a agências e fornecedores, aplicação da identidade visual e monitoramento de indicadores de desempenho dos canais.",
       "principaisGaps": "Exige ensino superior completo em Jornalismo, Relações Públicas ou áreas correlatas (colação em dez/2026) e noções de fotografia/edição de vídeo.",
@@ -1107,8 +1396,8 @@
       "status": "VENCIDA",
       "habilidadesGupy": [
         "Omnichannel",
-        "Comunicação",
-        "Análise de Performance"
+        "Comunicação Corporativa",
+        "CRM (Customer Relationship Management)"
       ],
       "motivoCompatibilidade": "Nível Júnior, atuação com comunicação institucional, engajamento de públicos internos e externos, desenvolvimento de conteúdos multicanal, domínio do Pacote Office (especialmente PowerPoint), Canva e edição de vídeo (CapCut), além de organização e boa redação.",
       "principaisGaps": "Modelo 100% presencial em São Paulo e atuação nos setores de engenharia/saúde/energia (fora dos segmentos prioritários).",
@@ -1133,9 +1422,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "VENCIDA",
       "habilidadesGupy": [
+        "Comunicação Corporativa",
         "Análise de Performance",
-        "Inteligência Artificial",
-        "Comunicação"
+        "Inteligência Artificial"
       ],
       "motivoCompatibilidade": "Nível Júnior, atuação com intranet, newsletters, comunicados, apresentações, interface com fornecedores/agências, acompanhamento de métricas digitais e uso de ferramentas de IA aplicadas à criação de conteúdo e marketing.",
       "principaisGaps": "Modelo presencial, exigência de Superior completo (conclusão em dez/2026) e diferencial de vivência em escritório de advocacia.",
@@ -1160,9 +1449,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "ENCERRADA",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ],
       "motivoCompatibilidade": "Multinacional estruturada em São Paulo, nível Júnior alinhado ao momento de conclusão da graduação em Publicidade e Propaganda em dezembro de 2026.",
       "principaisGaps": "Descrição resumida na indexação pública (recomenda-se conferir os detalhes específicos de subárea diretamente na página oficial antes de avançar).",
@@ -1170,6 +1459,34 @@
       "proximaAcao": "Processo encerrado em 23/12/2026",
       "carta": "Prezados(as) recrutadores(as) do Grupo Yamaha Brasil,\n\nGostaria de apresentar minha candidatura à posição de Analista de Marketing Jr em São Paulo. Admiro a força da marca Yamaha no mercado brasileiro e acredito que minha experiência em ambiente multinacional, aliada à minha base comercial e analítica, pode contribuir para as entregas da área.\n\nAtualmente na Bayer, atuo em Excelência Comercial e CRM para a América Latina, acompanhando indicadores de desempenho, coordenando projetos e comunicados com times comerciais e garantindo o cumprimento de prazos e processos. Concluo minha graduação em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso agregar resultados à equipe.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
       "atualizadoEmIso": "2026-12-23T14:54:06.137Z"
+    },
+    {
+      "id": "VAGA-122",
+      "dataBusca": "24/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "17/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de CRM e Mkt Digital – Projetos &amp; Atendimento",
+      "empresa": "Newbacon",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-crm-e-mkt-digital-%E2%80%93-projetos-atendimento-at-newbacon-4502035106",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 70,
+      "classificacao": "Boa compatibilidade",
+      "status": "ENCERRADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Condução de Projetos",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Newbacon,\n\nVi a oportunidade para Analista de CRM e Mkt Digital – Projetos &amp; Atendimento e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de CRM e Mkt Digital – Projetos &amp; Atendimento. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Newbacon.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Processo encerrado em 26/12/2026",
+      "atualizadoEmIso": "2026-12-26T18:35:33.693Z"
     },
     {
       "id": "VAGA-058",
@@ -1216,9 +1533,9 @@
       "classificacao": "Compatibilidade alta",
       "status": "DESCARTADA",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "Marketing Estratégico",
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance"
       ],
       "motivoCompatibilidade": "Nível Júnior, atuação analítica com planejamento, gestão e mensuração de resultados de campanhas, controle de faturamento/metas e suporte estratégico direto ao time comercial, além de modelo híbrido em São Paulo.",
       "principaisGaps": "Conhecimento prévio em Google AdManager e mídia programática (listados como diferenciais desejáveis, não eliminatórios).",
@@ -1226,6 +1543,64 @@
       "proximaAcao": "Descartada manualmente em 23/12/2026",
       "carta": "Prezados(as) recrutadores(as) do Estadão,\n\nAcompanho a relevância e a transformação digital do Estadão e gostaria de apresentar minha candidatura à vaga de Analista de Marketing Jr. A proposta de unir visão analítica, mensuração de desempenho de campanhas e suporte estratégico ao time comercial conversa diretamente com a minha trajetória profissional.\n\nAtualmente na Bayer, atuo na área de Excelência Comercial e CRM para a América Latina, acompanhando indicadores de desempenho em painéis, consolidando dados para tomada de decisão, apoiando a força de vendas com materiais e treinamentos e garantindo o cumprimento rigoroso de prazos e processos. Essa base analítica se soma à minha experiência anterior como empreendedora, onde conduzi negociações comerciais, controle financeiro e planejamento de ações promocionais.\n\nConcluo o bacharelado em Publicidade e Propaganda em dezembro de 2026 e possuo certificações recentes em Métricas Digitais e Marketing Inteligente. Será uma satisfação contribuir com organização, leitura de dados e agilidade para os projetos e resultados comerciais do Estadão.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
       "atualizadoEmIso": "2026-12-23T14:46:47.594Z"
+    },
+    {
+      "id": "VAGA-106",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "23/12/2026",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Trade Marketing Jr",
+      "empresa": "Bacio di Latte",
+      "link": "https://www.linkedin.com/jobs/view/4505135951/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=jFwct9u3Sr3ibHUWLKGAOA%3D%3D&trackingId=%2FEl28j5PitOL1ks0B%2F3HWg%3D%3D",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "Condução de Projetos",
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Bacio di Latte! Sou Kelly Cristina e a oportunidade de Analista de Trade Marketing Jr me chamou muita atenção pelo equilíbrio entre leitura analítica e execução comercial, principalmente em organização de processos, leitura de indicadores e execução consistente.\n\nHoje atuo na Bayer (Commercial Excellence LatAm / CRM Strategy), trabalhando em interface direta com times comerciais e força de vendas: atualizo painéis de indicadores em Excel, acompanho campanhas multicanal, coordeno cronogramas e ajudo a transformar dados operacionais em planos de ação mais claros. Antes da Bayer, passei mais de três anos à frente do meu próprio negócio de varejo e e-commerce, cuidando de giro de portfólio, calendário promocional, negociação com fornecedores e experiência do cliente na ponta.\n\nSou recém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração pela ETEC, certificada em Design Thinking e com cursos recentes de Marketing Inteligente pela PUCRS. Quero levar essa combinação de visão de varejo, organização e leitura de dados para impulsionar os resultados da Bacio di Latte.",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-23T17:10:41.742Z"
+    },
+    {
+      "id": "VAGA-105",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "23/12/2026",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de planejamento comercial pleno - Eficiência",
+      "empresa": "Ifood",
+      "link": "https://www.linkedin.com/jobs/view/4497235551/",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo/SP",
+      "modelo": "Híbrido",
+      "salario": "Salário não informado",
+      "nota": 85,
+      "classificacao": "Compatibilidade alta",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "Inteligência Artificial",
+        "CRM (Customer Relationship Management)",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
+      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Ifood! Sou Kelly Cristina e vi na vaga de Analista de planejamento comercial pleno - Eficiência uma ótima oportunidade para aplicar minha experiência em uso prático de IA generativa para produtividade.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Ifood.",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
+      "origemManual": true,
+      "atualizadoEmIso": "2026-12-23T16:52:29.294Z"
     },
     {
       "id": "VAGA-015",
@@ -1244,9 +1619,9 @@
       "classificacao": "Compatibilidade alta",
       "status": "DESCARTADA",
       "habilidadesGupy": [
+        "Gestão de Projetos",
         "Análise de Performance",
-        "Inteligência Artificial",
-        "Comunicação"
+        "Inteligência Artificial"
       ],
       "motivoCompatibilidade": "Indústria farmacêutica nacional de grande porte (segmento prioritário), nível Júnior, aceita graduação completa ou cursando, exige interface com equipes internas, parceiros e fornecedores, organização de pautas/cronogramas e acompanhamento de métricas e resultados.",
       "principaisGaps": "Foco principal em operação diária de Instagram, TikTok e edição rápida de conteúdo para redes sociais.",
@@ -1300,9 +1675,9 @@
       "classificacao": "Compatibilidade alta",
       "status": "DESCARTADA",
       "habilidadesGupy": [
+        "Marketing Estratégico",
         "CRM (Customer Relationship Management)",
-        "Inteligência Artificial",
-        "Comunicação"
+        "Inteligência Artificial"
       ],
       "motivoCompatibilidade": "Setor de saúde de alta relevância, nível Júnior, publicação recente (09/12/2026), atuação com execução de estratégias de marca, consistência visual e de mensagens em diferentes canais, análises comparativas de mercado, relacionamento com fornecedores e parceiros e controle de prazos e processos.",
       "principaisGaps": "Inglês intermediário mencionado nos requisitos e modelo presencial em São Paulo.",
@@ -1368,6 +1743,62 @@
       "atualizadoEmIso": "2026-12-23T16:18:05.896Z"
     },
     {
+      "id": "VAGA-107",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "17/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "ANALISTA CRM PL",
+      "empresa": "Bradesco",
+      "link": "https://br.linkedin.com/jobs/view/analista-crm-pl-at-banco-bradesco-4503290839",
+      "fonte": "LinkedIn Jobs",
+      "local": "Osasco, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 80,
+      "classificacao": "Compatibilidade alta",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; setor prioritário (financeiro, tecnologia ou e-commerce); localização muito próxima a Osasco.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Bradesco,\n\nVi a oportunidade para ANALISTA CRM PL e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de ANALISTA CRM PL. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Bradesco.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 23/12/2026",
+      "atualizadoEmIso": "2026-12-24T01:07:32.295Z"
+    },
+    {
+      "id": "VAGA-121",
+      "dataBusca": "24/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "24/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "ANALISTA DE CRM JR",
+      "empresa": "Credits Brasil",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-crm-jr-at-credits-brasil-4506122336",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 80,
+      "classificacao": "Compatibilidade alta",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; nível Júnior/Assistente compatível.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Credits Brasil,\n\nVi a oportunidade para ANALISTA DE CRM JR e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de ANALISTA DE CRM JR. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Credits Brasil.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 24/12/2026",
+      "atualizadoEmIso": "2026-12-25T01:43:03.951Z"
+    },
+    {
       "id": "VAGA-097",
       "dataBusca": "21/12/2026",
       "dataCandidatura": "Não informado",
@@ -1384,9 +1815,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "DESCARTADA",
       "habilidadesGupy": [
-        "Marketing Digital",
-        "Comunicação",
-        "Produção de Conteúdo"
+        "Gestão de Produto",
+        "Marketing Estratégico",
+        "Marketing Digital"
       ],
       "motivoCompatibilidade": "Posição diferente da VAGA-048 (que era de Produtos), nível Júnior em São Paulo, foco em comunicação de marca, interface com time de design, aplicação de diretrizes visuais, apoio administrativo (POs e notas fiscais) e redes sociais.",
       "principaisGaps": "Modelo 100% presencial na Vila Olímpia e setor pet (fora dos 4 segmentos prioritários).",
@@ -1412,16 +1843,72 @@
       "classificacao": "Boa compatibilidade",
       "status": "DESCARTADA",
       "habilidadesGupy": [
-        "Marketing Digital",
-        "Comunicação",
-        "Condução de Projetos"
+        "Gestão de Projetos",
+        "Trade Marketing",
+        "Inteligência Artificial"
       ],
       "motivoCompatibilidade": "Nível Júnior em São Paulo, atuação ligada ao varejo e grandes eventos (onde a experiência na internalização do Communication Day e gestão de fornecedores se destaca).",
       "principaisGaps": "Setor associativo/varejo alimentar (fora dos 4 segmentos prioritários).",
       "motivoDescarte": "",
       "proximaAcao": "Descartada manualmente em 23/12/2026",
-      "carta": "Olá, time de recrutamento da APAS (Associação Paulista de Supermercados),\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de apoiar campanhas, eventos e relacionamento com o ecossistema do varejo com controle de cronogramas e fornecedores. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. No Communication Day da Bayer Crop Science LatAm, participei da internalização dos eventos online, zerando custos com fornecedores externos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da APAS (Associação Paulista de Supermercados).\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "carta": "Olá, time da APAS (Associação Paulista de Supermercados)! Sou Kelly Cristina e vi na vaga de Analista de Marketing Júnior uma ótima oportunidade para aplicar minha experiência em gestão de cronogramas, fornecedores e entregas.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da APAS (Associação Paulista de Supermercados).",
       "atualizadoEmIso": "2026-12-23T14:47:13.897Z"
+    },
+    {
+      "id": "VAGA-116",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing Júnior",
+      "empresa": "Jobbol",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-j%C3%BAnior-at-jobbol-4505483223",
+      "fonte": "LinkedIn Jobs",
+      "local": "Barueri, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 78,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; localização muito próxima a Osasco.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Jobbol,\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Júnior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Jobbol.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 26/12/2026",
+      "atualizadoEmIso": "2026-12-26T17:28:04.108Z"
+    },
+    {
+      "id": "VAGA-115",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "18/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing Junior",
+      "empresa": "HUMUS Consultoria Educacional",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-junior-at-humus-consultoria-4502499923",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 77,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "Inteligência Artificial",
+        "CRM (Customer Relationship Management)",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; match com competências do currículo (ia ).",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da HUMUS Consultoria Educacional,\n\nVi a oportunidade para Analista de Marketing Junior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Junior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da HUMUS Consultoria Educacional.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 26/12/2026",
+      "atualizadoEmIso": "2026-12-26T17:30:07.478Z"
     },
     {
       "id": "VAGA-017",
@@ -1440,9 +1927,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "DESCARTADA",
       "habilidadesGupy": [
-        "Comunicação",
-        "Condução de Projetos",
-        "Análise de Performance"
+        "Marketing Estratégico",
+        "Comunicação Corporativa",
+        "Gestão de Projetos"
       ],
       "motivoCompatibilidade": "Nível Júnior, execução de estratégias de marketing e comunicação adaptada a diferentes públicos, cumprimento de cronogramas e produção de textos e conteúdos institucionais.",
       "principaisGaps": "Terceiro setor (fora dos segmentos prioritários), modelo presencial na Vila Clementino e foco maior em redes sociais e captação de recursos.",
@@ -1504,8 +1991,92 @@
       "principaisGaps": "Empresa confidencial na publicação; validar setor e modelo de trabalho na página antes de enviar.",
       "motivoDescarte": "",
       "proximaAcao": "Descartada manualmente em 23/12/2026",
-      "carta": "Olá, time de recrutamento da Empresa Confidencial (Gupy),\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de unir execução organizada de campanhas, análise de indicadores e apoio estratégico às metas comerciais. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Empresa Confidencial (Gupy).\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "carta": "Olá, time da Empresa Confidencial (Gupy)! Sou Kelly Cristina e vi na vaga de Analista de Marketing Júnior uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Empresa Confidencial (Gupy).",
       "atualizadoEmIso": "2026-12-23T16:12:44.300Z"
+    },
+    {
+      "id": "VAGA-136",
+      "dataBusca": "27/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "27/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Dados Pleno - CRM PME",
+      "empresa": "Serasa Experian",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-dados-pleno-crm-pme-at-serasa-experian-4437192687",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 76,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Análise de Dados",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; nível Pleno com conexão direta à experiência do currículo.",
+      "principaisGaps": "Posição de nível Pleno (validar profundidade técnica exigida).",
+      "motivoDescarte": "",
+      "carta": "Olá, time da Serasa Experian! Sou Kelly Cristina e a vaga de Analista de Dados Pleno - CRM PME chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na Serasa Experian.",
+      "proximaAcao": "Descartada manualmente em 27/12/2026",
+      "atualizadoEmIso": "2026-12-27T18:13:35.400Z"
+    },
+    {
+      "id": "VAGA-113",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "17/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing Júnior",
+      "empresa": "APAS - Associação Paulista de Supermercados",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-j%C3%BAnior-at-apas-associa%C3%A7%C3%A3o-paulista-de-supermercados-4502036605",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 75,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da APAS - Associação Paulista de Supermercados,\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Júnior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da APAS - Associação Paulista de Supermercados.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 24/12/2026",
+      "atualizadoEmIso": "2026-12-24T18:11:27.330Z"
+    },
+    {
+      "id": "VAGA-114",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "22/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Marketing de Varejo Júnior | TRACK&amp;FIELD | São Paulo",
+      "empresa": "TRACK&amp;FIELD",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-de-varejo-j%C3%BAnior-track-field-s%C3%A3o-paulo-at-track-field-4503543970",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 75,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Análise de Performance"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da TRACK&amp;FIELD,\n\nVi a oportunidade para Analista de Marketing de Varejo Júnior | TRACK&amp;FIELD | São Paulo e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing de Varejo Júnior | TRACK&amp;FIELD | São Paulo. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da TRACK&amp;FIELD.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 24/12/2026",
+      "atualizadoEmIso": "2026-12-24T18:11:37.718Z"
     },
     {
       "id": "VAGA-045",
@@ -1552,9 +2123,9 @@
       "classificacao": "Boa compatibilidade",
       "status": "DESCARTADA",
       "habilidadesGupy": [
-        "Marketing Digital",
-        "Comunicação",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ],
       "motivoCompatibilidade": "Nível Assistente em São Paulo, alinhado à graduação concluída em Publicidade e Propaganda e com inscrições abertas até o final de dezembro.",
       "principaisGaps": "Setor institucional/assistencial (fora dos 4 segmentos prioritários) e descrição resumida na indexação pública.",
@@ -1562,6 +2133,90 @@
       "proximaAcao": "Descartada manualmente em 23/12/2026",
       "carta": "Prezados(as) recrutadores(as) da CAASP,\n\nEscrevo para manifestar meu interesse na oportunidade de Assistente de Marketing em São Paulo. Acredito que minha combinação entre experiência corporativa em comunicação e organização operacional pode contribuir de forma consistente para as entregas da área.\n\nAtualmente na Bayer, atuo em CRM e Excelência Comercial para a América Latina, apoiando a produção de materiais internos, newsletters, intranet e campanhas digitais, sempre com rigoroso controle de prazos e alinhamento entre áreas. Essa base se soma à minha experiência anterior em atendimento ao cliente e gestão comercial.\n\nConcluí o bacharelado em Publicidade e Propaganda em dezembro de 2026 e fico à disposição para conversar sobre como posso somar dedicação e organização ao time de Marketing da CAASP.\n\nAtenciosamente,\nKelly Cristina Santos e Santos",
       "atualizadoEmIso": "2026-12-23T16:20:31.189Z"
+    },
+    {
+      "id": "VAGA-124",
+      "dataBusca": "25/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Banco de Talentos | Analista de CRM",
+      "empresa": "Pmweb",
+      "link": "https://br.linkedin.com/jobs/view/banco-de-talentos-analista-de-crm-at-pmweb-4503831454",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 70,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Produtos Financeiros",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Pmweb,\n\nVi a oportunidade para Banco de Talentos | Analista de CRM e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Banco de Talentos | Analista de CRM. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Pmweb.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 26/12/2026",
+      "atualizadoEmIso": "2026-12-26T18:36:25.884Z"
+    },
+    {
+      "id": "VAGA-135",
+      "dataBusca": "27/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "23/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "CRM Coordinator",
+      "empresa": "OMODA &amp; JAECOO Brasil",
+      "link": "https://br.linkedin.com/jobs/view/crm-coordinator-at-omoda-jaecoo-brasil-4504925451",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 70,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "CRM (Customer Relationship Management)",
+        "Omnichannel",
+        "Marketing Estratégico"
+      ],
+      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial.",
+      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
+      "motivoDescarte": "",
+      "carta": "Olá, time da OMODA &amp; JAECOO Brasil! Sou Kelly Cristina e a vaga de CRM Coordinator chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na OMODA &amp; JAECOO Brasil.",
+      "proximaAcao": "Descartada manualmente em 27/12/2026",
+      "atualizadoEmIso": "2026-12-27T18:00:30.740Z"
+    },
+    {
+      "id": "VAGA-108",
+      "dataBusca": "23/12/2026",
+      "dataCandidatura": "Não informado",
+      "dataPublicacao": "22/12/2026",
+      "dataFechamento": "Não informado",
+      "nome": "Analista de Trade Marketing Pleno - Similares e Genéricos",
+      "empresa": "Hypera",
+      "link": "https://br.linkedin.com/jobs/view/analista-de-trade-marketing-pleno-similares-e-gen%C3%A9ricos-at-hypera-4503517501",
+      "fonte": "LinkedIn Jobs",
+      "local": "São Paulo, SP",
+      "modelo": "Não informado",
+      "salario": "Salário não informado",
+      "nota": 68,
+      "classificacao": "Boa compatibilidade",
+      "status": "DESCARTADA",
+      "habilidadesGupy": [
+        "Condução de Projetos",
+        "CRM (Customer Relationship Management)",
+        "Omnichannel"
+      ],
+      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; indústria farmacêutica/saúde (segmento prioritário).",
+      "principaisGaps": "Posição de nível Pleno.",
+      "motivoDescarte": "",
+      "carta": "Olá, time de recrutamento da Hypera,\n\nVi a oportunidade para Analista de Trade Marketing Pleno - Similares e Genéricos e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Trade Marketing Pleno - Similares e Genéricos. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Hypera.\n\nUm abraço,\nKelly Cristina Santos e Santos",
+      "proximaAcao": "Descartada manualmente em 26/12/2026",
+      "atualizadoEmIso": "2026-12-26T18:48:37.220Z"
     },
     {
       "id": "VAGA-005",
@@ -1587,9 +2242,9 @@
       "ultimaAtualizacao": "22/11/2026",
       "prazo": "26/11/2026",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "Marketing Estratégico",
+        "Comunicação Corporativa",
+        "CRM (Customer Relationship Management)"
       ]
     },
     {
@@ -1614,9 +2269,9 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ]
     },
     {
@@ -1641,9 +2296,9 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ]
     },
     {
@@ -1670,7 +2325,7 @@
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Produtos Financeiros",
-        "Comunicação"
+        "Marketing Estratégico"
       ]
     },
     {
@@ -1695,9 +2350,9 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
+        "Marketing Estratégico",
         "Inteligência Artificial",
-        "Comunicação",
-        "Análise de Performance"
+        "CRM (Customer Relationship Management)"
       ]
     },
     {
@@ -1722,9 +2377,9 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ]
     },
     {
@@ -1750,7 +2405,7 @@
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Comunicação",
+        "Marketing Estratégico",
         "Análise de Performance"
       ]
     },
@@ -1777,8 +2432,8 @@
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
         "Inteligência Artificial",
-        "Comunicação",
-        "Análise de Performance"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico"
       ]
     },
     {
@@ -1806,8 +2461,8 @@
       "prazo": "31/12/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Comunicação",
-        "Análise de Performance"
+        "Comunicação Corporativa",
+        "Marketing Estratégico"
       ]
     },
     {
@@ -1833,7 +2488,7 @@
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Comunicação",
+        "Marketing Estratégico",
         "Análise de Performance"
       ]
     },
@@ -1860,7 +2515,7 @@
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Comunicação",
+        "Marketing Estratégico",
         "Análise de Performance"
       ]
     },
@@ -1881,9 +2536,9 @@
       "classificacao": "Descartar",
       "status": "DESCARTADA",
       "habilidadesGupy": [
-        "Comunicação",
-        "Condução de Projetos",
-        "Análise de Performance"
+        "Trade Marketing",
+        "Inteligência Artificial",
+        "CRM (Customer Relationship Management)"
       ],
       "motivoCompatibilidade": "Indústria farmacêutica prioritária, porém escopo voltado a campo/PDV.",
       "principaisGaps": "Vendas externas e merchandising em campo (PDV), distante do foco em Marketing, CRM e Estratégia Comercial.",
@@ -1943,7 +2598,7 @@
       "prazo": "20/11/2026",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Comunicação",
+        "Marketing Estratégico",
         "Análise de Performance"
       ]
     },
@@ -1970,8 +2625,8 @@
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Inteligência Artificial",
-        "Comunicação"
+        "Marketing Estratégico",
+        "Inteligência Artificial"
       ]
     },
     {
@@ -1996,9 +2651,9 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "CRM (Customer Relationship Management)",
+        "Marketing Estratégico",
+        "Análise de Performance"
       ]
     },
     {
@@ -2024,7 +2679,7 @@
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
-        "Comunicação",
+        "Marketing Estratégico",
         "Análise de Performance"
       ]
     },
@@ -2050,9 +2705,9 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
+        "Inteligência Artificial",
+        "Comunicação Corporativa",
+        "CRM (Customer Relationship Management)"
       ]
     },
     {
@@ -2106,7 +2761,7 @@
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Automação de Marketing",
-        "Comunicação"
+        "Marketing Estratégico"
       ]
     },
     {
@@ -2131,666 +2786,11 @@
       "carta": "",
       "proximaAcao": "Descartada (< 65 pontos)",
       "habilidadesGupy": [
-        "Comunicação",
-        "Análise de Performance",
-        "Condução de Projetos"
-      ]
-    },
-    {
-      "id": "VAGA-105",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "23/12/2026",
-      "dataPublicacao": "23/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de planejamento comercial pleno - Eficiência",
-      "empresa": "Ifood",
-      "link": "https://www.linkedin.com/jobs/view/4497235551/",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 85,
-      "classificacao": "Compatibilidade alta",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "Inteligência Artificial",
-        "CRM (Customer Relationship Management)",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
-      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
-      "motivoDescarte": "",
-      "carta": "",
-      "proximaAcao": "Descartada manualmente em 23/12/2026",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-23T16:52:29.294Z"
-    },
-    {
-      "id": "VAGA-106",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "23/12/2026",
-      "dataPublicacao": "23/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Trade Marketing Jr",
-      "empresa": "Bacio di Latte",
-      "link": "https://www.linkedin.com/jobs/view/4505135951/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=jFwct9u3Sr3ibHUWLKGAOA%3D%3D&trackingId=%2FEl28j5PitOL1ks0B%2F3HWg%3D%3D",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 85,
-      "classificacao": "Compatibilidade alta",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "Condução de Projetos",
-        "CRM (Customer Relationship Management)",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
-      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
-      "motivoDescarte": "",
-      "carta": "",
-      "proximaAcao": "Descartada manualmente em 23/12/2026",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-23T17:10:41.742Z"
-    },
-    {
-      "id": "VAGA-107",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "17/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "ANALISTA CRM PL",
-      "empresa": "Bradesco",
-      "link": "https://br.linkedin.com/jobs/view/analista-crm-pl-at-banco-bradesco-4503290839",
-      "fonte": "LinkedIn Jobs",
-      "local": "Osasco, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 80,
-      "classificacao": "Compatibilidade alta",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; setor prioritário (financeiro, tecnologia ou e-commerce); localização muito próxima a Osasco.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Bradesco,\n\nVi a oportunidade para ANALISTA CRM PL e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de ANALISTA CRM PL. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Bradesco.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 23/12/2026",
-      "atualizadoEmIso": "2026-12-24T01:07:32.295Z"
-    },
-    {
-      "id": "VAGA-108",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "22/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Trade Marketing Pleno - Similares e Genéricos",
-      "empresa": "Hypera",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-trade-marketing-pleno-similares-e-gen%C3%A9ricos-at-hypera-4503517501",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 68,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "Condução de Projetos",
-        "CRM (Customer Relationship Management)",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; indústria farmacêutica/saúde (segmento prioritário).",
-      "principaisGaps": "Posição de nível Pleno.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Hypera,\n\nVi a oportunidade para Analista de Trade Marketing Pleno - Similares e Genéricos e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Trade Marketing Pleno - Similares e Genéricos. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Hypera.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 26/12/2026",
-      "atualizadoEmIso": "2026-12-26T18:48:37.220Z"
-    },
-    {
-      "id": "VAGA-113",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "17/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Marketing Júnior",
-      "empresa": "APAS - Associação Paulista de Supermercados",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-j%C3%BAnior-at-apas-associa%C3%A7%C3%A3o-paulista-de-supermercados-4502036605",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 75,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da APAS - Associação Paulista de Supermercados,\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Júnior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da APAS - Associação Paulista de Supermercados.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 24/12/2026",
-      "atualizadoEmIso": "2026-12-24T18:11:27.330Z"
-    },
-    {
-      "id": "VAGA-114",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "22/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Marketing de Varejo Júnior | TRACK&amp;FIELD | São Paulo",
-      "empresa": "TRACK&amp;FIELD",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-de-varejo-j%C3%BAnior-track-field-s%C3%A3o-paulo-at-track-field-4503543970",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 75,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da TRACK&amp;FIELD,\n\nVi a oportunidade para Analista de Marketing de Varejo Júnior | TRACK&amp;FIELD | São Paulo e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing de Varejo Júnior | TRACK&amp;FIELD | São Paulo. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da TRACK&amp;FIELD.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 24/12/2026",
-      "atualizadoEmIso": "2026-12-24T18:11:37.718Z"
-    },
-    {
-      "id": "VAGA-115",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "18/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Marketing Junior",
-      "empresa": "HUMUS Consultoria Educacional",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-junior-at-humus-consultoria-4502499923",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 77,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "Inteligência Artificial",
-        "CRM (Customer Relationship Management)",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; match com competências do currículo (ia ).",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da HUMUS Consultoria Educacional,\n\nVi a oportunidade para Analista de Marketing Junior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Junior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da HUMUS Consultoria Educacional.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 26/12/2026",
-      "atualizadoEmIso": "2026-12-26T17:30:07.478Z"
-    },
-    {
-      "id": "VAGA-116",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "23/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Marketing Júnior",
-      "empresa": "Jobbol",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-marketing-j%C3%BAnior-at-jobbol-4505483223",
-      "fonte": "LinkedIn Jobs",
-      "local": "Barueri, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 78,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; localização muito próxima a Osasco.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Jobbol,\n\nVi a oportunidade para Analista de Marketing Júnior e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de Marketing Júnior. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Jobbol.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 26/12/2026",
-      "atualizadoEmIso": "2026-12-26T17:28:04.108Z"
-    },
-    {
-      "id": "VAGA-117",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "19/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista Marketing Jr",
-      "empresa": "Vivo (Telefônica Brasil)",
-      "link": "https://br.linkedin.com/jobs/view/analista-marketing-jr-at-vivo-telef%C3%B4nica-brasil-4503324137",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 82,
-      "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; setor prioritário (financeiro, tecnologia ou e-commerce).",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Vivo (Telefônica Brasil),\n\nVi a oportunidade para Analista Marketing Jr e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Marketing Jr. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Vivo (Telefônica Brasil).\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "atualizadoEmIso": "2026-12-26T16:47:46.253Z"
-    },
-    {
-      "id": "VAGA-118",
-      "dataBusca": "23/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "17/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista Trade Marketing Jr",
-      "empresa": "Eurofarma",
-      "link": "https://br.linkedin.com/jobs/view/analista-trade-marketing-jr-at-eurofarma-4503774849",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 86,
-      "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "Condução de Projetos",
-        "CRM (Customer Relationship Management)",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível; indústria farmacêutica/saúde (segmento prioritário).",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Eurofarma,\n\nVi a oportunidade para Analista Trade Marketing Jr e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Trade Marketing Jr. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Eurofarma.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "atualizadoEmIso": "2026-12-26T16:34:49.530Z"
-    },
-    {
-      "id": "VAGA-121",
-      "dataBusca": "24/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "24/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "ANALISTA DE CRM JR",
-      "empresa": "Credits Brasil",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-crm-jr-at-credits-brasil-4506122336",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 80,
-      "classificacao": "Compatibilidade alta",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; nível Júnior/Assistente compatível.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Credits Brasil,\n\nVi a oportunidade para ANALISTA DE CRM JR e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de ANALISTA DE CRM JR. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Credits Brasil.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 24/12/2026",
-      "atualizadoEmIso": "2026-12-25T01:43:03.951Z"
-    },
-    {
-      "id": "VAGA-122",
-      "dataBusca": "24/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "17/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de CRM e Mkt Digital – Projetos &amp; Atendimento",
-      "empresa": "Newbacon",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-crm-e-mkt-digital-%E2%80%93-projetos-atendimento-at-newbacon-4502035106",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 70,
-      "classificacao": "Boa compatibilidade",
-      "status": "ENCERRADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Condução de Projetos",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Newbacon,\n\nVi a oportunidade para Analista de CRM e Mkt Digital – Projetos &amp; Atendimento e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista de CRM e Mkt Digital – Projetos &amp; Atendimento. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Newbacon.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Processo encerrado em 26/12/2026",
-      "atualizadoEmIso": "2026-12-26T18:35:33.693Z"
-    },
-    {
-      "id": "VAGA-124",
-      "dataBusca": "25/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "23/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Banco de Talentos | Analista de CRM",
-      "empresa": "Pmweb",
-      "link": "https://br.linkedin.com/jobs/view/banco-de-talentos-analista-de-crm-at-pmweb-4503831454",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 70,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Produtos Financeiros",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Pmweb,\n\nVi a oportunidade para Banco de Talentos | Analista de CRM e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Banco de Talentos | Analista de CRM. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Pmweb.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Descartada manualmente em 26/12/2026",
-      "atualizadoEmIso": "2026-12-26T18:36:25.884Z"
-    },
-    {
-      "id": "VAGA-125",
-      "dataBusca": "25/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "25/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista Trade Marketing Júnior - Água Branca (SP)",
-      "empresa": "Dexco",
-      "link": "https://br.linkedin.com/jobs/view/analista-trade-marketing-j%C3%BAnior-%C3%A1gua-branca-sp-at-dexco-4506356193",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 75,
-      "classificacao": "Boa compatibilidade",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "Condução de Projetos",
-        "CRM (Customer Relationship Management)",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em aderência direta em Marketing, Comunicação ou E-commerce; nível Júnior/Assistente compatível.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Dexco,\n\nVi a oportunidade para Analista Trade Marketing Júnior - Água Branca (SP) e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Trade Marketing Júnior - Água Branca (SP). Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Dexco.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "atualizadoEmIso": "2026-12-26T17:54:13.600Z"
-    },
-    {
-      "id": "VAGA-126",
-      "dataBusca": "25/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "24/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista Pleno de CRM e Loyalty",
-      "empresa": "Natura",
-      "link": "https://br.linkedin.com/jobs/view/analista-pleno-de-crm-e-loyalty-at-natura-4504955092",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 69,
-      "classificacao": "Boa compatibilidade",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; setor prioritário (financeiro, tecnologia ou e-commerce).",
-      "principaisGaps": "Posição de nível Pleno.",
-      "motivoDescarte": "",
-      "carta": "Olá, time de recrutamento da Natura,\n\nVi a oportunidade para Analista Pleno de CRM e Loyalty e me identifiquei bastante com o desafio de unir CRM, dados e comunicação para impulsionar os resultados de Analista Pleno de CRM e Loyalty. Nos últimos anos, venho unindo operação estruturada de CRM, leitura de dados e comunicação prática para apoiar decisões comerciais, e acredito que essa combinação conversa bem com o momento da área.\n\nNa Bayer, onde atuo como Analista Jr de CRM e Excelência Comercial para a América Latina (após dois anos de estágio na mesma área), participei entre 2025 e 2026 de 443 campanhas omnichannel por e-mail e WhatsApp, somando mais de 2,8 milhões de mensagens enviadas. No dia a dia, trabalho com segmentação de bases, governança no Veeva Vault CRM, acompanhamento de KPIs em painéis comerciais, criação de intranet e treinamentos, além do uso de IA generativa para dar agilidade a análises e conteúdos. Antes disso, trabalhei com Salesforce na Viasat e toquei por quase três anos minha própria operação de loja física e e-commerce, o que me deu muita clareza sobre rotina comercial, estoque e experiência do cliente.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026 e a certificação em Marketing Inteligente pela PUCRS (com a de Métricas Digitais prevista para janeiro de 2027). Fico à disposição para conversarmos sobre como posso somar organização, olhar analítico e execução consistente ao time da Natura.\n\nUm abraço,\nKelly Cristina Santos e Santos",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "atualizadoEmIso": "2026-12-26T18:48:06.080Z"
-    },
-    {
-      "id": "VAGA-131",
-      "dataBusca": "26/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "26/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Merchandising Jr. - Fisia",
-      "empresa": "Nike",
-      "link": "https://fisiatalentos.gupy.io/candidates/applications/788259138",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 85,
-      "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "Inteligência Artificial",
-        "CRM (Customer Relationship Management)",
-        "Análise de Performance"
-      ],
-      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
-      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
-      "motivoDescarte": "",
-      "carta": "",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-26T17:03:04.864Z"
-    },
-    {
-      "id": "VAGA-132",
-      "dataBusca": "26/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "26/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Trade Marketing Categoria",
-      "empresa": "Cimed",
-      "link": "https://cimed.gupy.io/jobs/13058925?jobBoardSource=gupy_opportunities",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 85,
-      "classificacao": "Compatibilidade alta",
-      "status": "TESTE / CASE",
-      "habilidadesGupy": [
-        "Inteligência Artificial",
-        "Condução de Projetos",
-        "CRM (Customer Relationship Management)"
-      ],
-      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
-      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
-      "motivoDescarte": "",
-      "carta": "",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-26T19:34:42.254Z"
-    },
-    {
-      "id": "VAGA-133",
-      "dataBusca": "26/12/2026",
-      "dataCandidatura": "26/12/2026",
-      "dataPublicacao": "26/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Marketing Pleno | Negócios Integrados em Publicidade",
-      "empresa": "Globo",
-      "link": "https://globo.gupy.io/jobs/13048458?jobBoardSource=linkedin",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 85,
-      "classificacao": "Compatibilidade alta",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Análise de Performance",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Vaga encontrada e cadastrada manualmente por Kelly para acompanhamento.",
-      "principaisGaps": "Acompanhamento manual (sem análise automática pendente).",
-      "motivoDescarte": "",
-      "carta": "",
-      "proximaAcao": "Candidatura enviada em 26/12/2026 — Aguardar retorno",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-26T20:05:29.348Z"
-    },
-    {
-      "id": "VAGA-134",
-      "dataBusca": "27/12/2026",
-      "dataCandidatura": "27/12/2026",
-      "dataPublicacao": "22/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de CRM Growth e Planejamento Estratégico",
-      "empresa": "BTG Pactual",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-crm-growth-e-planejamento-estrat%C3%A9gico-at-btg-pactual-4496514963",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 77,
-      "classificacao": "Boa compatibilidade",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Marketing Estratégico",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; setor prioritário (financeiro, tecnologia ou e-commerce).",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time da BTG Pactual! Sou Kelly Cristina e a vaga de Analista de CRM Growth e Planejamento Estratégico chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na BTG Pactual.",
-      "proximaAcao": "Candidatura enviada em 27/12/2026 — Aguardar retorno",
-      "atualizadoEmIso": "2026-12-27T18:13:22.727Z"
-    },
-    {
-      "id": "VAGA-135",
-      "dataBusca": "27/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "23/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "CRM Coordinator",
-      "empresa": "OMODA &amp; JAECOO Brasil",
-      "link": "https://br.linkedin.com/jobs/view/crm-coordinator-at-omoda-jaecoo-brasil-4504925451",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 70,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Omnichannel",
-        "Marketing Estratégico"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial.",
-      "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
-      "motivoDescarte": "",
-      "carta": "Olá, time da OMODA &amp; JAECOO Brasil! Sou Kelly Cristina e a vaga de CRM Coordinator chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na OMODA &amp; JAECOO Brasil.",
-      "proximaAcao": "Descartada manualmente em 27/12/2026",
-      "atualizadoEmIso": "2026-12-27T18:00:30.740Z"
-    },
-    {
-      "id": "VAGA-136",
-      "dataBusca": "27/12/2026",
-      "dataCandidatura": "Não informado",
-      "dataPublicacao": "27/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Dados Pleno - CRM PME",
-      "empresa": "Serasa Experian",
-      "link": "https://br.linkedin.com/jobs/view/analista-de-dados-pleno-crm-pme-at-serasa-experian-4437192687",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo, SP",
-      "modelo": "Não informado",
-      "salario": "Salário não informado",
-      "nota": 76,
-      "classificacao": "Boa compatibilidade",
-      "status": "DESCARTADA",
-      "habilidadesGupy": [
-        "CRM (Customer Relationship Management)",
-        "Análise de Dados",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com CRM, Omnichannel ou Excelência Comercial; nível Pleno com conexão direta à experiência do currículo.",
-      "principaisGaps": "Posição de nível Pleno (validar profundidade técnica exigida).",
-      "motivoDescarte": "",
-      "carta": "Olá, time da Serasa Experian! Sou Kelly Cristina e a vaga de Analista de Dados Pleno - CRM PME chamou minha atenção porque conversa diretamente com a rotina que vivo hoje em Excelência Comercial, especialmente em réguas multicanal (e-mail e WhatsApp), leitura de KPIs e consolidação em Excel.\n\nNa Bayer (Divisão Farmacêutica, Commercial Excellence LatAm), onde atuo desde 2024, sou o elo operacional entre CRM, compliance e força de vendas. Faço o acompanhamento diário do fluxo de amostras grátis e inventários periódicos no Veeva Vault CRM, atualizo painéis de performance comercial em Excel, crio treinamentos e comunicados com apoio de IA generativa e estruturei o Diário de Bordo CRM para organizar o controle das demandas. Também participei da internalização do Communication Day na América Latina, reduzindo custos com fornecedores. Minha base técnica em Administração (ETEC) e mais de três anos empreendendo no varejo me deram muita clareza sobre metas e rotina de campo.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER) e sigo me especializando em dados e marketing inteligente pela PUCRS. Fico à disposição para mostrar como posso contribuir com organização, visão analítica e execução segura na Serasa Experian.",
-      "proximaAcao": "Descartada manualmente em 27/12/2026",
-      "atualizadoEmIso": "2026-12-27T18:13:35.400Z"
-    },
-    {
-      "id": "VAGA-137",
-      "dataBusca": "27/12/2026",
-      "dataCandidatura": "27/12/2026",
-      "dataPublicacao": "27/12/2026",
-      "dataFechamento": "Não informado",
-      "nome": "Analista de Marketing Pleno (Saúde Feminina - Produtos de Prescrição)",
-      "empresa": "Hypera Pharma",
-      "link": "https://hyperapharma.gupy.io/jobs/12997709",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 94,
-      "pendenteCalculoRobo": false,
-      "classificacao": "Compatibilidade excelente",
-      "status": "ENCERRADA",
-      "habilidadesGupy": [
-        "Análise de Dados",
-        "Gestão de Produto",
-        "Gestão de Projetos"
-      ],
-      "motivoCompatibilidade": "Aderência em alinhamento direto com Marketing Estratégico ou de Produto; nível Pleno com conexão direta à experiência do currículo; indústria farmacêutica/saúde (segmento prioritário); match com competências do currículo (indicadores, excel, ia ); modelo remoto ou híbrido.",
-      "principaisGaps": "Posição de nível Pleno (validar profundidade técnica exigida).",
-      "motivoDescarte": "",
-      "carta": "Olá, time da Hypera Pharma! Sou Kelly Cristina e me identifiquei muito com a oportunidade de Analista de Marketing Pleno (Saúde Feminina - Produtos de Prescrição), especialmente pela combinação entre visão de portfólio e organização de processos, leitura de indicadores e execução consistente.\n\nAtualmente na Bayer (Divisão Farmacêutica, Commercial Excellence LatAm / CRM Strategy), atuo em interface constante com áreas comerciais, produto e fornecedores, atualizando painéis de indicadores em Excel, apoiando campanhas omnichannel e garantindo rigor no cumprimento de prazos e compliance. Essa vivência corporativa se soma aos mais de três anos em que geri meu próprio negócio de varejo e e-commerce, acompanhando lançamentos, portfólio, estoque e comportamento do consumidor de perto.\n\nConcluí o bacharelado em Publicidade e Propaganda pela UNINTER em dezembro de 2026, tenho formação técnica em Administração (ETEC), certificação em Design Thinking e cursos de Marketing Inteligente e dados pela PUCRS. Quero somar organização, leitura analítica e olhar voltado ao consumidor ao time da Hypera Pharma. Vamos conversar?",
-      "proximaAcao": "Processo encerrado em 27/12/2026",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-27T17:18:54.405Z",
-      "calculadoPeloRoboEm": "27/12/2026 às 16:30 (BRT)"
-    },
-    {
-      "id": "VAGA-138",
-      "dataBusca": "27/12/2026",
-      "dataCandidatura": "27/12/2026",
-      "dataPublicacao": "27/12/2026",
-      "dataFechamento": "01/01/2027",
-      "nome": "Analista de Customer Experience PL | Globo Ads",
-      "empresa": "Globo",
-      "link": "https://globo.gupy.io/jobs/12990765",
-      "fonte": "LinkedIn Jobs",
-      "local": "São Paulo/SP",
-      "modelo": "Híbrido",
-      "salario": "Salário não informado",
-      "nota": 52,
-      "pendenteCalculoRobo": false,
-      "classificacao": "Descartar",
-      "status": "CANDIDATADA",
-      "habilidadesGupy": [
-        "Gestão de Produto",
-        "CRM (Customer Relationship Management)",
-        "Omnichannel"
-      ],
-      "motivoCompatibilidade": "Cargo fora das áreas-alvo.",
-      "principaisGaps": "Fora de Marketing/CRM/Comunicação.",
-      "motivoDescarte": "",
-      "carta": "Olá, time da Globo! Sou Kelly Cristina e vi na vaga de Analista de Customer Experience PL | Globo Ads uma ótima oportunidade para aplicar minha experiência em organização de processos, leitura de indicadores e execução consistente.\n\nNa Bayer (Commercial Excellence LatAm / CRM Strategy), onde comecei como estagiária em 2024 e sigo hoje como Assistente Administrativo Júnior, apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores comerciais em Excel, organizo processos em CRM (Veeva Vault) e crio materiais de treinamento com apoio de IA generativa. Antes disso, trabalhei com Salesforce na Viasat, atuei na CredSystem e conduzi por mais de três anos minha própria operação de varejo e e-commerce, o que me trouxe visão prática de negócio e foco em resultado.\n\nRecém-formada em Publicidade e Propaganda (UNINTER, dez/2026), técnica em Administração (ETEC), certificada em Design Thinking e com cursos recentes de dados e marketing pela PUCRS, fico à disposição para conversar sobre como posso contribuir com o time da Globo.",
-      "proximaAcao": "Candidatura enviada em 27/12/2026 — Aguardar retorno",
-      "origemManual": true,
-      "atualizadoEmIso": "2026-12-27T17:55:30.354Z",
-      "calculadoPeloRoboEm": "27/12/2026 às 16:30 (BRT)"
+        "Análise de Performance"
+      ]
     }
   ],
-  "atualizadoEmIso": "2026-12-29T03:36:09.307131-03:00"
+  "atualizadoEmIso": "2026-12-29T15:08:14.823Z"
 }
