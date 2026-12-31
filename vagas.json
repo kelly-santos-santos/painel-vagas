@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "30/12/2026 às 18:08 (BRT)",
+  "atualizadoEm": "31/12/2026 às 01:14 (Brasília)",
   "vagas": [
     {
       "id": "VAGA-132",
@@ -2887,7 +2887,7 @@
       "salario": "Salário não informado",
       "nota": 65,
       "classificacao": "Boa compatibilidade",
-      "status": "PARA AVALIAR",
+      "status": "DESCARTADA",
       "habilidadesGupy": [
         "CRM (Customer Relationship Management)",
         "Omnichannel",
@@ -2897,7 +2897,8 @@
       "principaisGaps": "Validar requisitos específicos na página oficial da vaga.",
       "motivoDescarte": "",
       "carta": "Olá, time da Brown-Forman! Sou Kelly Cristina e me identifiquei muito com a vaga de Marketing Analyst Colombia/Ecuador/Venezuela/CARCAM), especialmente pela rotina ligada a uso prático de IA generativa para produtividade.\n\nMinha trajetória junta dois mundos que se complementam bem para o varejo digital. Por mais de três anos, geri minha própria operação de loja física e e-commerce, cuidando de cadastro de produtos, campanhas promocionais, estoque, atendimento e conversão. Nos últimos dois anos, levei essa visão comercial para o ambiente de multinacional na Bayer (Commercial Excellence LatAm / CRM Strategy), onde apoio campanhas omnichannel por e-mail e WhatsApp, atualizo painéis de indicadores em Excel e mantenho fluxos organizados entre áreas comerciais, produto e fornecedores.\n\nConcluí Publicidade e Propaganda em dezembro de 2026 (UNINTER), tenho técnico em Administração (ETEC), certificação em Design Thinking e cursos de dados e marketing pela PUCRS. Fico à disposição para conversarmos sobre como posso somar agilidade e atenção aos detalhes na operação digital da Brown-Forman.",
-      "proximaAcao": "Aguardando aprovação (OK VAGA-142)"
+      "proximaAcao": "Descartada manualmente em 31/12/2026",
+      "atualizadoEmIso": "2026-12-31T04:13:57.358Z"
     },
     {
       "id": "VAGA-143",
@@ -2954,5 +2955,5 @@
       "proximaAcao": "Aguardando aprovação (OK VAGA-144)"
     }
   ],
-  "atualizadoEmIso": "2026-12-30T18:08:32.256662-03:00"
+  "atualizadoEmIso": "2026-12-31T04:14:00.494Z"
 }
